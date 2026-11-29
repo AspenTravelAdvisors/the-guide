@@ -4,7 +4,7 @@
 // fully rendered) and hands the client component only that page of results;
 // every later filter/page change goes through /api/villas/search.
 
-import { IBM_Plex_Mono } from "next/font/google";
+import { mono } from "./mono-font";
 import {
   searchVillas,
   getVillaTaxonomy,
@@ -14,12 +14,6 @@ import {
 } from "@/lib/villas.js";
 import VillaAtlas from "@/components/VillaAtlas";
 import AtlasFrame from "@/components/AtlasFrame";
-
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-mono",
-});
 
 export const metadata = {
   title: "Villa Atlas",

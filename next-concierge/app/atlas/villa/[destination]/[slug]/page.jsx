@@ -5,19 +5,13 @@
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { IBM_Plex_Mono } from "next/font/google";
+import { mono } from "../../mono-font";
 import { SITE_URL } from "@/lib/answers";
 import { getVillaBySlug, allVillaParams } from "@/lib/villas.js";
 import { villaJsonLd, villaBreadcrumbJsonLd } from "@/lib/seo/villas";
 import { jsonLd } from "@/lib/seo/json-ld";
 import { SITE_OG_IMAGE } from "@/lib/seo/site";
 import SiteFooter from "@/components/SiteFooter";
-
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-mono",
-});
 
 /*
  * Static, not ISR. See "The ISR writes were paying for nothing" in STATE.md.

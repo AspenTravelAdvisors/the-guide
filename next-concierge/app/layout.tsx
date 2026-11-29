@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import AdvisorRequest from "@/components/AdvisorRequest";
@@ -15,20 +14,8 @@ import ScrollMemory from "@/components/ScrollMemory";
 import { ThemeWatcher } from "@/components/ThemeSwitch";
 import { THEME_SCRIPT } from "@/lib/theme";
 import { GA_MEASUREMENT_ID, gaBootstrapSource } from "@/lib/ga";
+import { fontVariables } from "./fonts";
 import "./globals.css";
-
-const serif = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
-});
-
-const sans = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-sans",
-});
 
 export const metadata: Metadata = {
   // Imported, not retyped. The sitemap, robots.txt, the JSON-LD on every
@@ -82,7 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     // suppressHydrationWarning: THEME_SCRIPT sets data-theme, data-theme-pref
     // and color-scheme on <html> before React hydrates it. See lib/theme.ts.
-    <html lang="en" className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
       <head>
         {/* Light or dark, decided before the first paint so neither theme
             flashes the other while the app loads. */}
