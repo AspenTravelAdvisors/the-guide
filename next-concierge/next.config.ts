@@ -1,5 +1,4 @@
 import type { NextConfig } from "next";
-import { withBotId } from "botid/next/config";
 
 // The Hotel Atlas iframe (public/maps/hotel/) calls a small same-origin API:
 // paged hotel summaries + per-hotel detail + the Google Maps key from
@@ -122,8 +121,9 @@ const nextConfig: NextConfig = {
   },
 };
 
-// withBotId adds the rewrites that proxy BotID's challenge script through this
-// origin. It changes no behavior on its own: classification only reaches the
-// Guide because app/api/guide/route.ts asks for it, and that route refuses a
-// model round to a caller classified as automated. See lib/guide-botid.ts.
-export default withBotId(nextConfig);
+// No withBotId wrapper. Vercel now routes BotID's challenge and detection
+// requests itself, and its get-started guide says the wrapper and any manual
+// BotID rewrites can be removed (https://vercel.com/docs/botid/get-started).
+// The client half is instrumentation-client.ts; the server half is
+// lib/guide-botid.ts.
+export default nextConfig;
