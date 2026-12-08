@@ -50,6 +50,7 @@
 // business is a defensible outcome on its own.
 
 import { checkBotId } from "botid/server";
+import { GUIDE_BOTID_CHECK_LEVEL } from "./botid-level";
 
 export type BotVerdict = "human" | "bot" | "verified" | "unknown";
 
@@ -57,6 +58,8 @@ export interface BotCheck {
   verdict: BotVerdict;
   /** Set only for a declared agent, e.g. "chatgpt-operator". */
   name?: string;
+  /** BotID's own reason for the verdict, when it gives one. Logged for tuning. */
+  reason?: string;
 }
 
 /**
@@ -68,7 +71,14 @@ export interface BotCheck {
  */
 export async function classifyCaller(): Promise<BotCheck> {
   try {
-    const result = await checkBotId();
+    // The level must match the client's (instrumentation-client.ts); both read
+    // lib/botid-level.ts.
+    const result = await checkBotId({
+      advancedOptions: { checkLevel: GUIDE_BOTID_CHECK_LEVEL },
+    });
+    // Present at runtime on the Deep Analysis path; not in the SDK's types.
+    const reasonRaw = (result as { classificationReason?: unknown }).classificationReason;
+    const reason = typeof reasonRaw === "string" && reasonRaw ? reasonRaw : undefined;
 
     // A bypassed check ran but was not asked to decide — local dev, a preview
     // deploy, an explicit bypass. Counting that as "human" would quietly pad
@@ -81,9 +91,9 @@ export async function classifyCaller(): Promise<BotCheck> {
       // the flags. Narrow rather than cast, so a future SDK shape change is a
       // type error here instead of `undefined` in the logs.
       const name = "verifiedBotName" in result ? result.verifiedBotName : undefined;
-      return { verdict: "verified", name: name || "unnamed" };
+      return { verdict: "verified", name: name || "unnamed", reason };
     }
-    return { verdict: result.isBot ? "bot" : "human" };
+    return { verdict: result.isBot ? "bot" : "human", reason };
   } catch {
     // Misconfiguration, a network blip, or running somewhere BotID is not
     // wired up (local dev, a self-hosted build). None of those are a reason to

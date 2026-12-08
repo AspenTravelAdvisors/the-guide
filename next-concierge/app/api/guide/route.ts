@@ -252,6 +252,7 @@ export async function POST(req: Request) {
       // is not what this line is reporting on.
       bot: caller.verdict,
       botName: caller.name,
+      botReason: caller.reason,
     });
     return advisorHandoffStream(cors);
   }
@@ -363,6 +364,7 @@ export async function POST(req: Request) {
           store: budget.store,
           bot: caller.verdict,
           botName: caller.name,
+          botReason: caller.reason,
         });
         try {
           controller.close();

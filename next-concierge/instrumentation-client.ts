@@ -22,6 +22,7 @@
 // advisor rather than a model round. That is the designed failure mode; an
 // error bubble never is. The real cure is serving the embedding page over https.
 import { initBotId } from "botid/client/core";
+import { GUIDE_BOTID_CHECK_LEVEL } from "./lib/botid-level";
 
 const webCryptoAvailable =
   typeof window !== "undefined" &&
@@ -41,6 +42,13 @@ if (typeof window !== "undefined") {
 
 if (webCryptoAvailable) {
   initBotId({
-    protect: [{ path: "/api/guide", method: "POST" }],
+    protect: [
+      {
+        path: "/api/guide",
+        method: "POST",
+        // Must match the server's checkBotId level; see lib/botid-level.ts.
+        advancedOptions: { checkLevel: GUIDE_BOTID_CHECK_LEVEL },
+      },
+    ],
   });
 }

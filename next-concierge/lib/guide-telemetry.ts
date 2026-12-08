@@ -108,8 +108,10 @@ export function logGuideTurn(args: {
   bot?: string;
   /** The agent's name when `bot` is "verified". */
   botName?: string;
+  /** BotID's classification reason, when it gives one. */
+  botReason?: string;
 }): void {
-  const { shape, usage, startedAt, stopReason, ok, usd, store, bot, botName } = args;
+  const { shape, usage, startedAt, stopReason, ok, usd, store, bot, botName, botReason } = args;
   console.log(
     JSON.stringify({
       evt: "guide_turn",
@@ -140,6 +142,7 @@ export function logGuideTurn(args: {
       // on the same line is what decides whether enforcing is safe here.
       ...(bot === undefined ? {} : { bot }),
       ...(botName === undefined ? {} : { botName }),
+      ...(botReason === undefined ? {} : { botReason }),
     }),
   );
 }
