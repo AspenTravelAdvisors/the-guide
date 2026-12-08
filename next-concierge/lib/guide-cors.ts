@@ -18,8 +18,9 @@ import { SITE_URL } from "./site-url.js";
 const ALLOWED_ORIGINS = new Set([
   // The site's address (guide.expeditionbucketlist.com in production).
   SITE_URL,
-  // The project's own Vercel alias, still attached to production.
-  "https://bevvip-concierge.vercel.app",
+  // NOT https://bevvip-concierge.vercel.app. Its pages now redirect to SITE_URL
+  // (next.config.ts), so no legitimate page is ever served from it, and in
+  // December 2026 it was the source of most paid turns. Leave it out.
   "http://localhost:3000",
   "http://127.0.0.1:3000",
 ]);
@@ -28,6 +29,17 @@ const ALLOWED_ORIGINS = new Set([
 //   https://bevvip-concierge-<hash>-aspentraveladvisors-projects.vercel.app
 const PREVIEW_ORIGIN_RE =
   /^https:\/\/bevvip-concierge[a-z0-9-]*-aspentraveladvisors-projects\.vercel\.app$/;
+
+// The production alias that /api/guide no longer answers on. Matched against
+// the Host header, which Vercel sets from the address actually requested.
+const RETIRED_API_HOSTS = new Set(["bevvip-concierge.vercel.app"]);
+
+export function isRetiredApiHost(req: Request): boolean {
+  const host = (req.headers.get("x-forwarded-host") || req.headers.get("host") || "")
+    .split(":")[0]
+    .toLowerCase();
+  return RETIRED_API_HOSTS.has(host);
+}
 
 export function isAllowedOrigin(origin: string | null): boolean {
   if (!origin) return false;

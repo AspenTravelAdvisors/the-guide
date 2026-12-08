@@ -60,17 +60,41 @@ const RETIRED_HOSTS = [
   "www.thetravelguideai.com",
 ];
 
+/*
+ * The project's own Vercel alias. It cannot be detached from production the
+ * way the retired domains can, and in early December it was carrying most of
+ * the paid /api/guide turns: single questions, round the clock, no referrer —
+ * traffic no traveler sends to a raw *.vercel.app address. Its PAGES now 308 to
+ * the real host so a visitor (and a crawler) only ever sees one address.
+ *
+ * /api/* is deliberately NOT redirected here. Vercel Cron calls the production
+ * deployment, which may be this alias, and does not follow redirects; a 308 on
+ * /api/watch/digest would silently stop the daily digest. The chat endpoint is
+ * closed to this host separately: it is no longer an allowed Origin in
+ * lib/guide-cors.ts, so a browser page on it cannot call /api/guide.
+ */
+const VERCEL_ALIAS_HOST = "bevvip-concierge.vercel.app";
+
 const nextConfig: NextConfig = {
   // The Guide's tool loop can run several Claude + Atlas round trips.
   // (On Vercel, per-route maxDuration is exported from the route file.)
   reactStrictMode: true,
   async redirects() {
-    return RETIRED_HOSTS.map((host) => ({
-      source: "/:path*",
-      has: [{ type: "host" as const, value: host }],
-      destination: `${SITE_ORIGIN}/:path*`,
-      permanent: true,
-    }));
+    return [
+      ...RETIRED_HOSTS.map((host) => ({
+        source: "/:path*",
+        has: [{ type: "host" as const, value: host }],
+        destination: `${SITE_ORIGIN}/:path*`,
+        permanent: true,
+      })),
+      {
+        // Everything except /api/... (see VERCEL_ALIAS_HOST above).
+        source: "/:path((?!api(?:/|$)).*)",
+        has: [{ type: "host" as const, value: VERCEL_ALIAS_HOST }],
+        destination: `${SITE_ORIGIN}/:path`,
+        permanent: true,
+      },
+    ];
   },
   /*
    * The atlas data files — 27 MB of JSON, GeoJSON and binary under /maps — are

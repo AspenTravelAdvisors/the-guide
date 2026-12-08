@@ -28,7 +28,7 @@ import type {
   GuideMeta,
   GuideToolMeta,
 } from "@/lib/types";
-import { corsHeaders } from "@/lib/guide-cors";
+import { corsHeaders, isRetiredApiHost } from "@/lib/guide-cors";
 import { ADVISOR_HANDOFF } from "@/lib/types";
 import { leadTool } from "@/lib/guide-meta";
 import { isRateLimited, isRouteSaturated } from "@/lib/rate-limit";
@@ -183,6 +183,12 @@ export async function POST(req: Request) {
   // because this is the route that spends money, and it must not depend on a
   // dashboard toggle staying on.
   if (isBlockedCountry(req.headers)) return blockedResponse();
+  // The raw Vercel alias serves no pages any more (they 308 to the real host,
+  // see next.config.ts), so no traveler's browser can be calling the Guide on
+  // it. Anything that does is a script; refuse before a cent is spent.
+  if (isRetiredApiHost(req)) {
+    return Response.json({ error: "Not found" }, { status: 404 });
+  }
   const cors = corsHeaders(req);
   // Read off the request before the stream starts: once we hand the response
   // back, the turn runs inside the ReadableStream and `req` is out of scope of
