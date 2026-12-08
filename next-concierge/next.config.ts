@@ -57,6 +57,9 @@ const RETIRED_HOSTS = [
   "www.theaitravelguide.com",
   "thetravelguideai.com",
   "www.thetravelguideai.com",
+  // Base Camp's original address, from before the app was renamed The Guide.
+  // Still attached to the project and serving the full site and /api/guide.
+  "basecamp.aspentraveladvisors.com",
 ];
 
 /*
