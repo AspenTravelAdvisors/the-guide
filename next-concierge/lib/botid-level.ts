@@ -15,4 +15,4 @@
 //
 // To step back down, change this to "basic" and redeploy. Both halves move
 // together because both read this file.
-export const GUIDE_BOTID_CHECK_LEVEL: "deepAnalysis" | "basic" = "deepAnalysis";
+export const GUIDE_BOTID_CHECK_LEVEL: "deepAnalysis" | "basic" = "basic";
