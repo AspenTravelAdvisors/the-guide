@@ -84,7 +84,9 @@ export async function classifyCaller(): Promise<BotCheck> {
     // deploy, an explicit bypass. Counting that as "human" would quietly pad
     // the shadow sample with turns nothing actually classified, and the whole
     // value of this exercise is the accuracy of that sample.
-    if (result.bypassed) return { verdict: "unknown", reason: reason ?? "bypassed" };
+    if (result.bypassed) {
+      return { verdict: "unknown", reason: reason ? `bypassed: ${reason}` : "bypassed" };
+    }
 
     if (result.isVerifiedBot) {
       // Only one arm of checkBotId's return type carries the name; both carry
@@ -117,5 +119,16 @@ export async function classifyCaller(): Promise<BotCheck> {
  * classifier being down must never decide who gets helped. "verified" is served
  * too: this business runs an AI travel guide, and a real prospect researching
  * through a declared agent is a lead, not a scraper.
+ *
+ * ONE EXCEPTION: a "bypassed" answer in production is refused. Bypassed is
+ * meant for local dev and previews; in production it means BotID ran but did
+ * not score the caller. In December 2026 that is exactly what Deep Analysis
+ * returned for every request, and failing open on it served the bot flood
+ * paid answers. Refusing here is still the soft failure — the visitor gets the
+ * advisor hand-off — and an error (a classifier that is down) still fails open.
  */
-export const wouldRefuse = (check: BotCheck): boolean => check.verdict === "bot";
+const IS_PRODUCTION = process.env.VERCEL_ENV === "production";
+
+export const wouldRefuse = (check: BotCheck): boolean =>
+  check.verdict === "bot" ||
+  (IS_PRODUCTION && check.verdict === "unknown" && !!check.reason?.startsWith("bypassed"));
