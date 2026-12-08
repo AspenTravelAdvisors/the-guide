@@ -84,7 +84,7 @@ export async function classifyCaller(): Promise<BotCheck> {
     // deploy, an explicit bypass. Counting that as "human" would quietly pad
     // the shadow sample with turns nothing actually classified, and the whole
     // value of this exercise is the accuracy of that sample.
-    if (result.bypassed) return { verdict: "unknown" };
+    if (result.bypassed) return { verdict: "unknown", reason: reason ?? "bypassed" };
 
     if (result.isVerifiedBot) {
       // Only one arm of checkBotId's return type carries the name; both carry
@@ -94,11 +94,17 @@ export async function classifyCaller(): Promise<BotCheck> {
       return { verdict: "verified", name: name || "unnamed", reason };
     }
     return { verdict: result.isBot ? "bot" : "human", reason };
-  } catch {
+  } catch (err) {
     // Misconfiguration, a network blip, or running somewhere BotID is not
     // wired up (local dev, a self-hosted build). None of those are a reason to
-    // treat a visitor as either human or bot.
-    return { verdict: "unknown" };
+    // treat a visitor as either human or bot — but say why, because a silent
+    // "unknown" is how a broken Deep Analysis switch went unexplained in
+    // December 2026.
+    const message = err instanceof Error ? err.message : String(err);
+    console.warn(
+      JSON.stringify({ evt: "botid_check_failed", level: GUIDE_BOTID_CHECK_LEVEL, message }),
+    );
+    return { verdict: "unknown", reason: `error: ${message.slice(0, 120)}` };
   }
 }
 
