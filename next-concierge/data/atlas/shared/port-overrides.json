@@ -1038,6 +1038,23 @@
    "place": "unknown \u2014 a call in the Chilean fjords between Puerto Montt and the Moraleda Channel",
    "why": "a lake in south-west Iceland, on day 3 of a Patagonian fjord cruise (Puerto Montt -> here -> Moraleda Channel); the route drew a 14,000 km spike to Iceland and back. The true stop cannot be recovered from the name",
    "source": "audit-port-locations: detour, pace and stranded on sailing 18340107"
+  },
+  {
+   "name": "Cuzco",
+   "collections": [
+    "jet"
+   ],
+   "was": [
+    -6.9833,
+    -76.4667
+   ],
+   "ll": [
+    -13.5166,
+    -71.9784
+   ],
+   "place": "Cusco, Peru",
+   "why": "6.98S 76.47W is in San Martin, northern Peru, 877km from the city. A&K's Peru, Bolivia and Chile by Private Jet has both Cuzco days there, between Machu Picchu and Uyuni",
+   "source": "the train feed, which maps Cuzco at -13.5166, -71.9784 across three journeys"
   }
  ],
  "confirmed": [
@@ -1240,6 +1257,16 @@
    "collection": "jet",
    "name": "La Paz",
    "why": "a round-the-world wildlife itinerary running Portland -> La Paz -> Kona -> Tokyo -> Volcanoes NP -> Nairobi; the South America leg is the routing, not a misplaced stop"
+  },
+  {
+   "collection": "world",
+   "name": "Sydney, Australia",
+   "why": "Holland America's 50-day South Pacific Crossing and New Zealand Discovery turns around in Sydney mid-voyage: Wellington, Sydney on day 36, then back across the Tasman to Milford Sound. Day 36 is the day the Oosterdam's Australia Circumnavigation leaves Sydney"
+  },
+  {
+   "collection": "train",
+   "name": "Whitehorse",
+   "why": "Canada by Design's Yukon Northern Lights winter trip flies Vancouver to Whitehorse and back before VIA Rail to Jasper; the supplier's description says so. An out-and-back, not a misplaced stop"
   }
  ]
 }
