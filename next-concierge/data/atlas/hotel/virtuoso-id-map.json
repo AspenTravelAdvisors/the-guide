@@ -1,11 +1,11 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-11-25T19:06:04.677Z",
+  "generated": "2026-12-12T15:45:16.427Z",
   "feedSynced": null,
   "localCount": 2475,
-  "feedCount": 2098,
-  "matchedCount": 2329
+  "feedCount": 2105,
+  "matchedCount": 2327
  },
  "overrides": {
   "h_00408": "6176935",
@@ -721,12 +721,6 @@
    "localName": "Armani Hotel Milano",
    "virtuosoName": "Armani Hotel Milano"
   },
-  "h_00151": {
-   "vid": "16523611",
-   "how": "name+country",
-   "localName": "Armendaris, A Ted Turner Reserve",
-   "virtuosoName": "Armendaris, A Ted Turner Reserve"
-  },
   "h_00152": {
    "vid": "18045769",
    "how": "name+country",
@@ -870,6 +864,12 @@
    "how": "name+country",
    "localName": "Bairro Alto Hotel",
    "virtuosoName": "Bairro Alto Hotel"
+  },
+  "h_00182": {
+   "vid": "18666368",
+   "how": "name+country",
+   "localName": "Balboa Bay Resort",
+   "virtuosoName": "Balboa Bay Resort"
   },
   "h_00183": {
    "vid": "11164645",
@@ -5209,12 +5209,6 @@
    "localName": "LaPlaya Beach & Golf Resort",
    "virtuosoName": "LaPlaya Beach & Golf Resort"
   },
-  "h_01127": {
-   "vid": "15335631",
-   "how": "name+country",
-   "localName": "Ladder, A Ted Turner Reserve",
-   "virtuosoName": "Ladder, A Ted Turner Reserve"
-  },
   "h_01128": {
    "vid": "6163978",
    "how": "name+country",
@@ -5399,13 +5393,13 @@
    "vid": "15762995",
    "how": "name+country",
    "localName": "Lefay Resort & SPA Dolomiti",
-   "virtuosoName": "Lefay Resort & SPA Dolomiti"
+   "virtuosoName": "Lefay Dolomiti"
   },
   "h_01167": {
    "vid": "9956063",
    "how": "name+country",
    "localName": "Lefay Resort & SPA Lago di Garda",
-   "virtuosoName": "Lefay Resort & SPA Lago di Garda"
+   "virtuosoName": "Lefay Lago di Garda"
   },
   "h_01168": {
    "vid": "18339958",
@@ -9427,6 +9421,12 @@
    "localName": "The Maybourne Riviera",
    "virtuosoName": "The Maybourne Riviera"
   },
+  "h_02062": {
+   "vid": "18666331",
+   "how": "name+country",
+   "localName": "The Mercer",
+   "virtuosoName": "The Mercer Hotel"
+  },
   "h_02063": {
    "vid": "6163924",
    "how": "name+country",
@@ -13111,12 +13111,6 @@
    "localName": "Andaz Peninsula Papagayo Resort",
    "virtuosoName": "Andaz Peninsula Papagayo Resort, Costa Rica, by Hyatt"
   },
-  "h_00150": {
-   "vid": "16523611",
-   "how": "twin-of:h_00151",
-   "localName": "Armendaris",
-   "virtuosoName": "Armendaris, A Ted Turner Reserve"
-  },
   "h_00174": {
    "vid": "16703712",
    "how": "stub-of:16703712",
@@ -13482,12 +13476,6 @@
    "how": "twin-of:h_01117",
    "localName": "La Samanna",
    "virtuosoName": "La Samanna, A Belmond Hotel, St Martin"
-  },
-  "h_01126": {
-   "vid": "15335631",
-   "how": "ledger-of:h_01127",
-   "localName": "Ladder",
-   "virtuosoName": "Ladder, A Ted Turner Reserve"
   },
   "h_01135": {
    "vid": "15499471",
@@ -14143,23 +14131,6 @@
    "how": [
     "name+country",
     "duplicate-of:h_00147"
-   ],
-   "confident": true
-  },
-  {
-   "vid": "16523611",
-   "virtuosoName": "Armendaris, A Ted Turner Reserve",
-   "localIds": [
-    "h_00151",
-    "h_00150"
-   ],
-   "localNames": [
-    "Armendaris, A Ted Turner Reserve",
-    "Armendaris"
-   ],
-   "how": [
-    "name+country",
-    "twin-of:h_00151"
    ],
    "confident": true
   },
@@ -16774,23 +16745,6 @@
    "how": [
     "name+country",
     "twin-of:h_01117"
-   ],
-   "confident": true
-  },
-  {
-   "vid": "15335631",
-   "virtuosoName": "Ladder, A Ted Turner Reserve",
-   "localIds": [
-    "h_01127",
-    "h_01126"
-   ],
-   "localNames": [
-    "Ladder, A Ted Turner Reserve",
-    "Ladder"
-   ],
-   "how": [
-    "name+country",
-    "ledger-of:h_01127"
    ],
    "confident": true
   },
@@ -23089,17 +23043,6 @@
    "score": 1
   },
   {
-   "vid": "16523611",
-   "virtuosoName": "Armendaris, A Ted Turner Reserve",
-   "dropName": "Armendaris",
-   "metresApart": 12476,
-   "note": "the same name, with the supplier saying more — \"armendaris\" against \"armendaris reserve\" once city and country are stripped",
-   "keep": "h_00151",
-   "drop": "h_00150",
-   "keepName": "Armendaris, A Ted Turner Reserve",
-   "score": 1
-  },
-  {
    "vid": "16048403",
    "virtuosoName": "Bernardus Lodge & Spa, Carmel Valley",
    "dropName": "Bernardus Lodge & Spa",
@@ -23714,17 +23657,6 @@
    "drop": "h_01116",
    "keepName": "La Samanna, A Belmond Hotel, St Martin",
    "score": 1
-  },
-  {
-   "vid": "15335631",
-   "virtuosoName": "Ladder, A Ted Turner Reserve",
-   "keep": "h_01127",
-   "drop": "h_01126",
-   "keepName": "Ladder, A Ted Turner Reserve",
-   "dropName": "Ladder",
-   "score": 1,
-   "metresApart": 8296509,
-   "note": "declared in data/atlas/hotel/duplicate-ledger.json"
   },
   {
    "vid": "15499471",
@@ -25258,18 +25190,25 @@
    "program": "Virtuoso"
   },
   {
+   "id": "h_00150",
+   "name": "Armendaris",
+   "city": "New Mexico",
+   "country": "United States",
+   "program": "Virtuoso"
+  },
+  {
+   "id": "h_00151",
+   "name": "Armendaris, A Ted Turner Reserve",
+   "city": "Truth Or Consequences",
+   "country": "United States",
+   "program": "Virtuoso"
+  },
+  {
    "id": "h_00160",
    "name": "Auberge du Soleil",
    "city": "Rutherford",
    "country": "United States",
    "program": "Auberge Resorts Collection"
-  },
-  {
-   "id": "h_00182",
-   "name": "Balboa Bay Resort",
-   "city": "Newport Beach",
-   "country": "United States",
-   "program": "Cadence Individual Partner"
   },
   {
    "id": "h_00212",
@@ -25606,6 +25545,20 @@
    "city": "Beijing",
    "country": "China",
    "program": "Shangri-La The Luxury Circle"
+  },
+  {
+   "id": "h_01126",
+   "name": "Ladder",
+   "city": "Mindelo",
+   "country": "Cape Verde",
+   "program": "Ted Turner Reserves"
+  },
+  {
+   "id": "h_01127",
+   "name": "Ladder, A Ted Turner Reserve",
+   "city": "Caballo",
+   "country": "United States",
+   "program": "Virtuoso"
   },
   {
    "id": "h_01177",
@@ -25979,13 +25932,6 @@
    "program": "Virtuoso"
   },
   {
-   "id": "h_02062",
-   "name": "The Mercer",
-   "city": "New York",
-   "country": "United States",
-   "program": "Cadence Individual Partner"
-  },
-  {
    "id": "h_02065",
    "name": "The Middle House",
    "city": "Shanghai",
@@ -26212,6 +26158,12 @@
  ],
  "unmatchedApi": [
   {
+   "vid": "18668986",
+   "name": "137 Pillars House Chiang Mai",
+   "city": "Chiang Mai",
+   "country": "Thailand"
+  },
+  {
    "vid": "6164008",
    "name": "Airelles Le Guanahani Saint Barthelémy",
    "city": "Saint Barthelemy",
@@ -26228,6 +26180,12 @@
    "name": "ANA InterContinental Beppu Resort & Spa",
    "city": "Beppu",
    "country": "Japan"
+  },
+  {
+   "vid": "18666381",
+   "name": "ANI Shoal Bay",
+   "city": "Anguilla",
+   "country": "Anguilla"
   },
   {
    "vid": "18620918",
@@ -26282,6 +26240,12 @@
    "name": "BELLUSTAR TOKYO",
    "city": "Shinjuku City",
    "country": "Japan"
+  },
+  {
+   "vid": "18666312",
+   "name": "Black Desert Resort",
+   "city": "Ivins",
+   "country": "United States"
   },
   {
    "vid": "18477139",
@@ -26554,6 +26518,12 @@
    "country": "China"
   },
   {
+   "vid": "18663467",
+   "name": "I Borghi dell'Eremo",
+   "city": "Piegaro",
+   "country": "Italy"
+  },
+  {
    "vid": "18406666",
    "name": "Ikos Porto Petro",
    "city": "Porto Petro",
@@ -26782,6 +26752,12 @@
    "country": "Italy"
   },
   {
+   "vid": "18666267",
+   "name": "Palazzo Talia",
+   "city": "Rome",
+   "country": "Italy"
+  },
+  {
    "vid": "18380334",
    "name": "Pan Pacific London",
    "city": "London",
@@ -26832,7 +26808,7 @@
   {
    "vid": "18648315",
    "name": "Petunia Ibiza, a Beaumier Hotel",
-   "city": "San José",
+   "city": "Ibiza",
    "country": "Spain"
   },
   {
@@ -27148,6 +27124,12 @@
    "country": "United States"
   },
   {
+   "vid": "18665915",
+   "name": "The Venice Venice Hotel",
+   "city": "Venice",
+   "country": "Italy"
+  },
+  {
    "vid": "18657921",
    "name": "The Vineta",
    "city": "Palm Beach",
@@ -27188,6 +27170,12 @@
    "name": "Torel Palace Lisbon",
    "city": "Lisbon",
    "country": "Portugal"
+  },
+  {
+   "vid": "18665903",
+   "name": "Tributary Hotel & Spa",
+   "city": "Mcminnville",
+   "country": "United States"
   },
   {
    "vid": "16739072",

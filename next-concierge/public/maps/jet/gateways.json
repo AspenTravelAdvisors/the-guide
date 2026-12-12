@@ -8,8 +8,8 @@
   "journeysTotal": 131,
   "journeysWithStays": 128,
   "journeysWithHouse": 22,
-  "gateways": 89,
-  "hotels": 304,
+  "gateways": 92,
+  "hotels": 310,
   "houses": [
    "Aman",
    "Four Seasons"
@@ -217,7 +217,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_02277": {
    "n": "The St. Regis Singapore",
@@ -381,7 +381,7 @@
     41.0407,
     29.006
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11155177_2_39.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11155177_2_0.webp",
    "rooms": 186,
    "perks": [
     "Daily breakfast",
@@ -654,7 +654,7 @@
     "Room upgrade",
     "Airport transfer"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00647": {
    "n": "Four Seasons Hotel George V",
@@ -844,7 +844,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00110": {
    "n": "Anantara Palais Hansen Vienna Hotel",
@@ -2212,7 +2212,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_02245": {
    "n": "The St. Regis Bal Harbour Resort",
@@ -2630,7 +2630,7 @@
     "Room upgrade",
     "Spa treatment"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00473": {
    "n": "Crown Towers Melbourne",
@@ -2822,6 +2822,82 @@
    ],
    "promo": 0
   },
+  "h_02459": {
+   "n": "Waldorf Astoria Panama",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Panama City",
+   "country": "Panama",
+   "ll": [
+    8.97686,
+    -79.5251
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14146773_2_0.webp",
+   "rooms": 135,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_00246": {
+   "n": "Bristol Panama",
+   "house": null,
+   "aff": null,
+   "city": "Panama City",
+   "country": "Panama",
+   "ll": [
+    8.97972,
+    -79.5244
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4275_2_0.webp",
+   "rooms": 127,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01812": {
+   "n": "Sofitel Legend Casco Viejo Panama",
+   "house": "Accor",
+   "aff": null,
+   "city": "Panama City",
+   "country": "Panama",
+   "ll": [
+    8.95147,
+    -79.53228
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16310992_2_0.webp",
+   "rooms": 159,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00878": {
+   "n": "Hotel La Compañia",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "Panama City",
+   "country": "Panama",
+   "ll": [
+    9.07869,
+    -79.3919
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16896453_2_0.webp",
+   "rooms": 88,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_01715": {
    "n": "Santa Teresa Hotel RJ - MGallery",
    "house": "Accor",
@@ -2896,7 +2972,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_02340": {
    "n": "Turtle Inn",
@@ -3010,7 +3086,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01816": {
    "n": "Sofitel Legend People's Grand Hotel Xian",
@@ -3067,7 +3143,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_02442": {
    "n": "Waldorf Astoria Bangkok",
@@ -3468,6 +3544,25 @@
    ],
    "promo": 0
   },
+  "h_01739": {
+   "n": "Shangri-La Hotel, Guilin",
+   "house": "Shangri-La",
+   "aff": null,
+   "city": "Guilin",
+   "country": "China",
+   "ll": [
+    25.295517,
+    110.307672
+   ],
+   "thumb": null,
+   "rooms": null,
+   "perks": [
+    "Daily breakfast",
+    "$50 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
   "h_v16739072": {
    "n": "Uga Chena Huts",
    "house": null,
@@ -3696,6 +3791,25 @@
    ],
    "promo": 0
   },
+  "h_v18668986": {
+   "n": "137 Pillars House Chiang Mai",
+   "house": null,
+   "aff": null,
+   "city": "Chiang Mai",
+   "country": "Thailand",
+   "ll": [
+    18.7883,
+    98.9853
+   ],
+   "thumb": null,
+   "rooms": 30,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
   "h_00098": {
    "n": "Anantara Chiang Mai Resort",
    "house": "Minor Hotels",
@@ -3846,7 +3960,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00175": {
    "n": "BLESS Madrid",
@@ -3934,7 +4048,7 @@
     -8.38038,
     115.237
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16549213_2_19.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16549213_2_0.webp",
    "rooms": 100,
    "perks": [
     "Daily breakfast",
@@ -3979,7 +4093,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00066": {
    "n": "Amandari",
@@ -4758,7 +4872,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_02452": {
    "n": "Waldorf Astoria Los Cabos Pedregal",
@@ -4834,79 +4948,7 @@
     "$150 credit",
     "Room upgrade"
    ],
-   "promo": 1
-  },
-  "h_01443": {
-   "n": "Outrigger Kona Resort & Spa",
-   "house": null,
-   "aff": null,
-   "city": "Kailua-Kona",
-   "country": "United States",
-   "ll": [
-    19.558614,
-    -155.964595
-   ],
-   "thumb": null,
-   "rooms": null,
-   "perks": [],
    "promo": 0
-  },
-  "h_00677": {
-   "n": "Four Seasons Resort Hualalai",
-   "house": "Four Seasons Hotels and Resorts",
-   "aff": "Four Seasons",
-   "city": "Kailua Kona",
-   "country": "United States",
-   "ll": [
-    19.8279,
-    -155.992
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12866139_2_19.webp",
-   "rooms": 243,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01080": {
-   "n": "Kona Village, A Rosewood Resort",
-   "house": "Rosewood",
-   "aff": null,
-   "city": "Kailua Kona",
-   "country": "United States",
-   "ll": [
-    19.832227,
-    -155.985349
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16663263_2_0.webp",
-   "rooms": 150,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01306": {
-   "n": "Mauna Lani, Auberge Collection",
-   "house": "Auberge Collection",
-   "aff": null,
-   "city": "Kohala Coast",
-   "country": "United States",
-   "ll": [
-    19.9459,
-    -155.866
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3781_2_16.webp",
-   "rooms": 333,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
   },
   "h_00464": {
    "n": "Country Club Lima Hotel",
@@ -5267,7 +5309,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00088": {
    "n": "Amanzoe",
@@ -5326,6 +5368,78 @@
    ],
    "promo": 0
   },
+  "h_01443": {
+   "n": "Outrigger Kona Resort & Spa",
+   "house": null,
+   "aff": null,
+   "city": "Kailua-Kona",
+   "country": "United States",
+   "ll": [
+    19.558614,
+    -155.964595
+   ],
+   "thumb": null,
+   "rooms": null,
+   "perks": [],
+   "promo": 0
+  },
+  "h_00677": {
+   "n": "Four Seasons Resort Hualalai",
+   "house": "Four Seasons Hotels and Resorts",
+   "aff": "Four Seasons",
+   "city": "Kailua Kona",
+   "country": "United States",
+   "ll": [
+    19.8279,
+    -155.992
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12866139_2_19.webp",
+   "rooms": 243,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01080": {
+   "n": "Kona Village, A Rosewood Resort",
+   "house": "Rosewood",
+   "aff": null,
+   "city": "Kailua Kona",
+   "country": "United States",
+   "ll": [
+    19.832227,
+    -155.985349
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16663263_2_0.webp",
+   "rooms": 150,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01306": {
+   "n": "Mauna Lani, Auberge Collection",
+   "house": "Auberge Collection",
+   "aff": null,
+   "city": "Kohala Coast",
+   "country": "United States",
+   "ll": [
+    19.9459,
+    -155.866
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3781_2_16.webp",
+   "rooms": 333,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_00685": {
    "n": "Four Seasons Resort Peninsula Papagayo, Costa Rica",
    "house": "Four Seasons Hotels and Resorts",
@@ -5362,7 +5476,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01376": {
    "n": "Nekajui, a Ritz-Carlton Reserve",
@@ -6768,6 +6882,31 @@
     ]
    ]
   },
+  "Panama City": {
+   "n": "Panama City",
+   "ll": [
+    8.9667,
+    -79.5333
+   ],
+   "h": [
+    [
+     "h_02459",
+     1.4
+    ],
+    [
+     "h_00246",
+     1.7
+    ],
+    [
+     "h_01812",
+     1.7
+    ],
+    [
+     "h_00878",
+     19.9
+    ]
+   ]
+  },
   "Rio De Janeiro": {
    "n": "Rio De Janeiro",
    "ll": [
@@ -7006,6 +7145,36 @@
     ]
    ]
   },
+  "Guilin": {
+   "n": "Guilin",
+   "ll": [
+    25.2833,
+    110.283
+   ],
+   "h": [
+    [
+     "h_01739",
+     2.8
+    ]
+   ]
+  },
+  "Xi'an": {
+   "n": "Xi'an",
+   "ll": [
+    34.2632,
+    108.932
+   ],
+   "h": [
+    [
+     "h_01816",
+     2.9
+    ],
+    [
+     "h_01743",
+     4.7
+    ]
+   ]
+  },
   "Yala National Park": {
    "n": "Yala National Park",
    "ll": [
@@ -7106,6 +7275,10 @@
     98.9817
    ],
    "h": [
+    [
+     "h_v18668986",
+     0.4
+    ],
     [
      "h_00098",
      2.5
@@ -7517,31 +7690,6 @@
     ]
    ]
   },
-  "Kona, Hawaii": {
-   "n": "Kona, Hawaii",
-   "ll": [
-    19.6418,
-    -155.998
-   ],
-   "h": [
-    [
-     "h_01443",
-     9.9
-    ],
-    [
-     "h_00677",
-     20.7
-    ],
-    [
-     "h_01080",
-     21.2
-    ],
-    [
-     "h_01306",
-     36.5
-    ]
-   ]
-  },
   "Lima": {
    "n": "Lima",
    "ll": [
@@ -7733,6 +7881,31 @@
     [
      "h_00708",
      33.9
+    ]
+   ]
+  },
+  "Kona, Hawaii": {
+   "n": "Kona, Hawaii",
+   "ll": [
+    19.6418,
+    -155.998
+   ],
+   "h": [
+    [
+     "h_01443",
+     9.9
+    ],
+    [
+     "h_00677",
+     20.7
+    ],
+    [
+     "h_01080",
+     21.2
+    ],
+    [
+     "h_01306",
+     36.5
     ]
    ]
   },
@@ -8033,10 +8206,6 @@
    "pre": "Chiang Mai",
    "post": "Phuket"
   },
-  "13132099": {
-   "pre": "Bangkok",
-   "post": "Bangkok"
-  },
   "13140585": {
    "pre": null,
    "post": "Beijing"
@@ -8093,14 +8262,6 @@
   "17901102": {
    "pre": "Miami",
    "post": "Miami"
-  },
-  "18114464": {
-   "pre": "Mumbai",
-   "post": "Delhi"
-  },
-  "18132991": {
-   "pre": "Kona, Hawaii",
-   "post": "Honolulu"
   },
   "18136508": {
    "pre": "Barcelona",
@@ -8433,6 +8594,18 @@
   },
   "18662219": {
    "pre": "Vancouver",
+   "post": null
+  },
+  "18751178": {
+   "pre": "Panama City",
+   "post": "Boston"
+  },
+  "18751281": {
+   "pre": "Guilin",
+   "post": "Xi'an"
+  },
+  "18751284": {
+   "pre": "Edinburgh, Scotland",
    "post": null
   }
  }

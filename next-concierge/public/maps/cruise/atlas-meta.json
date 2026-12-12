@@ -93,7 +93,7 @@
     0,
     -152
    ],
-   "count": 149
+   "count": 147
   },
   "Norway, Fjords & Coast": {
    "name": "Norway, Fjords & Coast",
@@ -101,7 +101,7 @@
     66,
     12
    ],
-   "count": 86
+   "count": 95
   },
   "Amazon & South America": {
    "name": "Amazon & South America",
@@ -109,7 +109,7 @@
     -14,
     -66
    ],
-   "count": 218
+   "count": 217
   },
   "Central America & Panama": {
    "name": "Central America & Panama",
@@ -117,7 +117,7 @@
     9,
     -80
    ],
-   "count": 102
+   "count": 80
   },
   "Alaska & Yukon": {
    "name": "Alaska & Yukon",
@@ -125,7 +125,7 @@
     60.5,
     -149
    ],
-   "count": 172
+   "count": 173
   },
   "Arctic": {
    "name": "Arctic",
@@ -133,7 +133,7 @@
     78.5,
     16
    ],
-   "count": 418
+   "count": 487
   },
   "Northwest Passage": {
    "name": "Northwest Passage",
@@ -141,7 +141,7 @@
     74,
     -95
    ],
-   "count": 43
+   "count": 58
   },
   "Antarctica": {
    "name": "Antarctica",
@@ -149,7 +149,7 @@
     -64.5,
     -62
    ],
-   "count": 693
+   "count": 719
   },
   "Caribbean & Bermuda": {
    "name": "Caribbean & Bermuda",
@@ -157,7 +157,7 @@
     16,
     -66
    ],
-   "count": 67
+   "count": 68
   },
   "Galápagos": {
    "name": "Galápagos",
@@ -165,7 +165,7 @@
     -0.7,
     -90.5
    ],
-   "count": 1439
+   "count": 1452
   },
   "Mediterranean": {
    "name": "Mediterranean",
@@ -173,7 +173,7 @@
     39,
     14
    ],
-   "count": 244
+   "count": 248
   },
   "Other": {
    "name": "Other & Repositioning",
@@ -181,7 +181,7 @@
     28,
     -40
    ],
-   "count": 21
+   "count": 28
   },
   "Northern Europe & British Isles": {
    "name": "Northern Europe & British Isles",
@@ -189,7 +189,7 @@
     58,
     -3
    ],
-   "count": 124
+   "count": 153
   },
   "Asia & Mekong": {
    "name": "Asia & Mekong",
@@ -197,7 +197,7 @@
     14,
     105
    ],
-   "count": 190
+   "count": 202
   },
   "Atlantic Islands": {
    "name": "Atlantic Islands",
@@ -213,7 +213,7 @@
     48,
     -65
    ],
-   "count": 28
+   "count": 30
   },
   "Baja California": {
    "name": "Baja California",
@@ -221,7 +221,7 @@
     24,
     -111.5
    ],
-   "count": 70
+   "count": 75
   },
   "Africa & Indian Ocean": {
    "name": "Africa & Indian Ocean",
@@ -229,7 +229,7 @@
     -12,
     45
    ],
-   "count": 97
+   "count": 93
   },
   "US Rivers & Coast": {
    "name": "US Rivers & Coast",
@@ -253,7 +253,7 @@
     -50.5,
     -73.5
    ],
-   "count": 22
+   "count": 24
   },
   "Western Europe & Iberia": {
    "name": "Western Europe & Iberia",
@@ -261,7 +261,7 @@
     44,
     -7
    ],
-   "count": 46
+   "count": 53
   }
  }
 }
