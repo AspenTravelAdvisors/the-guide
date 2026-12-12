@@ -36,10 +36,12 @@ const OVERRIDE = arg('--max-shrink') != null ? Number(arg('--max-shrink')) : nul
  *   morning, legitimately.
  *
  *   The journey atlases lose departures as they sail. They also carry the merge's
- *   own 25% guard (MAX_ATLAS_SHRINK in merge-virtuoso-journeys.mjs), which asks a
- *   different question — that one compares against the curated base, this one
- *   against what is actually committed and serving — so the two are worth having
- *   together at the same limit.
+ *   own 25% guard (MAX_ATLAS_SHRINK in merge-virtuoso-journeys.mjs). That one
+ *   used to measure from the curated base, which the sync never rewrites, so
+ *   ordinary expiry ratcheted rail past it and blocked every nightly commit;
+ *   it now measures from the published atlas too. It stays because it acts
+ *   earlier — it leaves a short atlas unwritten, where this one only refuses to
+ *   commit what was written — and it is what protects a local merge run.
  */
 const DEFAULT_MAX_SHRINK = 0.10;
 const EXPIRES_IN_BATCHES = 0.30;

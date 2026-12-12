@@ -124,6 +124,16 @@ function heroFor(record, trip) {
  * atlas would lose more than a quarter of its journeys. Departures genuinely
  * expire, so some shrink is real — a quarter of an atlas disappearing overnight
  * is not.
+ *
+ * "Overnight" means against the atlas last published, not against the curated
+ * base. The base files are hand-made inputs the sync never rewrites, so a guard
+ * measured from them is a ratchet: ordinary expiry wears the atlas down a
+ * journey at a time until the gap crosses the limit, and from then on every
+ * night is refused and nothing new ever lands. Rail did exactly that — 135 in
+ * the base, 108 at its first sync, 100 three weeks later — and because a
+ * refusal fails the step, it took the whole nightly commit down with it, hotels
+ * and all, from 30 Nov until the baseline moved here. The base is still the
+ * fallback when there is nothing published yet to measure from.
  */
 const MIN_DETAIL_COVERAGE = 0.9;
 const MAX_ATLAS_SHRINK = 0.25;
@@ -284,6 +294,16 @@ const wanted = name => !ONLY || ONLY === name;
 const NON_PORT = /\((cruising|crossing)\)|day[- ]at[- ]sea|scenic cruising|at sea|air travel/i;
 const isPort = name => Boolean(name) && !NON_PORT.test(name);
 
+/**
+ * How many journeys an atlas holds as last published, or `fallback` when it has
+ * never been written. See the note on the guards above for why this, not the
+ * base, is the baseline.
+ */
+function publishedCount(rel, count, fallback) {
+  try { return count(read(rel)) || fallback; }
+  catch { return fallback; }
+}
+
 /** Refuse to shrink an atlas past the point where expiry explains it. */
 function guardShrink(atlas, next, before) {
   if (FORCE || !before) return true;
@@ -370,7 +390,7 @@ function buildSeaAtlas({ atlas, baseRel, outRel, publicRel }) {
     });
   }
 
-  if (!guardShrink(atlas, TRIPS.length, base.TRIPS?.length ?? 0)) return;
+  if (!guardShrink(atlas, TRIPS.length, publishedCount(outRel, d => d.TRIPS.length, base.TRIPS?.length ?? 0))) return;
   const out = { ...base, BRANDS, REGIONS, PORTS, TRIPS };
   writePair(outRel, publicRel, out);
   report.push(`${atlas}: ${TRIPS.length} trips (base had ${base.TRIPS?.length ?? 0}) · ${Object.keys(PORTS).length} ports` +
@@ -384,7 +404,8 @@ function buildExpedition() {
   const base = read('data/atlas/cruise/sailings.base.json');
   const sailings = CRUISES.filter(c => c.atlases.includes('expedition') && c.itinerary.length);
 
-  if (!guardShrink('expedition', sailings.length, base.rows.length)) return;
+  if (!guardShrink('expedition', sailings.length,
+    publishedCount('data/atlas/cruise/sailings.json', d => d.rows.length, base.rows.length))) return;
   const rows = sailings.map(c => [
     c.id,
     c.line ?? '',
@@ -807,7 +828,7 @@ function buildTourAtlas({ atlas, kind, baseRel, outRel, publicRel, admits }) {
     });
   }
 
-  if (!guardShrink(atlas, TRIPS.length, base.TRIPS?.length ?? 0)) return;
+  if (!guardShrink(atlas, TRIPS.length, publishedCount(outRel, d => d.TRIPS.length, base.TRIPS?.length ?? 0))) return;
 
   /*
    * Drop routes no surviving journey points at.
