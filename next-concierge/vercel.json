@@ -4,6 +4,10 @@
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ':(top)' ':(top,exclude)next-concierge/data/answers/scheduled.json'",
   "crons": [
     {
+      "path": "/api/cron/virtuoso-sync",
+      "schedule": "0 9 * * *"
+    },
+    {
       "path": "/api/watch/digest",
       "schedule": "0 13 * * *"
     }

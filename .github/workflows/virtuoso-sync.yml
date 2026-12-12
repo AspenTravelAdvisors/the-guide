@@ -9,17 +9,73 @@
 # VIRTUOSO_API_AES_KEY, VIRTUOSO_API_AES_IV.
 name: Virtuoso data sync
 
+# When it runs.
+#
+# GitHub's own `schedule` is best-effort, and on this repository it is not
+# close: this job's 09:00 start drifted from three hours late in September to
+# seventeen by December, with some nights skipped outright. So the timing lives
+# in Vercel Cron now. At 09:00 UTC it calls /api/cron/virtuoso-sync
+# (next-concierge/app/api/cron/virtuoso-sync/route.ts), which starts this
+# workflow through workflow_dispatch within the minute.
+#
+# The schedule below stays as a backstop, for a night when that call fails (an
+# expired token, a Vercel outage). Whenever GitHub gets round to firing it, the
+# `gate` job looks for a run already started in the current 09:00 slot that
+# succeeded or is still going, and stands the backstop down if it finds one. A
+# punctual run that FAILED does not count, so the backstop doubles as a retry.
 on:
   schedule:
-    - cron: '0 9 * * *'      # 09:00 UTC — 03:00 Aspen (MDT), well clear of the working day
-  workflow_dispatch:          # and on demand, from the Actions tab
+    - cron: '0 9 * * *'      # backstop only — 09:00 UTC, 02:00 Aspen in winter, 03:00 in summer
+  workflow_dispatch:          # Vercel Cron, daily; and on demand, from the Actions tab
 
 concurrency:
   group: virtuoso-sync        # never let two syncs race for the same commit
   cancel-in-progress: false
 
 jobs:
+  # Scheduled runs only: has today's sync already happened without us?
+  #
+  # Fails open. If the API cannot be asked, the sync runs; a second run on one
+  # night costs six minutes and a "no supplier changes" commit, while a missed
+  # night costs a day of freshness.
+  gate:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The slot this backstop belongs to: the most recent 09:00 UTC. A run
+          # GitHub fires at 02:00 the next morning still answers for yesterday.
+          now=$(date -u +%s)
+          slot=$(date -u -d "$(date -u +%F) 09:00" +%s)
+          if [ "$now" -lt "$slot" ]; then slot=$((slot - 86400)); fi
+          since=$(date -u -d "@$slot" +%Y-%m-%dT%H:%M:%SZ)
+
+          if ! found=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/virtuoso-sync.yml/runs" \
+                -f created=">=$since" -f per_page=50 \
+                --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)
+                       | select(.conclusion == \"success\" or .status != \"completed\")] | length"); then
+            echo "Could not list runs; syncing anyway."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "$found" -gt 0 ]; then
+            echo "A run since $since already succeeded or is in progress; standing down."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "No good run since $since; the backstop syncs."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   sync:
+    needs: gate
+    # `gate` is skipped on every non-scheduled run, which leaves its output empty
+    # and lets this through; only an explicit "false" holds it back.
+    if: ${{ !cancelled() && needs.gate.outputs.run != 'false' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write         # required to push the refreshed data back
