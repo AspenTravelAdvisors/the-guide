@@ -993,7 +993,7 @@
   "hasPromotion": false,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
-  "thumb": null,
+  "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18663225_2_0.webp",
   "images": [],
   "imageCount": 0,
   "propertyType": "Hotel or Resort",
@@ -4762,18 +4762,18 @@
   ],
   "promotions": [
    {
-    "id": "18649851",
-    "name": "11/11 限定 · 第 4 晚免費 / 2027 冬季，兩座城市同享獨家優惠。",
-    "endDate": "2027-02-18",
-    "exclusive": true,
-    "description": "優惠內容 • 入住 4 晚，僅需支付 3 晚房價 • 包含 Virtuoso 專屬禮遇 • 限時 15% 佣金 • 預訂 Almanac Suite 以上房型，即享免費來回接送服務 讓我們共同為您的客戶規劃下一次入住體驗。"
-   },
-   {
     "id": "18649797",
     "name": "双 11 限定 · 第 4 晚免费 / 2027 冬季，两座城市同享专属礼遇。",
     "endDate": "2027-02-18",
     "exclusive": true,
     "description": "优惠内容 • 入住 4 晚，仅需支付 3 晚房费 • 包含 Virtuoso 专属礼遇 • 限时 15% 佣金 • 预订 Almanac Suite 及以上房型，即可享受免费往返接送服务 让我们携手为您的客户规划下一次入住体验。"
+   },
+   {
+    "id": "18649851",
+    "name": "11/11 限定 · 第 4 晚免費 / 2027 冬季，兩座城市同享獨家優惠。",
+    "endDate": "2027-02-18",
+    "exclusive": true,
+    "description": "優惠內容 • 入住 4 晚，僅需支付 3 晚房價 • 包含 Virtuoso 專屬禮遇 • 限時 15% 佣金 • 預訂 Almanac Suite 以上房型，即享免費來回接送服務 讓我們共同為您的客戶規劃下一次入住體驗。"
    }
   ],
   "hasPromotion": true,
@@ -16569,18 +16569,18 @@
   ],
   "promotions": [
    {
-    "id": "18381933",
-    "name": "Awasi Trilogy",
-    "endDate": "2028-12-19",
-    "exclusive": false,
-    "description": "Combine three Awasi properties of your choice over a 12-night trip and enjoy a 15% discount on each individual property, plus three complimentary nights in connection cities Buenos Aires, Santiago, or Punta Arenas. - Minimum required nights at Awasi: 10 - Savings based on double occupancy - Not valid between December 20th and January 3rd"
-   },
-   {
     "id": "18381932",
     "name": "Across Biomes",
     "endDate": "2028-12-19",
     "exclusive": false,
     "description": "When combining two or more of our destinations, enjoy complimentary stays at our favourite hotels in connecting cities and benefit from the local know-how from our experts who will help create your tailor-made experience. - Minimum nights: 2 - Savings based on double occupancy. - Not valid between December 20th and January 3rd."
+   },
+   {
+    "id": "18381933",
+    "name": "Awasi Trilogy",
+    "endDate": "2028-12-19",
+    "exclusive": false,
+    "description": "Combine three Awasi properties of your choice over a 12-night trip and enjoy a 15% discount on each individual property, plus three complimentary nights in connection cities Buenos Aires, Santiago, or Punta Arenas. - Minimum required nights at Awasi: 10 - Savings based on double occupancy - Not valid between December 20th and January 3rd"
    }
   ],
   "hasPromotion": true,
@@ -57482,18 +57482,18 @@
   ],
   "promotions": [
    {
-    "id": "18394365",
-    "name": "Every 4th Night Free - The Suite Life",
+    "id": "16795227",
+    "name": "Fairmont Kea Lani Villa Experience - 4th Night Free",
     "endDate": "2026-12-19",
     "exclusive": false,
-    "description": "Experience the all-suite and villa luxury of Fairmont Kea Lani, Maui with our exclusive Virtuoso Preferred Advisor offer. Enjoy a complimentary fourth night, daily breakfast for two at Kea Lani restaurant, $100.00 food & beverage credit, early check-in and late check-out based on availability, plus a one-category upgrade up to Signature Ocean at check-in based on availability. Indulge in spacious suites, private pool villas, and the beauty of Wailea — and experience more of Maui at Fairmont Kea Lani."
+    "description": "Make yourselves at home in luxury beach villas with every fourth night free Steps from Polo Beach, the luxury beach villas at Fairmont Kea Lani Maui are perfect for family or multi-couple Wailea beach vacations. Choose from two-bedroom (1800 sq ft) or three-bedroom (2200 sq ft) beachfront two-story villas, complete with a full gourmet kitchen with dining area for six, spacious indoor living area with full entertainment system, two master bedrooms each with an oversize five piece Italian marble bathroom, and a private furnished courtyard with plunge pool and barbeque grill. Package Includes…"
    },
    {
-    "id": "18394364",
-    "name": "Your Villa Awaits - 4th Night Free",
+    "id": "16878981",
+    "name": "5th Night Free",
     "endDate": "2026-12-19",
     "exclusive": false,
-    "description": "As part of the Virtuoso Ultra-Luxe community, your private villa retreat awaits at Fairmont Kea Lani. Enjoy spacious residential-style villas with gourmet kitchens, private plunge pools, and expansive lanais — perfect for families or those seeking extra space and privacy. Each villa includes a complimentary fourth night, daily breakfast for 2 per bedroom, a welcome villa basket, $100.00 food & beverage credit, and valet parking. Your Maui home away from home — with every fourth night free."
+    "description": "Enjoy our all Suites Resort with a free night and a $100 Food & Beverage Credit. Also Available in all Villa Categories."
    },
    {
     "id": "18394363",
@@ -99391,16 +99391,8 @@
    "Sitting Area",
    "Turn Down Service"
   ],
-  "promotions": [
-   {
-    "id": "18109437",
-    "name": "Stay 7 Pay 5",
-    "endDate": "2026-12-19",
-    "exclusive": false,
-    "description": "Don’t let this exceptional opportunity slip away—this offer is available from August 01, 2026, to December 19, 2026, subject to availability. Discover the magic of Jean-Michel Cousteau Resort, where barefoot luxury and island bliss come together in perfect harmony. Now’s your chance to enjoy seven nights in paradise while only paying for five! This limited-time offer applies to all bure types and includes everything you’d expect from our signature nightly experience—creating the perfect opportunity to relax, recharge, and soak up a little more of Fiji’s natural beauty. Don’t just visit…"
-   }
-  ],
-  "hasPromotion": true,
+  "promotions": [],
+  "hasPromotion": false,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14328400_2_0.webp",
@@ -124624,16 +124616,8 @@
    "Slippers",
    "Turn Down Service"
   ],
-  "promotions": [
-   {
-    "id": "18619193",
-    "name": "Autumn Special",
-    "endDate": "2026-12-13",
-    "exclusive": false,
-    "description": "Autumn Special Accommodation Discount: 25% Stay Dates: November 15, 2026 – December 13, 2026. Terms & Conditions: 100% prepayment required, non-refundable. Non-combinable with other offers."
-   }
-  ],
-  "hasPromotion": true,
+  "promotions": [],
+  "hasPromotion": false,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16789840_2_2.webp",
@@ -128589,18 +128573,18 @@
     "description": "Enjoy 10% off accommodation and a complimentary connecting flight with Federal Airlines when you stay two or more nights at both Monwana Game Lodge and Lion Sands Ivory Lodge, creating a seamless safari journey between the Greater Kruger and Sabi Sand Nature Reserve. Details 10% off accommodation Complimentary connecting flight with Federal Airlines Promotion validity dates: 1 September 2025 - 30 April 202 Valid when staying two or more nights at both Monwana Game Lodge and Lion Sands Ivory Lodge Includes Monwana Residence and Fish Eagle Residence Applicable to FIT bookings only Subject to…"
    },
    {
-    "id": "18373395",
-    "name": "Friends Of MORE - Return Guest Promotion",
+    "id": "18373388",
+    "name": "StayMORE Promotion",
     "endDate": "2027-05-31",
     "exclusive": false,
-    "description": "Enjoy 10% off accommodation for returning guests and their accompanying family and friends when staying at Monwana. Details 10% off accommodation Valid for returning guests and their accompanying family and friends Applicable to FIT bookings only Subject to availability Block-out dates 20 December – 3 January Terms and Conditions Promotion applies to contracted STO rates only May be combined with other promotions Please reference the promotion when making your enquiry"
+    "description": "STAY 4 PAY 3: Enjoy an extra night on us when you stay four nights at Monwana Game Lodge. Details Book four nights and receive one complimentary night Valid at Monwana Game Lodge and Monwana Residence Applicable to FIT bookings only Maximum of 5 rooms / 10 guests per booking Subject to availability Block-out dates 1 June – 30 September 20 December – 3 January Terms and Conditions Promotion applies to contracted STO rates only Not valid on other negotiated rates Please reference the promotion when making your enquiry"
    },
    {
-    "id": "18373394",
-    "name": "DiscoverMORE",
+    "id": "18373392",
+    "name": "CelebrateMORE",
     "endDate": "2027-05-31",
     "exclusive": false,
-    "description": "Enjoy 10% off accommodation when you include Monwana Game Lodge as part of a journey across two or more MORE Collection properties. Details 10% off accommodation Valid when booking Monwana Game Lodge and one or more additional MORE Collection property Applicable to FIT bookings only Subject to availability Block-out dates 20 December – 3 January Terms and Conditions Promotion applies to contracted STO rates only Not valid in combination with other promotions Please reference the promotion when making your enquiry"
+    "description": "CelebrateMORE offers 25% off for milestone celebrations - including honeymoons, babymoons, milestone anniversaries and birthdays. Details Offer valid from 4 February 2026 - 31 May 2028 Subject to availability of rooms at time of booking Valid for FIT bookings only, maximum 5 rooms/10 guests Promotions apply to contracted STO rates only and exclude any other negotiated or discounted rates Valid for honeymoons, anniversaries and milestone celebrations Applicable at all MORE Collection properties (excluding all villas) Block-out dates: 20 December - 3 January Minimum three-night consecutive stay…"
    }
   ],
   "hasPromotion": true,
@@ -145531,7 +145515,7 @@
   "perksYear": 2026,
   "perksStale": false,
   "hideAmenities": false,
-  "description": "Contemporary living and Arab-Berber heritage merge at Park Hyatt Marrakech. Sixteen ochre-hued pavilions — centered around a pool-dotted courtyard — house 130 refined rooms and suites; book one with a private terrace and Atlas Mountain views. Traditional Moroccan dishes get redefined at the festive Tfaya brasserie, while the inviting living room serves tapas at sunset. The spa is a temple of wellness offering signature massages, hammam rituals, and holistic therapies. Enjoy privileges at the adjacent Al Maaden Golf Course, and you’re just 15 minutes from the UNESCO-designated Medina.",
+  "description": "Contemporary living and Arab-Amazigh heritage merge at Park Hyatt Marrakech. Sixteen ochre-hued pavilions — centered around a pool-dotted courtyard house, 130 refined rooms and suites; book one with a private terrace and Atlas Mountain views. Traditional Moroccan dishes get redefined at the festive Tfaya brasserie, while the inviting living room serves tapas at sunset. The spa is a temple of wellness offering signature massages, hammam rituals, and holistic therapies. Enjoy privileges at the adjacent Al Maaden Golf Course, and you’re just 15 minutes from the UNESCO-designated Medina.",
   "inTheKnow": "Ask the concierge to arrange a sunrise hot-air balloon flight over the Three Valleys, a Bedouin desert dinner or a visit to a traditional Berber village and local market before lunch in a family home.",
   "summary": "Luxury resort elegance with hidden Moroccan charms Park Hyatt Marrakech is ideally located, with stunning views of the Atlas Mountains and next to Al Maaden Golf course. Our spacious guestrooms and suites combine contemporary luxury with Marrakech’s hidden charms. Enjoy our resort facilities with tasteful dining venues, versatile Meeting Residence, a spacious spa with a well-equipped fitness center, kids club and swimming pools.",
   "rooms": [
@@ -146966,7 +146950,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 14,
+   "total": 15,
    "recommendedPercent": 100
   },
   "tags": [
@@ -147324,9 +147308,9 @@
   "images": [
    "https://media.virtuoso.com/m/Images/Brochures/4427_2_0.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4427_2_1.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/4427_2_2.jpg"
+   "https://media.virtuoso.com/m/Images/Brochures/4427_2_80.jpg"
   ],
-  "imageCount": 42,
+  "imageCount": 44,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 171,
   "nearestAirport": "Tokyo Haneda International (HND)",
@@ -147821,7 +147805,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/18222608_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/18222608_2_2.jpg"
   ],
-  "imageCount": 93,
+  "imageCount": 96,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 67,
   "nearestAirport": "Kisauni (ZNZ)",
@@ -147935,7 +147919,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/4450_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4450_2_2.jpg"
   ],
-  "imageCount": 62,
+  "imageCount": 87,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 138,
   "nearestAirport": "Zurich (ZRH)",
@@ -148116,7 +148100,7 @@
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early check-in / Late check-out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Located on the southern coast of Cypress, the award-winning Parklane, a Luxury Collection Resort & Spa earns every one of its accolades. Stay in one of the 274 rooms, suites, or villas designed by Harrods Interiors and adorned with art by Atelier 27 Paris. Dine on local gourmet cuisine and Mediterranean fusion at the six onsite restaurants. And indulge in signature spa treatments infused with ingredients like Himalayan pink salt and caviar after a day lounging on the resort’s secluded Blue Flag-designated beach.",
@@ -148320,7 +148304,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16360291_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16360291_2_2.jpg"
   ],
-  "imageCount": 45,
+  "imageCount": 93,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 24,
   "nearestAirport": "Malpensa (MXP)",
@@ -148569,7 +148553,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 4,
+   "total": 5,
    "recommendedPercent": 100
   },
   "tags": [
@@ -148908,7 +148892,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 33,
+   "total": 34,
    "recommendedPercent": 100
   },
   "tags": [
@@ -149902,7 +149886,7 @@
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Penha Longa Resort offers a rich historical experience as a former summer palace for Portuguese royalty. Explore ancient ruins and a 19th-century palace during your stay. With modern rooms featuring private balconies overlooking the lush Sintra region, you can enjoy both comfort and stunning views. Engage in outdoor activities, relax in the spa's meditation labyrinth, and indulge in Michelin-starred dining at Lab, Midori, and Eneko Lisboa. Designed by Robert Trent Jones Jr., the resort's 27-hole golf course is among Europe's best. Penha Longa Resort combines history, luxury, natural beauty, and amenities for an unforgettable retreat.",
@@ -150146,7 +150130,7 @@
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Perry Lane Hotel, a Luxury Collection Hotel, has reimagined the traditional Southern stay, offering a luxurious five-star experience. Guests get to be the life of the party, if they so choose, or sit back and watch the action from a cozy nook. Three impressive dining outlets lend the hotel a convivial vibe, from the Emporium Kitchen & Wine Market, with locally sourced ingredients, to the sultry vibes of Peregrin rooftop pool and bar to the charmingly offbeat Wayward. The expansive art collection is top-notch, featuring some of the best young artists in Savannah today.",
@@ -150410,8 +150394,12 @@
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18647978_2_0.webp",
-  "images": [],
-  "imageCount": 0,
+  "images": [
+   "https://media.virtuoso.com/m/Images/Brochures/18647978_2_0.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/18647978_2_1.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/18647978_2_2.jpg"
+  ],
+  "imageCount": 38,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 42,
   "nearestAirport": "Ibiza (IBZ)",
@@ -150587,7 +150575,7 @@
    "$100 USD equivalent in local currency Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "From your first glance, Phulay Bay elicits a sense of jaw-dropping awe and blissful joy. Designed for the discerning traveler, this exquisite eco-resort’s 54 villas meld seamlessly into their stunning environs while providing incredible indulgences. You’ll find spacious verandas with inviting lounges, indoor/outdoor baths, rain-forest showers, and 24-hour attention to your every whim. Explore the enchanting wonders that surround you – including the mazelike grounds. Take a class in Thai cooking or batik painting. And ask your personal butler to arrange a picnic on a nearby island.",
@@ -150666,7 +150654,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 4,
+   "total": 5,
    "recommendedPercent": 100
   },
   "tags": [
@@ -151738,7 +151726,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 29,
+   "total": 30,
    "recommendedPercent": 90
   },
   "tags": [
@@ -151996,7 +151984,7 @@
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Great Sugar Loaf Mountain is visible across the valley, between tall, elegant beech trees. The avenue slopes down, through woodland, before revealing the Palladian elegance and breathtaking views of Powerscourt Hotel Resort & Spa. It’s located on the famous Powerscourt Estate, one of Ireland’s finest, and you can explore the historic house, beautifully manicured garden, and the waterfall – the highest in Ireland. You may be just half an hour from Dublin, but you could be a million miles away.",
@@ -152245,7 +152233,7 @@
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (Not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, confirmed at time of booking (must provide arrival and departure time 72 hrs prior to date of arrival)"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "The Prince de Galles is a legendary jewel of the Parisian Art Deco movement and a five-star Luxury Collection Hotel. Since its inauguration in 1929, the hotel has excelled as a symbol of sophistication and grace. Situated on the prestigious Avenue George V, the hotel benefits from a premier location in the Golden Triangle, near the Champs-Elysées. Its 116 elegant rooms and 43 suites provide an intimate atmosphere for Paris’ most discerning travelers. Not to mention the Akira Back restaurant, which offers an elevated dining experience full of explosive flavours.",
@@ -153519,7 +153507,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16519292_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16519292_2_2.jpg"
   ],
-  "imageCount": 127,
+  "imageCount": 134,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 32,
   "nearestAirport": "Ngurah Rai International (DPS)",
@@ -153663,7 +153651,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16508159_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16508159_2_2.jpg"
   ],
-  "imageCount": 124,
+  "imageCount": 111,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 147,
   "nearestAirport": "Logan International (BOS)",
@@ -153788,7 +153776,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16383217_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16383217_2_2.jpg"
   ],
-  "imageCount": 166,
+  "imageCount": 176,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 132,
   "nearestAirport": "Doha Airport (DOH)",
@@ -153913,7 +153901,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/11275367_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/11275367_2_2.jpg"
   ],
-  "imageCount": 157,
+  "imageCount": 146,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 240,
   "nearestAirport": "Dubai (DXB)",
@@ -154033,7 +154021,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15518195_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15518195_2_2.jpg"
   ],
-  "imageCount": 76,
+  "imageCount": 79,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 106,
   "nearestAirport": "Frederic Chopin Airport (WAW)",
@@ -154304,7 +154292,7 @@
    "Green Globe"
   ],
   "reviews": {
-   "total": 7,
+   "total": 8,
    "recommendedPercent": 100
   },
   "tags": [
@@ -154337,12 +154325,12 @@
   "countryCode": "TUR",
   "vipUpgrades": [
    "Guaranteed upgrade at time of booking",
-   "Daily Buffet breakfast for up to two guests per bedroom, served via in-room dining",
+   "Daily Buffet breakfast for up to two guests per bedroom, served in Hotel Restaurant",
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full. Excludes spa retail items and car rental.)",
    "Stays of 5+ nights will receive an additional $100 Resort or Hotel credit (for a total of $200 during stay)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Set in one of the most desirable areas in Istanbul, Raffles Istanbul captivates with its stunning Bosphorus views and gorgeous art collection, themed the “Dream of Istanbul.” The Forbes Travel Guide five-star awarded property for the 3rd consecutive years is located within Zorlu Center, where upscale fashion, fine food, and the arts converge. Hotel offers breathtaking views from its private terraces and a personalized butler service anticipates and answers all your needs. A rejuvenating hammam journey at The Raffles SPA is worth the detour, along with mouthwatering bespoke cocktails at the Long Bar or an enticing pan-Asian dinner at Isokyo.",
@@ -154418,7 +154406,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/14949695_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/14949695_2_2.jpg"
   ],
-  "imageCount": 91,
+  "imageCount": 96,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 185,
   "nearestAirport": "Istanbul (IST)",
@@ -154532,7 +154520,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/18082134_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/18082134_2_2.jpg"
   ],
-  "imageCount": 82,
+  "imageCount": 95,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 50,
   "nearestAirport": "Sanganeer (JAI)",
@@ -154667,7 +154655,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16395467_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16395467_2_2.jpg"
   ],
-  "imageCount": 93,
+  "imageCount": 118,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 120,
   "nearestAirport": "London Heathrow (LHR)",
@@ -154757,7 +154745,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/14363642_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/14363642_2_2.jpg"
   ],
-  "imageCount": 118,
+  "imageCount": 120,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 32,
   "nearestAirport": "Ninoy Aquino Intl (MNL)",
@@ -154995,7 +154983,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/14857005_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/14857005_2_2.jpg"
   ],
-  "imageCount": 130,
+  "imageCount": 131,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 86,
   "nearestAirport": "Seychelles International Airport (SEZ)",
@@ -155129,7 +155117,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/4066_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4066_2_2.jpg"
   ],
-  "imageCount": 173,
+  "imageCount": 175,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 115,
   "nearestAirport": "Changi (SIN)",
@@ -155255,7 +155243,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16471274_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16471274_2_2.jpg"
   ],
-  "imageCount": 200,
+  "imageCount": 191,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 340,
   "nearestAirport": "Dubai Airport (DXB)",
@@ -155372,7 +155360,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16801208_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16801208_2_2.jpg"
   ],
-  "imageCount": 227,
+  "imageCount": 208,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 101,
   "nearestAirport": "Dabok (UDR)",
@@ -157255,9 +157243,14 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant (already included in property rates)",
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
+   "Early Check-In / Late Check-Out, subject to availability",
+   "Upgrade on arrival, subject to availability",
+   "Daily breakfast for up to two guests per bedroom, served in the restaurant (already included in property rates)",
+   "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
+   "Bookings in a Reschio House will receive a total of $500 USD equivalent Resort credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2027,
+  "perksYear": 2026,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Perfectly suited for romantics and history buffs alike, Hotel Castello di Reschio is a thousand-year-old castle-turned-hotel set on a 3,700-hundred-acre estate in the Umbrian countryside. Rooms, equipped with four-poster beds and marble and brass washbasins, radiate old-world Italian charm. And the onsite restaurant, Alle Scuderie boasts soaring ceilings, handcrafted furniture, and farm-to-table dishes made with locally foraged ingredients. There’s also a private swimming pool, state-of-the-art tennis courts, and stables that house the hotel’s purebred Spanish horses.",
@@ -157823,7 +157816,7 @@
    "Welcome amenity (sweet or savoury, depending on preference) with a hand written personalized welcome note (+Amenities for children or special celebrations when suitable)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Known as the Grande Dame of Sherbrooke Street, The Ritz-Carlton, Montréal has set the bar for luxury hotels in North America since 1912. Today, the property continues its reign following a $200 million transformation, from the rooftop pool and full-service Spa St. James, to the romantic cuisine at Maison Boulud and legendary Afternoon Tea at Palm Court. Enjoy the hotel’s close proximity to downtown’s high-end boutiques, galleries, museums, and main attractions, such as Mount Royal Park, Old Montréal, and the Old Port. Indulge in the newly renovated Dom Perignon Bar or the new Grand Marnier Lounge, with a curated cocktail menu.",
@@ -158852,7 +158845,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/5300680_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/5300680_2_2.jpg"
   ],
-  "imageCount": 372,
+  "imageCount": 373,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 370,
   "nearestAirport": "Leonardo da Vinci International (FCO)",
@@ -160146,7 +160139,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15680885_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15680885_2_2.jpg"
   ],
-  "imageCount": 52,
+  "imageCount": 54,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 413,
   "nearestAirport": "Hong Kong International (HKG)",
@@ -160760,7 +160753,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 26,
+   "total": 28,
    "recommendedPercent": 100
   },
   "tags": [
@@ -160859,7 +160852,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 1,
+   "total": 2,
    "recommendedPercent": 100
   },
   "tags": [
@@ -161828,11 +161821,11 @@
   "countryCode": "USA",
   "vipUpgrades": [
    "Upgrade on arrival, subject to availability",
-   "Daily breakfast credit of $45 per person, for up to two guests per bedroom, served in the restaurant and via in-room dining (credit is non-cumulative)",
+   "Daily breakfast credit of $90 per bedroom, served in the restaurant and via in-room dining (credit is non-cumulative)",
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "The Santa Cruz Mountains provide a stunning backdrop for the inspiring Bay Area views from Rosewood Sand Hill. The hotel’s 121 elegant guest rooms and suites, surrounded by fragrant courtyard gardens, are perched on hillside tiers in the relaxed style of California ranch architecture. All offer private balconies or terraces, sumptuous marble baths, original artwork, and high-tech amenities. Madera restaurant features modern, farm-to-table cuisine with ingredients sourced from local growers, while Sense®, A Rosewood Spa draws ingredients for natural treatments from the abundant resources of the California coast.",
@@ -162094,11 +162087,11 @@
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3811_2_0.webp",
   "images": [
-   "https://media.virtuoso.com/m/Images/Brochures/3811_2_46.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/3811_2_7.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/3811_2_6.jpg"
+   "https://media.virtuoso.com/m/Images/Brochures/3811_2_0.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/3811_2_6.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/3811_2_9.jpg"
   ],
-  "imageCount": 39,
+  "imageCount": 28,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 98,
   "nearestAirport": "W. A. Mozart (SZG)",
@@ -162371,7 +162364,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 30,
+   "total": 31,
    "recommendedPercent": 97
   },
   "tags": [
@@ -164143,8 +164136,8 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 20,
-   "recommendedPercent": 85
+   "total": 21,
+   "recommendedPercent": 86
   },
   "tags": [
    "adventure",
@@ -165164,13 +165157,6 @@
   ],
   "promotions": [
    {
-    "id": "18237620",
-    "name": "The Autumn Escape",
-    "endDate": "2026-12-16",
-    "exclusive": false,
-    "description": "Stay four (4) nights and receive the elements of one of the three fabulous offers: Romance | Golf | Spa & Wellness OR Receive a Food & Beverage credit of US $1,200.00 for a stay of seven (7) or more nights. Only one (1) offer is applicable per booking and offers are not combinable. Room rates start at US $10,710.00 for a seven (7) night stay in an Orchid Room. Offer available on all categories of rooms and suites using the appropriate FALL rates. (Excluding The Sandy Lane Suite and The Villa) All rates are quoted in US Dollars, per room, per night and are subject to change without notice. All…"
-   },
-   {
     "id": "18637850",
     "name": "Family Fun",
     "endDate": "2027-10-15",
@@ -165178,11 +165164,18 @@
     "description": "With a wealth of recreation and activities for every age, the entire family can have the perfect holiday at Sandy Lane. Everyone in the family can enjoy superb golf, tennis, water sports and of course, the beautiful beach. The Treehouse Club is dedicated to fun and entertainment for our youngest guests. Magical memories are made here. Offer includes: Stay 7 nights for the price of 6 or stay 13 nights for the price of 11. One knee-boarding, waterskiiing or towable ride per person. * (2 when staying 13 nights or more). Complimentary dinner for children aged 3 to 12 inclusive at Bajan Blue. One…"
    },
    {
-    "id": "18637859",
-    "name": "The Spa and Wellness Package",
+    "id": "18636623",
+    "name": "The Family Package",
     "endDate": "2027-10-31",
     "exclusive": false,
-    "description": "Achieve a sense of mental, physical and spiritual balance, and satisfy the universal yearning for rest, relaxation and rejuvenation. Offer includes: One full cardiovascular fitness assessment per person using FiTech technology. One 60 minute treatment inclusive of our signature Bajan Brown Sugar Body Scrub and a therapeutic head massage per person (2 when staying 8 nights or more). ** One Sandy Lane 60 minute full body massage per person using specialty detox oils * (2 when staying 8 nights or more). Unlimited complimentary use of the sauna, steam and cold treatment rooms. Dinner for two in…"
+    "description": "The Family Package is the perfect getaway for the adventurous, sophisticated family, combining luxurious accommodations with endless possibilities for recreation. Offer includes: Up to 3 children aged 16 years and under can share a 2nd room at 50% off adult cost. Unlimited use of The Treehouse Club. A gift in room for each child on arrival. Complimentary dinner for children aged 3 to 12 inclusive for the summer. Sports Camp: 29 May to 05 June; 24 to 31 July; 14 to 21 Aug & 23 to 30 Oct 2027. Rates start at US $2,122.50 per two rooms, per night. All rates include full breakfast; in room…"
+   },
+   {
+    "id": "18637851",
+    "name": "The Golf Package",
+    "endDate": "2027-10-31",
+    "exclusive": false,
+    "description": "Enjoy daily access to the lush, rolling greens of our championship, Tom Fazio designed golf courses. Wherever you play, you will be enchanted by the spectacular natural beauty of the terrain and the stunning views of Barbados' platinum coast. Offer includes: 3 days of golf for a stay of 4 to 7 nights (A total of 3 rounds per person at The Country Club). 5 days of golf for a stay of 8 to 10 nights (A total of 5 rounds per person at The Country Club). 7 days of golf for a stay of 11 nights or more (A total of 7 rounds per person at The Country Club). One round of golf daily at The Old Nine per…"
    }
   ],
   "hasPromotion": true,
@@ -165458,7 +165451,7 @@
    "Complimentary round trip Mykonos Airport and Mykonos Port shared transfers (private transfers for our villa guests)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Perched on a private peninsula in Ornos Bay, Santa Marina with its own private sandy beach is the place to stay in Mykonos. Nestled on a private peninsula in Ornos Bay, with its own sandy beach and endless views of a sun-drenched horizon, Santa Marina, Mykonos is a very special place. Only 10 minutes from the airport, port and Mykonos Town, Santa Marina, Mykonos, is in close reach of everything while also set apart: a tranquil, and sun-tinged escape. The resort’s 117 Rooms Suites and Villas, all designed in a luxurious and chic style, are punctuated by lush gardens and two show-stopping infinity and balconies open onto vast sea panoramas.",
@@ -166314,7 +166307,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/17900880_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/17900880_2_2.jpg"
   ],
-  "imageCount": 176,
+  "imageCount": 208,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 118,
   "nearestAirport": "Charles De Gaulle (CDG)",
@@ -166764,7 +166757,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 71,
+   "total": 72,
    "recommendedPercent": 97
   },
   "tags": [
@@ -167019,12 +167012,12 @@
   "adminRegion": "Hawaii",
   "countryCode": "USA",
   "vipUpgrades": [
-   "Upgrade on arrival, subject to availability",
+   "Upgrade on arrival, subject to availability (excludes Specialty Suites)",
    "Daily breakfast credit of $58 per person, for up to two guests per bedroom, served in Sensei by Nobu (credit is non-cumulative)",
    "$100 USD equivalent Resort or Hotel credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": true,
   "description": "Rich traditions in wellness combine with serene architecture and lush gardens to create a wellness retreat at this island sanctuary. Step into your private spa hale, onsen bath, or light-filled room that harmonizes with the tropical landscape. Experts will craft a customized program that balances wellness, culture, recreation, and technology to guide your journey to greater well-being. Reinvigoration is paramount, with endless adventures designed to energize and soothe. Try the outdoor rain-forest shower, jungle canopy zip-line course, or rhythmic yoga. Then refuel with fresh dishes at Nobu for Lāna‘i.",
@@ -167071,8 +167064,8 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 22,
-   "recommendedPercent": 95
+   "total": 23,
+   "recommendedPercent": 96
   },
   "tags": [
    "adventure",
@@ -167160,16 +167153,8 @@
    "Turn Down Service",
    "Wheelchair Accessible"
   ],
-  "promotions": [
-   {
-    "id": "18621759",
-    "name": "Buy 4 Nights, Get 1 Free",
-    "endDate": "2026-12-17",
-    "exclusive": false,
-    "description": "A longer stay offers more spaces to move at your own pace. For a limited time, book a five-night Self-Guided Stay and enjoy the final night on us. Please note that arrivals on Mondays and Tuesdays are not eligible. Available until December 17, 2026 Deposit Policy: Two nights room and tax at the time of booking, and full deposit 14 days prior to arrival. Cancellation Policy: 14 days prior to arrival for full refund."
-   }
-  ],
-  "hasPromotion": true,
+  "promotions": [],
+  "hasPromotion": false,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16809330_2_0.webp",
@@ -167408,7 +167393,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 48,
+   "total": 49,
    "recommendedPercent": 98
   },
   "tags": [
@@ -167449,35 +167434,35 @@
   "perksStale": false,
   "hideAmenities": false,
   "description": "Embark on a hyper-personalized, results-driven health journey with SHA, the world’s most recognized brand in longevity and scientific wellbeing. Unlock your potential and enhance your health at its world-class longevity destinations, where science and soul converge. With nearly two decades of leadership in health optimization, SHA integrates cutting-edge longevity science with a vibrant, healthy lifestyle as the foundation for lasting health and vitality. SHA offers an unmatched, comprehensive range of treatments and one-on-one sessions with experts across 50 medical and holistic specialties.",
-  "inTheKnow": "Isla Mujeres, a premier destination for snorkeling and diving along the world’s second-largest barrier reef. On the way, explore the El Meco archaeological site, a hidden gem of ancient Mayan culture",
+  "inTheKnow": "Come for the treatments, leave with the know-how. SHA gives guests the tools to make lasting changes, long after their stay.",
   "summary": "Our Story... SHA was born as a result of the personal experience of someone who, after suffering from health problems for more than thirty years, recovered his quality of life thanks to an adequate diet and different natural therapies, together with the latest advances in western medicine. A story that transformed his life, and now that of many others. SHA is the result of a transformative personal experience. After years of medical issues, and faced with a troubling diagnosis, Alfredo Bataller Parietti managed to recover his health thanks to integrative medicine, particularly healthy and healing nutrition. Amazed by the impact food and certain therapies have on health, he felt the need to…",
   "rooms": [
    {
-    "name": "Oceanfront Two-Storey Royal Suite",
-    "description": "SHA’s most exclusive three bedroom suite has been designed with exquisite attention to detail to guarantee a unique and unforgettable stay. Comfort,…"
+    "name": "Oceanfront Royal Suite",
+    "description": "SHA’s most exclusive Oceanfront Royal Suite, spanning up to 640 m², is an exceptional duplex suite designed with exquisite attention to detail. It features a…"
    },
    {
     "name": "Oceanfront Presidential Suite",
-    "description": "Elegance made two bedroom suite in one of SHA Wellness Clinic Mexico’s finest accommodations. A space designed with the latest in comfort and technology. Every…"
+    "description": "An elegant Oceanfront Presidential Suite, spanning up to 225 m² and thoughtfully designed with independent living spaces, combining refined elegance with the…"
    },
    {
-    "name": "Oceanfront Penthouse ",
-    "description": "These residences are available in various configurations, including two, three, and four bedrooms. They are uniquely designed for enjoying the environment. The…"
-   },
-   {
-    "name": "Oceanfront Two-Storey Penthouse",
-    "description": "These residences are available in various configurations, including three, and four bedrooms. They are uniquely designed for enjoying the environment. The…"
-   },
-   {
-    "name": "Beachfront Founder’s Residence",
+    "name": "Oceanfront Penthouse Residence 2 Bedroom",
     "description": "These residences are uniquely designed for enjoying the environment. The bedrooms are inviting, the kitchen is fully equipped, and each residence includes a…"
    },
    {
-    "name": "Beachfront Residence",
-    "description": "Expansive three bedroom residences located on the first floor with all the luxury details including a private infinity pool and a private garden. A residence…"
+    "name": "Two Story Penthouse Residence w/Pool",
+    "description": "The Beachfront Founder’s Residence represents the ultimate expression of the SHA lifestyle, featuring spacious bedrooms, a fully equipped kitchen, and the…"
+   },
+   {
+    "name": "Oceanfront Penthouse Residence 3 Bedroom",
+    "description": "These residences are uniquely designed for enjoying the environment. The bedrooms are inviting, the kitchen is fully equipped, and each residence includes a…"
+   },
+   {
+    "name": "Oceanfront Premier Residence (2 Bedroom)",
+    "description": "Spacious 2-bedroom residence on the first floor with all the luxury details. A residence that stands out for its spaciousness and its exclusive direct access…"
    }
   ],
-  "roomTypeCount": 11,
+  "roomTypeCount": 17,
   "roomAmenities": [
    "Air Conditioning",
    "Balcony/Lanai/Terrace",
@@ -167967,8 +167952,8 @@
   "city": "Istanbul",
   "address": "Sinanpasa Mah",
   "postalCode": "34353",
-  "lat": 41.0407,
-  "lng": 29.006,
+  "lat": 41.0406,
+  "lng": 29.0052,
   "region": "mediterranean",
   "adminRegion": "Istanbul",
   "countryCode": "TUR",
@@ -167982,9 +167967,9 @@
   "perksYear": 2026,
   "perksStale": false,
   "hideAmenities": false,
-  "description": "Centrally located by the Bosphorus and close to shopping, sightseeing, and historic districts, Shangri-La Bosphorus, Istanbul offers sanctuary in each of its 186 luxurious guest rooms and suites, while the restaurants provide exceptional dining experiences. Shang Palace is the hotel’s signature restaurant and Shangri-La’s culinary introduction to the city. Guests savor only the best Chinese-Cantonese dishes in a refined atmosphere. CHI The Spa introduces traditional Asian healing philosophies with its treatments, based upon the principles of restoring balance and harmony to the mind and body.",
-  "inTheKnow": "Book the hotel’s Rolls-Royce Ghost limousine for your airport transfer or to discover your destination in style.",
-  "summary": "Shangri-La Group's first property in Turkey, Shangri-La Bosphorus, Istanbul is built in 12 stories, six of which are underground to protect the historic façade. The building is the second-tallest on the coast after the Dolmabahce Palace, and opened May 11, 2013. This 186-room luxury hotel is located between the Dolmabahce Palace and the Maritime Museum on the European shore of the Bosphorus Strait – the 30-kilometre stretch of water separating Europe and Asia. Set within the Besiktas district, the shopping and transport hub of Istanbul, the hotel is close to the city's financial district and the Istanbul Convention and Exhibition Centre. Rooms & Suites Shangri-La Bosphorus, Istanbul offers…",
+  "description": "Where East meets West, Shangri-La Bosphorus, Istanbul offers a distinctive luxury experience on the shores of the Bosphorus. Spacious accommodations, exceptional waterfront terraces, exclusive Horizon Club privileges and dedicated butler service in select suites elevate the art of personalised hospitality. From award-winning Cantonese cuisine and the signature Peking Duck experience at Shang Palace to the rich Anatolian culinary heritage and farm-to-table philosophy at IST TOO. Authentic Turkish hammam rituals at CHI, The Spa, private yacht journeys along the Bosphorus.",
+  "inTheKnow": "For an extraordinary Istanbul stay, reserve the Barbaros Suite, Dolmabahçe Suite or Shangri-La Suite to enjoy breathtaking Bosphorus views from your private balcony, exclusive Horizon Club privileges.",
+  "summary": "Where Europe meets Asia, Istanbul brings together centuries of history, vibrant culture and contemporary sophistication. Set along the shores of the Bosphorus in a historic building dating back to 1929, Shangri-La Bosphorus, Istanbul opened in 2013 as Shangri-La Group's first property in Türkiye, bringing its signature Asian hospitality to one of the world's most captivating destinations. Ideally located in the heart of Beşiktaş, between Dolmabahçe Palace and the Naval Museum and within easy reach of Galataport Istanbul cruise terminal, the hotel combines timeless elegance, captivating Bosphorus views and an exceptional gateway to Istanbul's rich cultural heritage. Rooms & Suites The hotel…",
   "rooms": [
    {
     "name": "Executive Suite",
@@ -168052,11 +168037,11 @@
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11155177_2_0.webp",
   "images": [
-   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_39.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_11.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_7.jpg"
+   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_54.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_12.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/11155177_2_55.jpg"
   ],
-  "imageCount": 85,
+  "imageCount": 54,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 186,
   "nearestAirport": "Istanbul (IST)",
@@ -169141,7 +169126,7 @@
    "ISO 14001"
   ],
   "reviews": {
-   "total": 25,
+   "total": 26,
    "recommendedPercent": 88
   },
   "tags": [
@@ -169255,7 +169240,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 51,
+   "total": 52,
    "recommendedPercent": 98
   },
   "tags": [
@@ -169325,7 +169310,7 @@
     "description": "Contemporary luxury set amidst the vibrant city The Executive Suite connected to a well-appointed Deluxe Room offers a premier haven of contemporary comforts,…"
    }
   ],
-  "roomTypeCount": 10,
+  "roomTypeCount": 11,
   "roomAmenities": [
    "Air Conditioning",
    "Balcony/Lanai/Terrace",
@@ -169515,7 +169500,7 @@
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (not applicable at GONG Bar, not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early check-in / Late check-out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "Feel an unparalleled connection to Shangri-La The Shard, London located in one of the world’s most iconic buildings and the city’s hot spot for foodies and culture. View the buzzing capital from floor-to-ceiling windows in the 202 rooms and suites that showcase stunning cityscape vistas. Refined materials and Asian touches create a Zen-like tranquility, and many rooms have a bathtub with a view. Enjoy the Skypool’s panorama, try the 24-hour gym, or relax with an in-room massage. The hotel is also home to London’s highest Afternoon Tea experience, with ingredients sourced from local Borough Market, and the highest bar.",
@@ -169733,7 +169718,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/6562812_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/6562812_2_2.jpg"
   ],
-  "imageCount": 74,
+  "imageCount": 75,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 200,
   "nearestAirport": "Tokyo Haneda International (HND)",
@@ -169748,7 +169733,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 11,
+   "total": 12,
    "recommendedPercent": 100
   },
   "tags": [
@@ -170641,7 +170626,7 @@
    "$100 Hotel Credit once during stay, applicable toward Spa Treatment or Food & Beverage (not applicable toward spa product or parking; not combinable, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "When sand and sea beckon, head for Shutters on the Beach, a boutique-style getaway that feels more like your own lavish seaside cottage than a traditional hotel. The serenity of the interiors and guest rooms is complemented by modern technological amenities and the impeccable service of a gracious staff. Don’t miss ONE Spa, with its menu of signature therapies featuring Luzern, Omorovicza, and Biologique Recherche products. One Pico is the hotel’s signature restaurant, with a market-fresh menu and panoramic ocean and coastline views.",
@@ -170853,7 +170838,10 @@
    "Sophisticated"
   ],
   "sustainability": [],
-  "reviews": null,
+  "reviews": {
+   "total": 1,
+   "recommendedPercent": 100
+  },
   "tags": [
    "city-life",
    "contemporary",
@@ -171012,7 +171000,7 @@
  {
   "id": "h_01770",
   "vid": "15334830",
-  "name": "Sierra Grande, A Ted Turner Retreat",
+  "name": "Sierra Grande, a Ted Turner Retreat",
   "brand": null,
   "chain": "Ted Turner Reserves",
   "program": "Virtuoso",
@@ -171197,7 +171185,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15263543_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15263543_2_2.jpg"
   ],
-  "imageCount": 139,
+  "imageCount": 187,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 496,
   "nearestAirport": "San Antonio International (SAT)",
@@ -171693,7 +171681,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 7,
+   "total": 8,
    "recommendedPercent": 100
   },
   "tags": [
@@ -174110,12 +174098,12 @@
   "summary": "Six Senses Laamu is the only resort in the Maldives’ southern Laamu Atoll. An inter-island plane trip brings you to a paradise with 94 sustainable villas set over the lagoon and on the island. Yin Yang, the Maldives’ most famous surfing wave breaks just offshore. There are nearby beginner’s waves and snorkeling is available in the house reef among exotic marine life and dolphins. Chefs prepare dishes created from produce grown in the island's organic gardens, enhanced by tropical vistas. The Six Senses Spa’s highly skilled therapists and visiting practitioners provide a comprehensive range of award-winning signature treatments, rejuvenation and wellness specialties. Travelling time - From…",
   "rooms": [
    {
-    "name": "Lagoon Beach Villa",
+    "name": "Lagoon Beach Villa with Pool",
     "description": "Lagoon Beach Villa Located on the beachfront, with a panoramic upper dining deck at treetop level and viewing platform Private access to the beach Private…"
    },
    {
-    "name": "Ocean Beach Villa",
-    "description": "Ocean Beach Villa Private access to the beach Private garden with daybeds Panoramic upper dining deck at treetop level and viewing platform Face towards the…"
+    "name": "Family Ocean Beach Villa with Pool",
+    "description": "Family Ocean Beach Villa with Pool Private access to the beach Private garden with daybeds Panoramic upper dining deck at treetop level and viewing platform…"
    },
    {
     "name": "Ocean Beach Villa with Pool",
@@ -174134,7 +174122,7 @@
     "description": "Laamu Water Villa Outdoor relaxing platform with day beds, sun lounges and over-water netting Panoramic upper dining deck and viewing platform with day beds…"
    }
   ],
-  "roomTypeCount": 8,
+  "roomTypeCount": 18,
   "roomAmenities": [
    "Air Conditioning",
    "Balcony/Lanai/Terrace",
@@ -174441,7 +174429,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16648038_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16648038_2_2.jpg"
   ],
-  "imageCount": 22,
+  "imageCount": 21,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 96,
   "nearestAirport": "Ciampino (CIA)",
@@ -174851,7 +174839,7 @@
    "Science Based Targets initiative (SBTi)"
   ],
   "reviews": {
-   "total": 5,
+   "total": 6,
    "recommendedPercent": 100
   },
   "tags": [
@@ -175094,7 +175082,7 @@
   "vid": "6163721",
   "name": "SKYLOFTS at MGM Grand",
   "brand": null,
-  "chain": "MGM Resorts International Operations, Inc.",
+  "chain": "MGM Destinations",
   "program": "Virtuoso",
   "category": "City Hotel",
   "country": "United States",
@@ -175346,7 +175334,7 @@
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
   "description": "With unrivaled views across Beverly Hills, the expansive rooftop pool deck sits handsomely on the hotel’s sixth floor offering a seductive environment of glamour and comfort with two reflecting pools!",
@@ -175499,7 +175487,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15991908_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15991908_2_2.jpg"
   ],
-  "imageCount": 107,
+  "imageCount": 122,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 130,
   "nearestAirport": "Auckland International Airport (AKL)",
@@ -175741,7 +175729,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16340288_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16340288_2_2.jpg"
   ],
-  "imageCount": 99,
+  "imageCount": 109,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 251,
   "nearestAirport": "Adelaide International Airport (ADL)",
@@ -175861,7 +175849,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/18280702_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/18280702_2_2.jpg"
   ],
-  "imageCount": 229,
+  "imageCount": 204,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 563,
   "nearestAirport": "Incheon (ICN)",
@@ -175962,10 +175950,10 @@
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16307777_2_0.webp",
   "images": [
    "https://media.virtuoso.com/m/Images/Brochures/16307777_2_0.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/16307777_2_1.jpg",
-   "https://media.virtuoso.com/m/Images/Brochures/16307777_2_2.jpg"
+   "https://media.virtuoso.com/m/Images/Brochures/16307777_2_10.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/16307777_2_11.jpg"
   ],
-  "imageCount": 93,
+  "imageCount": 107,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 172,
   "nearestAirport": "Auckland International Airport (AKL)",
@@ -176195,7 +176183,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16817821_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16817821_2_2.jpg"
   ],
-  "imageCount": 131,
+  "imageCount": 119,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 175,
   "nearestAirport": "Arpt. Jorge Newbery (AEP)",
@@ -176298,7 +176286,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/4601_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4601_2_2.jpg"
   ],
-  "imageCount": 133,
+  "imageCount": 132,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 415,
   "nearestAirport": "Chicago O'hare International (ORD)",
@@ -176514,7 +176502,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/18067789_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/18067789_2_2.jpg"
   ],
-  "imageCount": 185,
+  "imageCount": 181,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 150,
   "nearestAirport": "Frankfurt International Airport (FRA)",
@@ -176624,7 +176612,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/16395455_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/16395455_2_2.jpg"
   ],
-  "imageCount": 153,
+  "imageCount": 145,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 113,
   "nearestAirport": "Temae Airport (MOZ)",
@@ -176874,7 +176862,7 @@
    "Green Key"
   ],
   "reviews": {
-   "total": 9,
+   "total": 11,
    "recommendedPercent": 100
   },
   "tags": [
@@ -176976,7 +176964,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/4073_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4073_2_2.jpg"
   ],
-  "imageCount": 233,
+  "imageCount": 108,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 358,
   "nearestAirport": "Noibai International (HAN)",
@@ -177206,7 +177194,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/4316_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/4316_2_2.jpg"
   ],
-  "imageCount": 332,
+  "imageCount": 319,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 126,
   "nearestAirport": "Rafael Nunez (CTG)",
@@ -177332,7 +177320,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/11185790_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/11185790_2_2.jpg"
   ],
-  "imageCount": 235,
+  "imageCount": 223,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 179,
   "nearestAirport": "Amsterdam-Schiphol (AMS)",
@@ -177347,7 +177335,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 118,
+   "total": 119,
    "recommendedPercent": 97
   },
   "tags": [
@@ -177468,7 +177456,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15996396_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15996396_2_2.jpg"
   ],
-  "imageCount": 231,
+  "imageCount": 249,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 275,
   "nearestAirport": "Internacional Benito Juarez (MEX)",
@@ -177601,7 +177589,7 @@
   ],
   "sustainability": [],
   "reviews": {
-   "total": 2,
+   "total": 3,
    "recommendedPercent": 100
   },
   "tags": [
@@ -177693,7 +177681,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/14721761_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/14721761_2_2.jpg"
   ],
-  "imageCount": 173,
+  "imageCount": 166,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 396,
   "nearestAirport": "Franz Josef Strauss (MUC)",
@@ -177710,7 +177698,7 @@
    "Green Key"
   ],
   "reviews": {
-   "total": 32,
+   "total": 33,
    "recommendedPercent": 91
   },
   "tags": [
@@ -177813,7 +177801,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/3100_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/3100_2_2.jpg"
   ],
-  "imageCount": 203,
+  "imageCount": 198,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 148,
   "nearestAirport": "Charles De Gaulle (CDG)",
@@ -178032,7 +178020,7 @@
    "https://media.virtuoso.com/m/Images/Brochures/15878852_2_1.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/15878852_2_2.jpg"
   ],
-  "imageCount": 168,
+  "imageCount": 166,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 590,
   "nearestAirport": "Kingsford Smith Airport (SYD)",
@@ -178425,12 +178413,12 @@
    "Suite Bookings will receive an addition $100 USD Resort or Hotel credit (for a total of $250 during stay)",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
-  "perksYear": 2026,
+  "perksYear": 2027,
   "perksStale": false,
   "hideAmenities": false,
-  "description": "Solaz, a Luxury Collection Resort, Los Cabos is an architectural jewel designed in harmony with its seaside environment. It is perched right on the beach between Cabo San Lucas and San José del Cabo and has five a la carte restaurants and five bars renowned for transformative gastronomic offerings using local organic ingredients and fresh seafood from the Sea of Cortez. The Resort hosts more than 400 works of art by the renowned Mexican artist Cesar López-Negrete, which inhabit the common areas, restaurants, and each of its 145 rooms and suites.",
-  "inTheKnow": "Ask about destination discoveries and immerse your senses in landscape design, art, and architecture – or explore the more than 145 indigenous species of native flora throughout Solaz Resort.",
-  "summary": "Solaz, a Luxury Collection Resort, Los Cabos is an architectural jewel designed in harmony with its seaside environment, with 1300 linear ft of beach with pristine blue waters and golden sand. It is perched in a privileged area right between the two towns of Cabo San Lucas and San José del Cabo. The Resort was conceived by the internationally acclaimed architecture firm Sordo Madaleno. It hosts more than 400 works of art by the renowned Mexican artist Cesar López-Negrete, which inhabit the common areas, restaurants, and each of its 145 rooms and suites. Its landscaping carried out by Jerónimo Gabayet, is made up solely of endemic flora representative of the Baja desert. Renowned for its…",
+  "description": "First resort in Mexico to earn the Forbes Responsible Hospitality Badge. Green Key International Certified. Home to Baja California Sur's only thalassotherapy spa circuit. Exclusive Gabinete del Barco Museum, unique in Los Cabos. Private art collection featuring more than 400 original works by César López-Negrete. Immersive culinary experiences rooted in local Baja ingredients and traditions.",
+  "inTheKnow": "Recommend Solaz to travelers looking for a luxury resort that offers more than a beach vacation. Its combination of art, culture, sustainability, local gastronomy, wellness, and exclusive destination.",
+  "summary": "Solaz, A Luxury Collection Resort, Los Cabos is an architectural masterpiece where the desert meets the Sea of Cortez, offering an immersive expression of Baja California Sur through culture, gastronomy, wellness, and sustainability. Ideally located along the Golden Corridor between Cabo San Lucas and San José del Cabo, the resort was designed by renowned Mexican architecture firm Sordo Madaleno to blend seamlessly with its natural surroundings and provide guests with an authentic connection to the destination. Home to 145 contemporary guestrooms, suites, residences, and Villa Solaz, the resort showcases a remarkable private art collection by celebrated Mexican artist César López-Negrete,…",
   "rooms": [
    {
     "name": "Penthouse Baja Suite",
@@ -180412,19 +180400,19 @@
   "nearestAirportMiles": 7,
   "experiences": [
    "City Life",
-   "Local Immersion",
+   "Landmarks",
    "Wellness"
   ],
   "vibes": [
-   "Sophisticated"
+   "Hip"
   ],
   "sustainability": [],
   "reviews": null,
   "tags": [
    "city-life",
    "contemporary",
-   "local-immersion",
-   "sophisticated",
+   "hip",
+   "landmarks",
    "spa",
    "urban",
    "wellness"
@@ -187258,16 +187246,8 @@
    "Slippers",
    "Turn Down Service"
   ],
-  "promotions": [
-   {
-    "id": "18352206",
-    "name": "Begin the new year with a retreat that truly transforms",
-    "endDate": "2026-12-12",
-    "exclusive": false,
-    "description": "At The Capra, wellbeing isn’t a trend, it’s a deeply personalized journey. Our Peak Health Retreats start with a one-to-one consultation to understand your goals: deep rest, hormonal balance, athletic recovery, or a full lifestyle reset. From there, we co-create a program tailored entirely to the client— designed not just for a few days of relaxation, but for long-lasting, sustainable change. 🌿 A Day in Your Retreat Might Look Like: • 08:00 – Breathwork, yoga, mobility or strength activation • 09:00 – Peak Health Breakfast • 10:00 – Guided alpine hike with panoramic views • 13:30 – Seasonal,…"
-   }
-  ],
-  "hasPromotion": true,
+  "promotions": [],
+  "hasPromotion": false,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16564578_2_0.webp",
@@ -207005,7 +206985,7 @@
   "hasPromotion": true,
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
-  "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_4.webp",
+  "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
   "images": [
    "https://media.virtuoso.com/m/Images/Brochures/14388867_2_4.jpg",
    "https://media.virtuoso.com/m/Images/Brochures/14388867_2_29.jpg",
@@ -223831,7 +223811,7 @@
   "adminRegion": "Florida",
   "countryCode": "USA",
   "vipUpgrades": [
-   "Upgrade at time of booking, subject to availability",
+   "Upgrade at time of booking, subject to availability (up to the Prestige Room)",
    "Daily breakfast credit of $50 per person, for up to two guests per bedroom, served in the restaurant and via in-room dining (credit is non-cumulative)",
    "$100 USD equivalent Food & Beverage credit to be utilized during stay (not combinable, not valid on room rate, no cash value if not redeemed in full)",
    "Early check-in / Late check-out, subject to availability"
@@ -223892,8 +223872,12 @@
   "bookUrl": "https://www.VipTravelAi.com",
   "bookPassword": "VIP",
   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18650080_2_16.webp",
-  "images": [],
-  "imageCount": 0,
+  "images": [
+   "https://media.virtuoso.com/m/Images/Brochures/18650080_2_16.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/18650080_2_0.jpg",
+   "https://media.virtuoso.com/m/Images/Brochures/18650080_2_1.jpg"
+  ],
+  "imageCount": 24,
   "propertyType": "Hotel or Resort",
   "numberOfRooms": 36,
   "nearestAirport": "Palm Beach International (PBI)",

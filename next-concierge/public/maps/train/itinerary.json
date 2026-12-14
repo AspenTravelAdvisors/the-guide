@@ -943,40 +943,6 @@
     ]
    }
   ],
-  "16517350": [
-   {
-    "n": "Cape Town",
-    "r": "AFRICA",
-    "ll": [
-     -33.9167,
-     18.4167
-    ]
-   },
-   {
-    "n": "Matjiesfontein",
-    "r": "AFRICA",
-    "ll": [
-     -33.2315,
-     20.58
-    ]
-   },
-   {
-    "n": "Kimberley",
-    "r": "AFRICA",
-    "ll": [
-     -28.7333,
-     24.7667
-    ]
-   },
-   {
-    "n": "Pretoria",
-    "r": "AFRICA",
-    "ll": [
-     -25.7069,
-     28.2294
-    ]
-   }
-  ],
   "16517354": [
    {
     "n": "Pretoria",
@@ -4035,12 +4001,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -4051,6 +4011,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -4099,12 +4065,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -4115,6 +4075,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -4862,12 +4828,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -4878,6 +4838,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -5015,12 +4981,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -5031,6 +4991,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -5218,12 +5184,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -5234,6 +5194,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -5341,12 +5307,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -5357,6 +5317,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -5780,12 +5746,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -5796,6 +5756,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -5933,12 +5899,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -5949,6 +5909,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -6147,12 +6113,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -6163,6 +6123,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -6833,12 +6799,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -6849,6 +6809,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7271,12 +7237,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7287,6 +7247,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7333,12 +7299,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7349,6 +7309,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7393,12 +7359,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7409,6 +7369,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7456,12 +7422,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7472,6 +7432,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7533,12 +7499,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7549,6 +7509,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7592,12 +7558,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7608,6 +7568,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7666,12 +7632,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7682,6 +7642,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7725,12 +7691,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7741,6 +7701,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7788,12 +7754,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -7804,6 +7764,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -7984,12 +7950,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -8000,6 +7960,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -8159,71 +8125,6 @@
    "route": "18358391"
   },
   {
-   "id": "16517350",
-   "n": "Rovos Rail: Cape Town-Pretoria",
-   "b": "andbeyond",
-   "g": [
-    "AFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16517350/rovosrailcapetownpretoria",
-   "days": 4,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15687445_2_1.webp",
-   "from": "Cape Town, South Africa",
-   "to": "Pretoria, South Africa",
-   "country": "South Africa",
-   "train": "Rovos Rail",
-   "world": true,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 29 Dec 2026",
-   "description": "This meander is a perfect illustration of South Africa as a world in one country. Travel the grasslands of the gold-rich Highveld to the haunting barrenness of the Great Karoo; trundle through the spectacular mountain ranges and scenic winelands of the Cape. The Mother City of South Africa, cradled by the imposing bulk of Table Mountain, Devil’s Peak and Lion’s Head. Highlights of the north- and southbound routes include a visit to the historic village of Matjiesfontein, an authentically preserved Victorian Village founded as a refreshment stop in 1890, which also boasts an impressive museum on the platform. Another stop is made in Kimberley to visit the Diamond Mine Museum and the world’s…",
-   "included": [
-    "Accommodation; all meals; all beverages on board; room service; limited laundry; guided excursions (where applicable); entrance fees as per itinerary;",
-    "government tax; on-board historian and doctor (Dar + Lobito only); hair stylist (Dar only); Golf Safari + African Collage green fees, carts and halfway house meals, water and tea/coffee"
-   ],
-   "promotions": [
-    {
-     "name": "Milestone Celebrations Offer",
-     "endDate": "2026-12-31",
-     "exclusive": false,
-     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding certificate as proof. What's includedStandard &Beyond lodge, camp or yacht…"
-    },
-    {
-     "name": "Honeymoon offer",
-     "endDate": "2027-12-20",
-     "exclusive": false,
-     "description": "Save 50% on one partner's accommodation Embrace wild romance with an African Safari Honeymoon One of the best honeymoon destinations in the world. We’re often asked, which is the best country to visit for a honeymoon. We can say, without a doubt, that a honeymoon safari in East, Southern or South Africa should be high up on any newlywed couple’s list of honeymoon ideas. Africa is home to a plethora of romantic adventures and awe-inspiring landscapes such as the Masai Mara, Serengeti and the world-famous Kruger National Park. Whether it be a safari or bush and beach combination honeymoon, the…"
-    },
-    {
-     "name": "Fly Me to Phinda",
-     "endDate": "2028-01-10",
-     "exclusive": false,
-     "description": "Give them longer at Phinda. Let your guests diiscover one of the continent’s finest game viewing experiences at Phinda Private Game Reserve, which is home to Africa’s Big Five and more than 436 bird species. The reserve is particularly well known for close-up sightings of the elegant yet elusive cheetah, as well as the rare black rhino. The details:Guests staying for more than 3 nights at any combination of Phinda lodges receive credits to the value of ZAR 5,250 per Federal Air flight leg (to or from the Phinda airstrip). Alternatively, if they choose not to fly directly into the game…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Cape Town"
-    },
-    {
-     "d": 2,
-     "n": "Matjiesfontein"
-    },
-    {
-     "d": 3,
-     "n": "Kimberley"
-    },
-    {
-     "d": 4,
-     "n": "Pretoria"
-    }
-   ],
-   "route": "16517350"
-  },
-  {
    "id": "16517354",
    "n": "Rovos Rail: Pretoria-Durban",
    "b": "andbeyond",
@@ -8325,12 +8226,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -8341,6 +8236,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -8399,12 +8300,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -8415,6 +8310,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -8977,12 +8878,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -8993,6 +8888,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9047,12 +8948,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9063,6 +8958,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9121,12 +9022,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9137,6 +9032,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9236,12 +9137,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9252,6 +9147,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9557,12 +9458,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9573,6 +9468,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9691,12 +9592,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9707,6 +9602,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9759,12 +9660,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9775,6 +9670,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -9905,12 +9806,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -9921,6 +9816,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [
@@ -10021,12 +9922,6 @@
    ],
    "promotions": [
     {
-     "name": "Waived Solo Supplement on The Venice Simplon-Orient-Express",
-     "endDate": "2026-12-27",
-     "exclusive": false,
-     "description": "Guests travelling on their own are invited to experience the timeless elegance of a Historic Twin in July and August 2026 - now with no single supplement fee. Details Call our reservations team and quote 'VSTWSOLE' to book this offer. Terms & Conditions: Valid for all one-night journeys in July and August 2026. Book by 30 June. Cabin availability for this offer is limited per departure."
-    },
-    {
      "name": "4 for 3 Offer on the Venice Simplon-Orient-Express",
      "endDate": "2026-12-31",
      "exclusive": false,
@@ -10037,6 +9932,12 @@
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Includes A round-trip travel from London Victoria British Pullman luxury train experience Terms and conditions Valid on any journey in in September, October or November 2026, only when booking a table of four. Not applicable to Cygnus, the Wes Anderson carriage. Call our reservations team on 0800 058 1237 and quote code BBP43. Book our 4 for 3 British Pullman offer and experience our iconic train for less. Along with your guests, jump onboard the train at London Victoria Station and settle in the privacy of our coupés — the private compartments nestled inside our carriages, welcoming up to 4…"
+    },
+    {
+     "name": "Combine Belmond's The Cadogan & The Britannic Explorer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Includes: One journey on the Britannic Explorer One night at The Cadogan hotel Transfer between the hotel and the station for departure or vice versa Dinner with wine for two at The Cadogan How to book: Call the Britannic Explorer reservations team and quote 'BEXCAD' Terms and conditions:Valid for all Britannic Explorer journeys Combine your Britannic Explorer train journey with a stay at Belmond's celebrated London hotel and enjoy a complimentary private transfer between the hotel and station for departure, or vice versa. Additionally, savour a complimentary dinner with wine for two during…"
     }
    ],
    "itin": [

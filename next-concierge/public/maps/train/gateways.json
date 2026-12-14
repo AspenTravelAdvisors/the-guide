@@ -5,11 +5,11 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 95,
-  "journeysWithStays": 92,
+  "journeysTotal": 94,
+  "journeysWithStays": 91,
   "journeysWithHouse": 37,
-  "gateways": 43,
-  "hotels": 147,
+  "gateways": 42,
+  "hotels": 142,
   "houses": [
    "Belmond",
    "Orient Express"
@@ -2488,101 +2488,6 @@
    ],
    "promo": 1
   },
-  "h_01415": {
-   "n": "One&Only Cape Town",
-   "house": "One&Only Resorts",
-   "aff": null,
-   "city": "Cape Town",
-   "country": "South Africa",
-   "ll": [
-    -33.9108,
-    18.4195
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4663_2_0.webp",
-   "rooms": 132,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00315": {
-   "n": "Cape Grace, A Fairmont Managed Hotel",
-   "house": "Accor",
-   "aff": null,
-   "city": "Cape Town",
-   "country": "South Africa",
-   "ll": [
-    -33.9084,
-    18.4205
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4261_2_0.webp",
-   "rooms": 113,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01884": {
-   "n": "Taj Cape Town",
-   "house": "Taj",
-   "aff": null,
-   "city": "Cape Town",
-   "country": "South Africa",
-   "ll": [
-    -33.9249,
-    18.4198
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/5870530_2_12.webp",
-   "rooms": 176,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_02236": {
-   "n": "The Silo Hotel",
-   "house": "The Royal Portfolio",
-   "aff": null,
-   "city": "Cape Town",
-   "country": "South Africa",
-   "ll": [
-    -33.9086,
-    18.4227
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15499138_2_0.webp",
-   "rooms": 28,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01343": {
-   "n": "Mount Nelson, A Belmond Hotel, Cape Town",
-   "house": "Belmond",
-   "aff": "Belmond",
-   "city": "Cape Town",
-   "country": "South Africa",
-   "ll": [
-    -33.9316,
-    18.4124
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3392_2_3.webp",
-   "rooms": 198,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 1
-  },
   "h_00744": {
    "n": "Grand Hotel Stockholm",
    "house": null,
@@ -3695,35 +3600,6 @@
     ]
    ]
   },
-  "Cape Town": {
-   "n": "Cape Town",
-   "ll": [
-    -33.9167,
-    18.4167
-   ],
-   "h": [
-    [
-     "h_01415",
-     0.7
-    ],
-    [
-     "h_00315",
-     1
-    ],
-    [
-     "h_01884",
-     1
-    ],
-    [
-     "h_02236",
-     1.1
-    ],
-    [
-     "h_01343",
-     1.7
-    ]
-   ]
-  },
   "Stockholm": {
    "n": "Stockholm",
    "ll": [
@@ -3861,10 +3737,6 @@
   "16265810": {
    "pre": "Vancouver",
    "post": "Halifax"
-  },
-  "16517350": {
-   "pre": "Cape Town",
-   "post": null
   },
   "16530773": {
    "pre": "Oslo",

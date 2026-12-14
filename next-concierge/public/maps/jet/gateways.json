@@ -378,8 +378,8 @@
    "city": "Istanbul",
    "country": "Türkiye",
    "ll": [
-    41.0407,
-    29.006
+    41.0406,
+    29.0052
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11155177_2_0.webp",
    "rooms": 186,
@@ -2205,7 +2205,7 @@
     25.8988,
     -80.1233
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_4.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
    "rooms": 113,
    "perks": [
     "Daily breakfast",
@@ -3801,7 +3801,7 @@
     18.7883,
     98.9853
    ],
-   "thumb": null,
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18663225_2_0.webp",
    "rooms": 30,
    "perks": [
     "Daily breakfast",
@@ -6017,7 +6017,7 @@
     ],
     [
      "h_01735",
-     4.1
+     4
     ],
     [
      "h_02259",

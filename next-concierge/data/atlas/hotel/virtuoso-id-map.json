@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-12T15:45:16.427Z",
+  "generated": "2026-12-14T00:44:13.333Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2105,
@@ -8045,7 +8045,7 @@
    "vid": "15334830",
    "how": "name+country",
    "localName": "Sierra Grande, A Ted Turner Retreat",
-   "virtuosoName": "Sierra Grande, A Ted Turner Retreat"
+   "virtuosoName": "Sierra Grande, a Ted Turner Retreat"
   },
   "h_01771": {
    "vid": "18122052",
@@ -13697,7 +13697,7 @@
    "vid": "15334830",
    "how": "twin-of:h_01770",
    "localName": "Sierra Grande",
-   "virtuosoName": "Sierra Grande, A Ted Turner Retreat"
+   "virtuosoName": "Sierra Grande, a Ted Turner Retreat"
   },
   "h_01772": {
    "vid": "15669828",
@@ -18422,7 +18422,7 @@
   },
   {
    "vid": "15334830",
-   "virtuosoName": "Sierra Grande, A Ted Turner Retreat",
+   "virtuosoName": "Sierra Grande, a Ted Turner Retreat",
    "localIds": [
     "h_01770",
     "h_01769"
@@ -22188,8 +22188,8 @@
    "keepName": "Shangri-La Bosphorus, Istanbul",
    "dropName": "Shangri-La Bosphorus",
    "score": 0.8,
-   "ourMetresFromSupplier": 68.80399316271445,
-   "twinMetresFromSupplier": 68.80399316271445,
+   "ourMetresFromSupplier": 24.540592177455608,
+   "twinMetresFromSupplier": 24.540592177455608,
    "note": "both our records carry the same coordinate"
   },
   {
@@ -24045,7 +24045,7 @@
   },
   {
    "vid": "15334830",
-   "virtuosoName": "Sierra Grande, A Ted Turner Retreat",
+   "virtuosoName": "Sierra Grande, a Ted Turner Retreat",
    "dropName": "Sierra Grande",
    "metresApart": 21562,
    "note": "the same name, with the supplier saying more — \"sierra grande\" against \"sierra grande retreat\" once city and country are stripped",

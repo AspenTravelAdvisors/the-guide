@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 263,
-  "journeysTotal": 520,
+  "journeysWithCamps": 259,
+  "journeysTotal": 515,
   "campsMatched": 42
  },
  "radiusKm": 25,
@@ -210,23 +210,6 @@
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16114504_2_0.webp",
    "rooms": 12,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_00594": {
-   "n": "Fairmont Mara Safari Club",
-   "house": "Accor",
-   "country": "Kenya",
-   "ll": [
-    -1.23185,
-    35.0051
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
-   "rooms": 38,
    "perks": [
     "Daily breakfast",
     "Room upgrade",
@@ -604,6 +587,23 @@
     "Daily breakfast",
     "Room upgrade",
     "Spa treatment"
+   ],
+   "promo": 0
+  },
+  "h_00594": {
+   "n": "Fairmont Mara Safari Club",
+   "house": "Accor",
+   "country": "Kenya",
+   "ll": [
+    -1.23185,
+    35.0051
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
+   "rooms": 38,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Early check-in"
    ],
    "promo": 0
   },
@@ -1554,11 +1554,11 @@
     "km": 9.4
    }
   ],
-  "16903171": [
+  "16902832": [
    {
     "id": "h_00537",
     "stop": "Ngorongoro",
-    "day": 2,
+    "day": 3,
     "km": 19.6
    },
    {
@@ -1681,20 +1681,6 @@
    }
   ],
   "18106557": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 6,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 11,
-    "km": 18.1
-   }
-  ],
-  "18107132": [
    {
     "id": "h_00537",
     "stop": "Ngorongoro",
@@ -2102,22 +2088,6 @@
     "km": 19.6
    }
   ],
-  "18360200": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 6,
-    "km": 18.1
-   }
-  ],
-  "18360283": [
-   {
-    "id": "h_01778",
-    "stop": "Serengeti National Park",
-    "day": 8,
-    "km": 23.9
-   }
-  ],
   "18360363": [
    {
     "id": "h_01778",
@@ -2194,20 +2164,6 @@
     "stop": "Serengeti National Park",
     "day": 6,
     "km": 23.9
-   }
-  ],
-  "18363897": [
-   {
-    "id": "h_01778",
-    "stop": "Serengeti National Park",
-    "day": 4,
-    "km": 23.9
-   },
-   {
-    "id": "h_00594",
-    "stop": "Maasai Mara National Reserve",
-    "day": 6,
-    "km": 23.2
    }
   ],
   "18364254": [
@@ -2638,7 +2594,7 @@
     "km": 23.2
    }
   ],
-  "18488737": [
+  "18488335": [
    {
     "id": "h_02374",
     "stop": "Livingstone",
