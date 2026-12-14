@@ -3204,7 +3204,10 @@ main.page {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 14px;
-  margin: 18px 0 26px;
+  /* Top and bottom only: .answers-wrap centres its children with auto side
+     margins, and a shorthand here pinned the box to the left edge. */
+  margin-top: 18px;
+  margin-bottom: 26px;
   padding: 14px 18px;
   border: 1px solid var(--line);
   border-left: 3px solid var(--gold);
@@ -6897,7 +6900,8 @@ button.atlas-cta {
   background: rgba(var(--gold-rgb), 0.05);
   border-radius: 0 8px 8px 0;
   padding: 14px 18px;
-  margin: 0 0 22px;
+  /* Bottom only, for the same reason as .answers-advisor. */
+  margin-bottom: 22px;
   font-size: 17px;
   line-height: 1.7;
   color: var(--text);
@@ -7637,12 +7641,6 @@ html.flyover-on body {
   border-radius: 10px;
   padding: 11px 13px;
   min-width: 0;
-}
-/* The advisor box is a direct child of the column here, where on answer pages
-   it sits inside one; its own margin shorthand would pin it to the left. */
-.supplier-page > .answers-advisor {
-  margin-left: auto;
-  margin-right: auto;
 }
 .supplier-glance dt {
   font-size: 11px;
