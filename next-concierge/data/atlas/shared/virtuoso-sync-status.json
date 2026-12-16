@@ -4,24 +4,24 @@
  },
  "feeds": {
   "cruises": {
-   "lastChecked": "2026-12-14T00:43:40.846Z",
-   "lastChanged": "2026-12-14T00:43:40.846Z",
-   "count": 5383
+   "lastChecked": "2026-12-16T04:15:13.566Z",
+   "lastChanged": "2026-12-16T04:15:13.566Z",
+   "count": 5381
   },
   "tours": {
-   "lastChecked": "2026-12-14T00:44:09.307Z",
-   "lastChanged": "2026-12-14T00:44:09.307Z",
-   "count": 703
+   "lastChecked": "2026-12-16T04:16:00.645Z",
+   "lastChanged": "2026-12-16T04:16:00.645Z",
+   "count": 705
   },
   "hotels": {
-   "lastChecked": "2026-12-14T00:43:23.869Z",
-   "lastChanged": "2026-12-14T00:43:23.869Z",
-   "count": 2105
+   "lastChecked": "2026-12-16T04:14:51.147Z",
+   "lastChanged": "2026-12-16T04:14:51.147Z",
+   "count": 2107
   },
   "promotions": {
-   "lastChecked": "2026-12-14T00:43:26.476Z",
-   "lastChanged": "2026-12-14T00:43:26.476Z",
-   "count": 1867
+   "lastChecked": "2026-12-16T04:14:57.378Z",
+   "lastChanged": "2026-12-16T04:14:57.378Z",
+   "count": 1839
   }
  }
 }

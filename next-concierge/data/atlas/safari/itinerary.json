@@ -4813,90 +4813,6 @@
     ]
    }
   ],
-  "16918176": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Karatu",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3333,
-     35.6667
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   }
-  ],
-  "16922126": [
-   {
-    "n": "Victoria Falls",
-    "r": "ZAMBEZI",
-    "ll": [
-     -17.9244,
-     25.8566
-    ]
-   },
-   {
-    "n": "Chobe National Park",
-    "r": "ZAMBEZI",
-    "ll": [
-     -18.6666,
-     24.5
-    ]
-   },
-   {
-    "n": "Chobe River",
-    "r": "OKAVANGO",
-    "ll": [
-     -18.4789,
-     23.6565
-    ]
-   },
-   {
-    "n": "Kruger National Park",
-    "r": "SOUTHERN",
-    "ll": [
-     -23.95,
-     31.175
-    ]
-   },
-   {
-    "n": "Cape Town",
-    "r": "SOUTHERN",
-    "ll": [
-     -33.9167,
-     18.4167
-    ]
-   }
-  ],
   "18050231": [
    {
     "n": "Lisbon",
@@ -5333,53 +5249,61 @@
     ]
    }
   ],
-  "18106461": [
+  "18106547": [
    {
-    "n": "Cape Town",
-    "r": "SOUTHERN",
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
     "ll": [
-     -33.9167,
-     18.4167
+     -1.2833,
+     36.8167
     ]
    },
    {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
+    "n": "Amboseli National Park",
+    "r": "EASTAFRICA",
     "ll": [
-     -26.2,
-     28.0833
+     -2.6414,
+     37.2481
     ]
    },
    {
-    "n": "Victoria Falls",
-    "r": "ZAMBEZI",
+    "n": "Tarangire National Park",
+    "r": "EASTAFRICA",
     "ll": [
-     -17.9244,
-     25.8566
+     -3.8333,
+     36
     ]
    },
    {
-    "n": "Chobe National Park",
-    "r": "ZAMBEZI",
+    "n": "Ngorongoro",
+    "r": "EASTAFRICA",
     "ll": [
-     -18.6666,
-     24.5
+     -3.15,
+     35.475
     ]
    },
    {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
+    "n": "Serengeti",
+    "r": "EASTAFRICA",
     "ll": [
-     -19.25,
-     22.75
+     -2.3308,
+     34.8333
     ]
    },
    {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
     "ll": [
-     -26.2,
-     28.0833
+     -1.4999,
+     35.1527
+    ]
+   },
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
     ]
    }
   ],
@@ -5634,56 +5558,6 @@
     "ll": [
      -3.3678,
      36.6333
-    ]
-   }
-  ],
-  "18114408": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Amboseli National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.6414,
-     37.2481
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
     ]
    }
   ],
@@ -8443,6 +8317,48 @@
     ]
    }
   ],
+  "18360041": [
+   {
+    "n": "Arusha",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.3678,
+     36.6333
+    ]
+   },
+   {
+    "n": "Tarangire National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.8333,
+     36
+    ]
+   },
+   {
+    "n": "Serengeti",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3308,
+     34.8333
+    ]
+   },
+   {
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.4999,
+     35.1527
+    ]
+   },
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   }
+  ],
   "18360198": [
    {
     "n": "Entebbe",
@@ -8450,6 +8366,56 @@
     "ll": [
      0.0644,
      32.4469
+    ]
+   }
+  ],
+  "18360283": [
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   },
+   {
+    "n": "Amboseli National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.6414,
+     37.2481
+    ]
+   },
+   {
+    "n": "Tarangire National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.775,
+     36.025
+    ]
+   },
+   {
+    "n": "Ngorongoro Crater",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.2089,
+     35.4628
+    ]
+   },
+   {
+    "n": "Serengeti National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3328,
+     34.5667
+    ]
+   },
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
     ]
    }
   ],
@@ -8637,6 +8603,64 @@
     ]
    }
   ],
+  "18361158": [
+   {
+    "n": "Cairo",
+    "r": null,
+    "ll": [
+     30.0444,
+     31.2357
+    ]
+   },
+   {
+    "n": "Luxor",
+    "r": null,
+    "ll": [
+     25.6833,
+     32.7
+    ]
+   },
+   {
+    "n": "Valley of the Kings",
+    "r": null,
+    "ll": [
+     25.75,
+     32.6
+    ]
+   },
+   {
+    "n": "Edfu",
+    "r": null,
+    "ll": [
+     24.9724,
+     32.8742
+    ]
+   },
+   {
+    "n": "Aswan",
+    "r": null,
+    "ll": [
+     24.0875,
+     32.8989
+    ]
+   },
+   {
+    "n": "Abu Simbel",
+    "r": null,
+    "ll": [
+     22.3667,
+     31.6167
+    ]
+   },
+   {
+    "n": "Cairo",
+    "r": null,
+    "ll": [
+     30.0444,
+     31.2357
+    ]
+   }
+  ],
   "18361272": [
    {
     "n": "Amman",
@@ -8785,48 +8809,6 @@
     ]
    }
   ],
-  "18361363": [
-   {
-    "n": "Casablanca",
-    "r": null,
-    "ll": [
-     33.5931,
-     -7.6164
-    ]
-   },
-   {
-    "n": "Fez",
-    "r": null,
-    "ll": [
-     34.0528,
-     -4.9828
-    ]
-   },
-   {
-    "n": "Erfoud",
-    "r": null,
-    "ll": [
-     31.4361,
-     -4.2328
-    ]
-   },
-   {
-    "n": "Ouarzazate",
-    "r": null,
-    "ll": [
-     30.9217,
-     -6.9175
-    ]
-   },
-   {
-    "n": "Marrakech",
-    "r": null,
-    "ll": [
-     31.6333,
-     -8
-    ]
-   }
-  ],
   "18361539": [
    {
     "n": "Beijing",
@@ -8963,6 +8945,66 @@
     ]
    }
   ],
+  "18363897": [
+   {
+    "n": "Arusha",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.3678,
+     36.6333
+    ]
+   },
+   {
+    "n": "Tarangire National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.775,
+     36.025
+    ]
+   },
+   {
+    "n": "Serengeti National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3328,
+     34.5667
+    ]
+   },
+   {
+    "n": "Maasai Mara National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.425,
+     34.925
+    ]
+   },
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   }
+  ],
+  "18363904": [
+   {
+    "n": "Entebbe",
+    "r": "GREATAPES",
+    "ll": [
+     0.0644,
+     32.4469
+    ]
+   },
+   {
+    "n": "Bwindi Impenetrable National Park",
+    "r": "GREATAPES",
+    "ll": [
+     -1.05,
+     29.7167
+    ]
+   }
+  ],
   "18363931": [
    {
     "n": "Lima",
@@ -8980,48 +9022,6 @@
     "ll": [
      -12.05,
      -77.05
-    ]
-   }
-  ],
-  "18364254": [
-   {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
-    "ll": [
-     -26.1986,
-     28.0429
-    ]
-   },
-   {
-    "n": "Livingstone",
-    "r": "ZAMBEZI",
-    "ll": [
-     -17.85,
-     25.8667
-    ]
-   },
-   {
-    "n": "Chobe National Park",
-    "r": "ZAMBEZI",
-    "ll": [
-     -18.6666,
-     24.5
-    ]
-   },
-   {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.25,
-     22.75
-    ]
-   },
-   {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
-    "ll": [
-     -26.1986,
-     28.0429
     ]
    }
   ],
@@ -9305,32 +9305,6 @@
     ]
    }
   ],
-  "18377158": [
-   {
-    "n": "Lima",
-    "r": null,
-    "ll": [
-     -12.05,
-     -77.05
-    ]
-   },
-   {
-    "n": "Nauta",
-    "r": null,
-    "ll": [
-     -4.5333,
-     -73.55
-    ]
-   },
-   {
-    "n": "Lima",
-    "r": null,
-    "ll": [
-     -12.05,
-     -77.05
-    ]
-   }
-  ],
   "18379282": [
    {
     "n": "Johannesburg",
@@ -9412,48 +9386,6 @@
     "ll": [
      45.772,
      -110.935
-    ]
-   }
-  ],
-  "18381038": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
     ]
    }
   ],
@@ -11279,82 +11211,6 @@
     ]
    }
   ],
-  "18488335": [
-   {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
-    "ll": [
-     -26.2,
-     28.0833
-    ]
-   },
-   {
-    "n": "Livingstone",
-    "r": "ZAMBEZI",
-    "ll": [
-     -17.85,
-     25.8667
-    ]
-   },
-   {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.25,
-     22.75
-    ]
-   },
-   {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
-    "ll": [
-     -26.2,
-     28.0833
-    ]
-   }
-  ],
-  "18488702": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Amboseli National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.6414,
-     37.2481
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   }
-  ],
   "18505877": [
    {
     "n": "Cape Town",
@@ -12222,6 +12078,56 @@
     "ll": [
      -33.45,
      -70.6667
+    ]
+   }
+  ],
+  "18560396": [
+   {
+    "n": "Mumbai",
+    "r": "SUBCONTINENT",
+    "ll": [
+     18.975,
+     72.8258
+    ]
+   },
+   {
+    "n": "Udaipur",
+    "r": "SUBCONTINENT",
+    "ll": [
+     27.7167,
+     75.4833
+    ]
+   },
+   {
+    "n": "Jaipur",
+    "r": "SUBCONTINENT",
+    "ll": [
+     26.9167,
+     75.8167
+    ]
+   },
+   {
+    "n": "Agra",
+    "r": "SUBCONTINENT",
+    "ll": [
+     27.1833,
+     78.0167
+    ]
+   },
+   {
+    "n": "Varanasi",
+    "r": "SUBCONTINENT",
+    "ll": [
+     25.3333,
+     83
+    ]
+   },
+   {
+    "n": "Delhi",
+    "r": "SUBCONTINENT",
+    "ll": [
+     28.6667,
+     77.2167
     ]
    }
   ],
@@ -21280,60 +21186,6 @@
    "route": "18521706"
   },
   {
-   "id": "18364254",
-   "n": "A&K Sanctuary Botswana Safari and Victoria Falls",
-   "b": "ak",
-   "g": [
-    "OKAVANGO",
-    "SOUTHERN",
-    "ZAMBEZI"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18364254/aksanctuarybotswanasafariandvictoriafalls",
-   "days": 8,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Johannesburg, South Africa",
-   "to": "Johannesburg, South Africa",
-   "country": "Botswana",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 21 Dec 2026",
-   "description": "From mighty Victoria Falls, one of the most spectacular cataracts on the planet, to the Okavango Delta, the largest inland delta in the world and home to an estimated 9,000 species of flora and fauna, this thrilling adventure takes you up close to “The Smoke that Thunders” and reveals a lush, diverse ecosystem prowled by many of Africa’s most iconic species. Seek out hippos, lions, leopards, buffalo, giraffes, wildebeests and more on safari days capped off with stays at unforgettable Sussi & Chuma Lodge, Chobe Chilwero Lodge and Chief’s Camp — all part of the chic A&K Sanctuary collection.",
-   "included": [
-    "English-Speaking Local Guides",
-    "Airport Meet and Greet with Private Transfers",
-    "Entrance Fees and Taxes",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$2,600 value) Johannesburg/Livingstone; Kasane/Okavango Delta/Maun/Johannesburg"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Johannesburg"
-    },
-    {
-     "d": 2,
-     "n": "Livingstone"
-    },
-    {
-     "d": 4,
-     "n": "Chobe National Park"
-    },
-    {
-     "d": 6,
-     "n": "Okavango Delta"
-    },
-    {
-     "d": 1,
-     "n": "Johannesburg"
-    }
-   ],
-   "route": "18364254"
-  },
-  {
    "id": "18360198",
    "n": "A&K Sanctuary Gorilla Trekking in Uganda",
    "b": "ak",
@@ -21441,6 +21293,46 @@
     }
    ],
    "route": "18521707"
+  },
+  {
+   "id": "18363904",
+   "n": "A&K Sanctuary Gorilla Trekking in Uganda",
+   "b": "ak",
+   "g": [
+    "GREATAPES"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18363904/aksanctuarygorillatrekkinginuganda",
+   "days": 5,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Entebbe, Uganda",
+   "to": "Bwindi Impenetrable National Park, Uganda",
+   "country": "Uganda",
+   "world": false,
+   "mks": [
+    "2026-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 27 Dec 2026",
+   "description": "Uganda’s ancient Bwindi Impenetrable Forest is shrouded in mist and mystery: even the name casts the National Park in an enigmatic light. Led by A&K’s expert guides, this five-day itinerary reveals the park’s secrets for those short on time but longing for a mountain gorilla trekking experience they’ll never forget, getting up close with the gentle primates, and authentically experiencing local communities and A&K Philanthropy projects along the way.",
+   "included": [
+    "24/7 A&K On-Call Support",
+    "English-Speaking Local Guides",
+    "Airport Meet and Greet with Private Transfers",
+    "Entrance Fees and Taxes",
+    "Internal Air Included (Economy Class, AU$1,225 value) Entebbe/Bwindi/Entebbe"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Entebbe"
+    },
+    {
+     "d": 2,
+     "n": "Bwindi Impenetrable National Park"
+    }
+   ],
+   "route": "18363904"
   },
   {
    "id": "18521708",
@@ -21729,64 +21621,6 @@
     }
    ],
    "route": "18363931"
-  },
-  {
-   "id": "18377158",
-   "n": "A&K Sanctuary Peruvian Amazon Cruise (6 Days)",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18377158/aksanctuaryperuvianamazoncruise6days",
-   "days": 6,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_196.webp",
-   "from": "Lima, Peru",
-   "to": "Lima, Peru",
-   "country": "Brazil",
-   "world": false,
-   "d": "12/18/2026",
-   "r": "12/23/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 18 Dec 2026 - 23 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [
-    "Covering 60 percent of the country, Peru’s Amazonian region is a magnet for wildlife lovers. Sleepy backwaters, lush islands and deep jungle make up the Pacaya-Samiria National Reserve, a place of exceptional beauty and biodiversity and Peru’s largest protected area at 8,000 square miles. From June to November is low-water season. Birders and wildlife enthusiasts will leap at the chance to venture into the habitat of some of the rarest and most iconic species on Earth, while visits to local communities of ribereños, or river people, provide insight into local culture and village life. In high-water season, from December to May, the Amazon River and its tributaries (the Marañón and Ucayali) flood, and most of the Pacaya-Samiria reserve is submerged. Though this may sound limiting, it also opens up a perspective on the entire landscape and riverscape that is nothing less than enchanting – and whenever you choose to visit, this untouched wilderness is alive with a seasonal rotation of sloths, monkeys, caimans, pink river dolphins, turtles, manatees and stunning birdlife."
-   ],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Lima"
-    },
-    {
-     "d": 2,
-     "n": "Nauta"
-    },
-    {
-     "d": 1,
-     "n": "Lima"
-    }
-   ],
-   "route": "18377158"
   },
   {
    "id": "18363952",
@@ -22135,30 +21969,28 @@
    "route": "18338887"
   },
   {
-   "id": "18488335",
-   "n": "A&K Sanctuary Southern Africa Safari and Victoria Falls",
+   "id": "18360041",
+   "n": "A&K Sanctuary Tanzania and Kenya Safari",
    "b": "ak",
    "g": [
-    "OKAVANGO",
-    "SOUTHERN",
-    "ZAMBEZI"
+    "EASTAFRICA"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18488335/aksanctuarysouthernafricasafariandvictoriafalls",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18360041/aksanctuarytanzaniaandkenyasafari",
    "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_0.webp",
-   "from": "Johannesburg, South Africa",
-   "to": "Johannesburg, South Africa",
-   "country": "Botswana",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_306.webp",
+   "from": "Arusha, Tanzania",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
    "world": false,
-   "d": "12/17/2026",
-   "r": "12/25/2026",
+   "d": "12/21/2026",
+   "r": "12/29/2026",
    "mks": [
     "2026-12"
    ],
-   "win": "Dates: 17 Dec 2026 - 25 Dec 2026",
+   "win": "Dates: 21 Dec 2026 - 29 Dec 2026",
    "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
    "included": [
-    "After a boat cruise on the beautiful Zambezi River and a mist-ifying encounter with mighty Victoria Falls, devote a full five days to exploring Botswana’s Okavango Delta — home to an estimated 9,000 species of flora and fauna — on a thrilling adventure that reveals a lush, diverse ecosystem prowled by many of Africa’s most iconic species. Wallowing hippos, basking crocodiles, Cape buffalo shoulder-deep in the water, leopards sizing up their next meal — countless wild creatures are yours to discover on twice-daily safari drives. Cap off this spectacular ready-to-book journey with stays at unforgettable Sussi & Chuma Lodge, Stanley’s Camp and Chief’s Camp, all part of the chic A&K Sanctuary collection."
+    "Journey from one of the lesser visited parks in northern Tanzania to two of the most celebrated and beloved locations in all of Africa — sprawling Serengeti National Park and the equally epic Maasai Mara Game Reserve in Kenya. By night, bask in stays at Swala Camp, in Tarangire, a little-known jewel, teeming with elephants and lions; Kichakani Camp, in the Serengeti, a vital link in the annual Great Migration circuit; and Olonana, in the Maasai Mara, just across the border in Kenya."
    ],
    "promotions": [
     {
@@ -22183,22 +22015,78 @@
    "itin": [
     {
      "d": 1,
-     "n": "Johannesburg"
+     "n": "Arusha"
     },
     {
      "d": 2,
-     "n": "Livingstone"
+     "n": "Tarangire National Park"
     },
     {
      "d": 4,
-     "n": "Okavango Delta"
+     "n": "Serengeti"
     },
     {
-     "d": 1,
-     "n": "Johannesburg"
+     "d": 6,
+     "n": "Masai Mara National Reserve"
+    },
+    {
+     "d": 9,
+     "n": "Nairobi"
     }
    ],
-   "route": "18488335"
+   "route": "18360041"
+  },
+  {
+   "id": "18363897",
+   "n": "A&K Sanctuary Tanzania and Kenya Safari",
+   "b": "ak",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18363897/aksanctuarytanzaniaandkenyasafari",
+   "days": 9,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Arusha, Tanzania",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
+   "world": false,
+   "mks": [
+    "2026-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures: 21 Oct 2026 - 29 Dec 2026",
+   "description": "Journey from one of the lesser visited parks in northern Tanzania to two of the most celebrated and beloved locations in all of Africa — sprawling Serengeti National Park and the equally epic Maasai Mara Game Reserve in Kenya. By night, bask in stays at Swala Camp, in Tarangire, a little-known jewel, teeming with elephants and lions; Kichakani Camp, in the Serengeti, a vital link in the annual Great Migration circuit; and Olonana, in the Maasai Mara, just across the border in Kenya.",
+   "included": [
+    "English-Speaking Local Guides",
+    "Airport Meet and Greet with Private Transfers",
+    "Entrance Fees and Taxes",
+    "24/7 A&K On-Call Support",
+    "Internal Air Included (Economy Class, AU$2,755 value) Arusha/Tarangire; Manyara/Serengeti/Tarime; Migori/Maasai Mara/Nairobi"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Arusha"
+    },
+    {
+     "d": 2,
+     "n": "Tarangire National Park"
+    },
+    {
+     "d": 4,
+     "n": "Serengeti National Park"
+    },
+    {
+     "d": 6,
+     "n": "Maasai Mara National Reserve"
+    },
+    {
+     "d": 9,
+     "n": "Nairobi"
+    }
+   ],
+   "route": "18363897"
   },
   {
    "id": "18521712",
@@ -22275,142 +22163,6 @@
     }
    ],
    "route": "18521712"
-  },
-  {
-   "id": "18488702",
-   "n": "A&K Sanctuary Tanzania and Kenya's National Parks",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18488702/aksanctuarytanzaniaandkenyasnationalparks",
-   "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_306.webp",
-   "from": "Arusha, Tanzania",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "d": "12/17/2026",
-   "r": "12/25/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 17 Dec 2026 - 25 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [
-    "Bask in the diverse majesty of East Africa’s wild treasures on game drives through lesser-visited Tarangire National Park and mighty Serengeti National Park in Tanzania and discover the breadth of life in Kenya’s beloved Amboseli National Park. Experience the best the region has to offer by day and relax by night with sumptuous stays at A&K Sanctuary camps and lodges, including new Kitirua Plains Lodge, located in the thrilling heart of the action - all on a carefully crafted private adventure that lets you simply book and go."
-   ],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 2,
-     "n": "Tarangire National Park"
-    },
-    {
-     "d": 4,
-     "n": "Serengeti"
-    },
-    {
-     "d": 6,
-     "n": "Amboseli National Park"
-    },
-    {
-     "d": 9,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "18488702"
-  },
-  {
-   "id": "18381038",
-   "n": "A&K Sanctuary Tanzania Safari",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18381038/aksanctuarytanzaniasafari",
-   "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_180.webp",
-   "from": "Arusha, Tanzania",
-   "to": "Arusha, Tanzania",
-   "country": "Tanzania",
-   "world": false,
-   "d": "12/17/2026",
-   "r": "12/25/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 17 Dec 2026 - 25 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [
-    "The Serengeti is where the annual Great Migration of a million or more herd animals begins, and you will spend three nights in the thick of it at Kichakani Camp, an A&K Sanctuary. Combine this life-affirming experience with sublime stays at Swala Camp, an A&K Sanctuary in Tarangire National Park, and Ngorongoro Crater Camp, an A&K Sanctuary, where iconic species wander against the emerald-green backdrop of a volcanic caldera."
-   ],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 2,
-     "n": "Tarangire National Park"
-    },
-    {
-     "d": 4,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 6,
-     "n": "Serengeti"
-    },
-    {
-     "d": 1,
-     "n": "Arusha"
-    }
-   ],
-   "route": "18381038"
   },
   {
    "id": "18521713",
@@ -26042,7 +25794,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18344830/botswanaprivatesafarimashatunortherntuliadventure",
    "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_323_0827.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_342.webp",
    "from": "Mashatu Game Reserve, Botswana",
    "to": "Mashatu Game Reserve, Botswana",
    "country": "Botswana",
@@ -26587,7 +26339,8 @@
    "country": "Brazil",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 09 Sep 2026",
@@ -27497,7 +27250,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18600961/chobeandtheokavangodeltaanundercanvasadventure",
    "days": 8,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16612922_2_87.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16612922_2_94.webp",
    "from": "Chobe National Park, Botswana",
    "to": "Okavango Delta, Botswana",
    "country": "Botswana",
@@ -29894,7 +29647,8 @@
    "country": "Ecuador",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 09 Sep 2026",
@@ -29939,7 +29693,8 @@
    "country": "Ecuador",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 06 Aug 2029",
@@ -30000,7 +29755,8 @@
    "country": "Ecuador",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 09 Sep 2026",
@@ -30045,7 +29801,8 @@
    "country": "Ecuador",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 09 Sep 2026",
@@ -30211,6 +29968,80 @@
     }
    ],
    "route": "18368504"
+  },
+  {
+   "id": "18361158",
+   "n": "Egypt and the Nile",
+   "b": "ak",
+   "g": [],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361158/egyptandthenile",
+   "days": 10,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Cairo, Egypt",
+   "to": "Cairo, Egypt",
+   "country": "Egypt",
+   "world": false,
+   "mks": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 06 Jan 2028",
+   "description": "The mysteries of Egypt have captivated travellers for centuries. Now it’s your turn to explore the Land of the Pharaohs with an expert A&K Egyptologist at your side as you discover its quintessential archaeological treasures and cruise for four nights along the Nile aboard Sun Boat IV, an A&K Sanctuary.",
+   "included": [
+    "Travelling Bell Boy® Luggage Handling",
+    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
+    "Airport Meet and Greet with Private Transfers",
+    "Traveller’s Valet® Laundry Service",
+    "Internet Access",
+    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
+    "24/7 A&K On-Call Support",
+    "Internal Air Included (Economy Class, AU$1,225 value) Cairo/Luxor; Aswan/Abu Simbel/Aswan/Cairo"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Cairo"
+    },
+    {
+     "d": 4,
+     "n": "Luxor"
+    },
+    {
+     "d": 5,
+     "n": "Valley of the Kings"
+    },
+    {
+     "d": 6,
+     "n": "Edfu"
+    },
+    {
+     "d": 7,
+     "n": "Aswan"
+    },
+    {
+     "d": 8,
+     "n": "Abu Simbel"
+    },
+    {
+     "d": 1,
+     "n": "Cairo"
+    }
+   ],
+   "route": "18361158"
   },
   {
    "id": "16164986",
@@ -30740,75 +30571,6 @@
     }
    ],
    "route": "12892134"
-  },
-  {
-   "id": "18114408",
-   "n": "Family Safari in Kenya and Tanzania",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18114408/familysafariinkenyaandtanzania",
-   "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_180.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures: 15 Dec 2026 - 31 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 3,
-     "n": "Amboseli National Park"
-    },
-    {
-     "d": 5,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    },
-    {
-     "d": 9,
-     "n": "Masai Mara National Reserve"
-    },
-    {
-     "d": 1,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "18114408"
   },
   {
    "id": "18473628",
@@ -33102,12 +32864,6 @@
    ],
    "promotions": [
     {
-     "name": "Himalayan healing",
-     "endDate": "2026-12-15",
-     "exclusive": false,
-     "description": "Embark on a transformative journey through Nepal, where ancient traditions meet breathtaking landscapes. From the spiritual heart of Kathmandu Valley to the serene beauty of Pokhara and the rugged terrain of Mustang, this itinerary offers a deep dive into Nepal's rich culture, history, and natural wonders. Experience sacred rituals, private spiritual guidance, and immersive trekking adventures, all while staying in luxury accommodations that reflect the soul of the region. Each moment is designed to restore, rejuvenate, and inspire, leaving you with unforgettable memories of Nepal's timeless…"
-    },
-    {
      "name": "Timeless Tibet",
      "endDate": "2027-02-20",
      "exclusive": false,
@@ -34462,12 +34218,6 @@
     "Transportation as applicable on sharing basis"
    ],
    "promotions": [
-    {
-     "name": "Himalayan healing",
-     "endDate": "2026-12-15",
-     "exclusive": false,
-     "description": "Embark on a transformative journey through Nepal, where ancient traditions meet breathtaking landscapes. From the spiritual heart of Kathmandu Valley to the serene beauty of Pokhara and the rugged terrain of Mustang, this itinerary offers a deep dive into Nepal's rich culture, history, and natural wonders. Experience sacred rituals, private spiritual guidance, and immersive trekking adventures, all while staying in luxury accommodations that reflect the soul of the region. Each moment is designed to restore, rejuvenate, and inspire, leaving you with unforgettable memories of Nepal's timeless…"
-    },
     {
      "name": "Timeless Tibet",
      "endDate": "2027-02-20",
@@ -37793,7 +37543,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/15674922/luxuryzambiasafari",
    "days": 11,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_80_0827.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_219.webp",
    "from": "Livingstone, Zambia",
    "to": "Lower Zambezi National Park, Zambia",
    "country": "Zambia",
@@ -38062,7 +37812,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18220178/madagascarluxurytour",
    "days": 16,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_156_0827.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_175.webp",
    "from": "Antananarivo, Madagascar",
    "to": "Antananarivo, Madagascar",
    "country": "Madagascar",
@@ -39705,12 +39455,6 @@
    ],
    "promotions": [
     {
-     "name": "Himalayan healing",
-     "endDate": "2026-12-15",
-     "exclusive": false,
-     "description": "Embark on a transformative journey through Nepal, where ancient traditions meet breathtaking landscapes. From the spiritual heart of Kathmandu Valley to the serene beauty of Pokhara and the rugged terrain of Mustang, this itinerary offers a deep dive into Nepal's rich culture, history, and natural wonders. Experience sacred rituals, private spiritual guidance, and immersive trekking adventures, all while staying in luxury accommodations that reflect the soul of the region. Each moment is designed to restore, rejuvenate, and inspire, leaving you with unforgettable memories of Nepal's timeless…"
-    },
-    {
      "name": "Timeless Tibet",
      "endDate": "2027-02-20",
      "exclusive": false,
@@ -40184,7 +39928,8 @@
    "country": "Norway",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 11 Sep 2027",
@@ -41093,12 +40838,6 @@
     "Services of an &Beyond wildlife expert throughout the journey."
    ],
    "promotions": [
-    {
-     "name": "Himalayan healing",
-     "endDate": "2026-12-15",
-     "exclusive": false,
-     "description": "Embark on a transformative journey through Nepal, where ancient traditions meet breathtaking landscapes. From the spiritual heart of Kathmandu Valley to the serene beauty of Pokhara and the rugged terrain of Mustang, this itinerary offers a deep dive into Nepal's rich culture, history, and natural wonders. Experience sacred rituals, private spiritual guidance, and immersive trekking adventures, all while staying in luxury accommodations that reflect the soul of the region. Each moment is designed to restore, rejuvenate, and inspire, leaving you with unforgettable memories of Nepal's timeless…"
-    },
     {
      "name": "Timeless Tibet",
      "endDate": "2027-02-20",
@@ -43913,80 +43652,6 @@
    "route": "18661601"
   },
   {
-   "id": "18106461",
-   "n": "Southern Africa Safari and Rail Adventure",
-   "b": "ak",
-   "g": [
-    "OKAVANGO",
-    "SOUTHERN",
-    "ZAMBEZI"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18106461/southernafricasafariandrailadventure",
-   "days": 13,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_0.webp",
-   "from": "Cape Town, South Africa",
-   "to": "Johannesburg, South Africa",
-   "country": "Botswana",
-   "world": false,
-   "d": "12/18/2026",
-   "r": "12/30/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 18 Dec 2026 - 30 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [
-    "Experience timeless elegance on a spectacular luxury adventure, travelling by glamorous Rovos Rail and safari-going in Chobe National Park and the lush Okavango Delta, following a wide-ranging itinerary that also features cosmopolitan Cape Town and magnificent Victoria Falls."
-   ],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Cape Town"
-    },
-    {
-     "d": 7,
-     "n": "Johannesburg"
-    },
-    {
-     "d": 8,
-     "n": "Victoria Falls"
-    },
-    {
-     "d": 9,
-     "n": "Chobe National Park"
-    },
-    {
-     "d": 11,
-     "n": "Okavango Delta"
-    },
-    {
-     "d": 7,
-     "n": "Johannesburg"
-    }
-   ],
-   "route": "18106461"
-  },
-  {
    "id": "18383989",
    "n": "Southern Africa Safari and Rail Adventure",
    "b": "ak",
@@ -44760,6 +44425,79 @@
    "route": "15710519"
   },
   {
+   "id": "18560396",
+   "n": "Taj Mahal and the Treasures of India",
+   "b": "ak",
+   "g": [
+    "SUBCONTINENT"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18560396/tajmahalandthetreasuresofindia",
+   "days": 14,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_24.webp",
+   "from": "Mumbai, India",
+   "to": "Delhi, India",
+   "country": "India",
+   "world": false,
+   "d": "12/20/2026",
+   "r": "1/2/2027",
+   "mks": [
+    "2026-12",
+    "2027-01"
+   ],
+   "win": "Dates: 20 Dec 2026 - 02 Jan 2027",
+   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
+   "included": [
+    "The Taj Mahal at dawn, a Bengal tiger resting amid teak forest shadows, the sensory cavalcade of a Mumbai marketplace, time-honored rituals playing out along the Ganges — this is India revealed only as A&K can. Experience this irrepressibly vibrant destination in all its glory as you stay in grand palaces, track game in reserves teeming with wildlife and immerse yourself in the incomparable cities of Mumbai, Delhi and Varanasi."
+   ],
+   "promotions": [
+    {
+     "name": "Air Credit Offer - TBD",
+     "endDate": "2027-01-31",
+     "exclusive": false,
+     "description": "Offer coming soon on November 12"
+    },
+    {
+     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
+     "endDate": "2027-03-31",
+     "exclusive": false,
+     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
+    },
+    {
+     "name": "The A&K Worldwide Sale",
+     "endDate": "2027-05-31",
+     "exclusive": false,
+     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
+    }
+   ],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Mumbai"
+    },
+    {
+     "d": 3,
+     "n": "Udaipur"
+    },
+    {
+     "d": 5,
+     "n": "Jaipur"
+    },
+    {
+     "d": 7,
+     "n": "Agra"
+    },
+    {
+     "d": 11,
+     "n": "Varanasi"
+    },
+    {
+     "d": 12,
+     "n": "Delhi"
+    }
+   ],
+   "route": "18560396"
+  },
+  {
    "id": "18593438",
    "n": "Taj Mahal and the Treasures of India - Pushkar Fair",
    "b": "ak",
@@ -45197,62 +44935,6 @@
     }
    ],
    "route": "18649294"
-  },
-  {
-   "id": "16918176",
-   "n": "Tanzania: A Grand Family Safari",
-   "b": "tauck",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16918176/tanzaniaagrandfamilysafari",
-   "days": 10,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2834_2_105.webp",
-   "from": "Arusha, Tanzania",
-   "to": "Arusha, Tanzania",
-   "country": "Tanzania",
-   "world": false,
-   "d": "12/18/2026",
-   "r": "12/27/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 18 Dec 2026 - 27 Dec 2026",
-   "description": "Join us on a 10-day family safari in Tanzania, for the ultimate adventure across the African landscape where you'll have an opportunity to view Africa's \"Big Five\" on daily game drives in a few of the region's national parks.",
-   "included": [
-    "Where the wild things are... your family discovers the spirit of adventure witnessing the \"Big Five\" during morning, afternoon and evening safari game drives... a two-million-year-old crater... Mt. Kilimanjaro.... elephant herds that dwarf their neighbors, antelope, zebra, gazelle... buffalo, wildebeest and long-necked giraffes.. and in the Serengeti, golden-maned lions playing their part in the circle of life. Wake up to views of Mt. Kilimanjaro from your African lodge... and discover who lives on the slopes of this mighty mountain. Experience the real life home of Maasai warriors and Africa's Big Five. Get a true taste of daily life in the African bush when you learn how to make beaded jewelry and throw a spear, and go inside a village school. You may see lions resting under enormous baobab trees... wildebeest making their way past herds of elephants and gazelles... elephants, up close. Travel aboard our open-top Africa safari vehicles where everyone has a great view of Tanzania's amazing wildlife during morning and afternoon game drives. Your Tauck Director provides a window into an unknown, unseen world that introduces Tanzania's nocturnal society, revealing what would normally be hidden in darkness... And from your tented camp in \"the place where life began\".... to your lodge next to Africa's \"Garden of Eden\"... to your safari lodge in the Serengeti, your family becomes part of the unbelievable wilderness pageant that comes alive right outside your door!"
-   ],
-   "promotions": [
-    {
-     "name": "Tauck Bridges: Save When You Travel As A Group",
-     "endDate": "2027-12-31",
-     "exclusive": false,
-     "description": "Tauck Bridges family adventures are designed to bring generations together through enriching experiences, shared discoveries and seamless planning. From grandparents and parents to children and grandchildren, families can explore the world together while Tauck takes care of the details. When 8 guests travel together on the same departure, the 9th guest travels free — and groups of exactly 8 receive 50% off one guest’s fare. It’s an unforgettable way to celebrate life’s special moments while making the most of your time together."
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 3,
-     "n": "Tarangire National Park"
-    },
-    {
-     "d": 5,
-     "n": "Karatu"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    },
-    {
-     "d": 1,
-     "n": "Arusha"
-    }
-   ],
-   "route": "16918176"
   },
   {
    "id": "18295024",
@@ -48408,6 +48090,83 @@
    "route": "18361344"
   },
   {
+   "id": "18106547",
+   "n": "Ultimate Great Migration Safari",
+   "b": "ak",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18106547/ultimategreatmigrationsafari",
+   "days": 14,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_180.webp",
+   "from": "Nairobi, Kenya",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
+   "world": false,
+   "d": "12/21/2026",
+   "r": "1/3/2027",
+   "mks": [
+    "2026-12",
+    "2027-01"
+   ],
+   "win": "Dates: 21 Dec 2026 - 03 Jan 2027",
+   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
+   "included": [
+    "One of the great wildlife spectacles of the world, from migrating zebras and wildebeest to the predators that shadow them, is on magnificent display in Kenya and Tanzania, and there’s no better way to experience it than on A&K’s flagship safari. Fly or drive between the region’s most abundant parks for unrivaled animal sightings with expert tracker-guides, ending each day in our best camps and lodges."
+   ],
+   "promotions": [
+    {
+     "name": "Air Credit Offer - TBD",
+     "endDate": "2027-01-31",
+     "exclusive": false,
+     "description": "Offer coming soon on November 12"
+    },
+    {
+     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
+     "endDate": "2027-03-31",
+     "exclusive": false,
+     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
+    },
+    {
+     "name": "The A&K Worldwide Sale",
+     "endDate": "2027-05-31",
+     "exclusive": false,
+     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
+    }
+   ],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Nairobi"
+    },
+    {
+     "d": 2,
+     "n": "Amboseli National Park"
+    },
+    {
+     "d": 4,
+     "n": "Tarangire National Park"
+    },
+    {
+     "d": 6,
+     "n": "Ngorongoro"
+    },
+    {
+     "d": 8,
+     "n": "Serengeti"
+    },
+    {
+     "d": 11,
+     "n": "Masai Mara National Reserve"
+    },
+    {
+     "d": 1,
+     "n": "Nairobi"
+    }
+   ],
+   "route": "18106547"
+  },
+  {
    "id": "18383217",
    "n": "Ultimate Great Migration Safari",
    "b": "ak",
@@ -48576,6 +48335,78 @@
     }
    ],
    "route": "18618700"
+  },
+  {
+   "id": "18360283",
+   "n": "Ultimate Great Migration Safari",
+   "b": "ak",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18360283/ultimategreatmigrationsafari",
+   "days": 14,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Nairobi, Kenya",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
+   "world": false,
+   "mks": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 02 Jan 2028",
+   "description": "One of the great wildlife spectacles of the world, from migrating zebras and wildebeest to the predators that shadow them, is on magnificent display in Kenya and Tanzania, and there’s no better way to experience it than on A&K’s flagship safari. Fly or drive between the region’s most abundant parks for unrivaled animal sightings with expert tracker-guides, ending each day in our best camps and lodges.",
+   "included": [
+    "English-Speaking Resident Tour Director® and Local Guides",
+    "Airport Meet and Greet with Private Transfers",
+    "Travelling Bell Boy® Luggage Handling",
+    "Traveller’s Valet® Laundry Service",
+    "Internet Access",
+    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
+    "24/7 A&K On-Call Support",
+    "Internal Air Included (Economy Class, AU$3,520 value) Arusha/Tarangire; Manyara/Serengeti/Tarime; Migori/Maasai Mara/Nairobi"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Nairobi"
+    },
+    {
+     "d": 2,
+     "n": "Amboseli National Park"
+    },
+    {
+     "d": 4,
+     "n": "Tarangire National Park"
+    },
+    {
+     "d": 6,
+     "n": "Ngorongoro Crater"
+    },
+    {
+     "d": 8,
+     "n": "Serengeti National Park"
+    },
+    {
+     "d": 1,
+     "n": "Nairobi"
+    }
+   ],
+   "route": "18360283"
   },
   {
    "id": "18106557",
@@ -49958,12 +49789,6 @@
    ],
    "promotions": [
     {
-     "name": "Himalayan healing",
-     "endDate": "2026-12-15",
-     "exclusive": false,
-     "description": "Embark on a transformative journey through Nepal, where ancient traditions meet breathtaking landscapes. From the spiritual heart of Kathmandu Valley to the serene beauty of Pokhara and the rugged terrain of Mustang, this itinerary offers a deep dive into Nepal's rich culture, history, and natural wonders. Experience sacred rituals, private spiritual guidance, and immersive trekking adventures, all while staying in luxury accommodations that reflect the soul of the region. Each moment is designed to restore, rejuvenate, and inspire, leaving you with unforgettable memories of Nepal's timeless…"
-    },
-    {
      "name": "Timeless Tibet",
      "endDate": "2027-02-20",
      "exclusive": false,
@@ -50482,7 +50307,8 @@
    "country": "Brazil",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 30 Sep 2026",
@@ -50515,64 +50341,6 @@
     }
    ],
    "route": "18540106"
-  },
-  {
-   "id": "16922126",
-   "n": "Wildlife Odyssey: South Africa, Botswana & Zimbabwe",
-   "b": "tauck",
-   "g": [
-    "OKAVANGO",
-    "SOUTHERN",
-    "ZAMBEZI"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16922126/wildlifeodysseysouthafricabotswanazimbabwe",
-   "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2834_2_221.webp",
-   "from": "Victoria Falls, Zambia",
-   "to": "-",
-   "country": "Botswana",
-   "world": false,
-   "d": "12/17/2026",
-   "r": "12/28/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 17 Dec 2026 - 28 Dec 2026",
-   "description": "Our 12-day safari journey takes you inside national parks and private game reserves in South Africa, Zimbabwe, and Botswana for unrivaled big game viewing... plus excursions to South African vineyards and wine estates, and the cutting edge of art, culture, and cuisine in exciting Cape Town.",
-   "included": [
-    "Spotting the \"Big Five\" and more in private game reserves in South Africa, Zimbabwe, and Botswana… lush South African vineyards and wine estates… thundering Victoria Falls… the rugged tip of the African continent… and the cutting edge of art, culture, and cuisine in exciting Cape Town... Part safari, part cultural immersion, all amazing. Indulge your imagination for safari expeditions of old à la Dr. Livingstone during two nights in Victoria Falls. Make tracks for wildlife-rich game drives in the heart of Chobe and Kruger national parks during stays in luxury lodges in the heart of the wilderness. And explore the stunning landscapes and vineyards of Cape Town, enjoying regionally inspired arts, culinary treats and more. This is a trip of a lifetime you won't want to miss."
-   ],
-   "promotions": [
-    {
-     "name": "Tauck Bridges: Save When You Travel As A Group",
-     "endDate": "2027-12-31",
-     "exclusive": false,
-     "description": "Tauck Bridges family adventures are designed to bring generations together through enriching experiences, shared discoveries and seamless planning. From grandparents and parents to children and grandchildren, families can explore the world together while Tauck takes care of the details. When 8 guests travel together on the same departure, the 9th guest travels free — and groups of exactly 8 receive 50% off one guest’s fare. It’s an unforgettable way to celebrate life’s special moments while making the most of your time together."
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Victoria Falls"
-    },
-    {
-     "d": 3,
-     "n": "Chobe National Park"
-    },
-    {
-     "d": 5,
-     "n": "Chobe River"
-    },
-    {
-     "d": 6,
-     "n": "Kruger National Park"
-    },
-    {
-     "d": 9,
-     "n": "Cape Town"
-    }
-   ],
-   "route": "16922126"
   },
   {
    "id": "18295028",
@@ -50793,7 +50561,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/15932458/wildlifeofecuador",
    "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_316_0827.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15647107_2_335.webp",
    "from": "Quito, Ecuador",
    "to": "Santa Cruz Highlands, Isla Santa Cruz, Galápagos Islands, Ecuador",
    "country": "Ecuador",
@@ -51308,70 +51076,6 @@
     }
    ],
    "route": "16393117"
-  },
-  {
-   "id": "18361363",
-   "n": "Wonders of Morocco: From Souks to the Sahara",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361363/wondersofmoroccofromsoukstothesahara",
-   "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Casablanca, Morocco",
-   "to": "Marrakech, Morocco",
-   "country": "Morocco",
-   "world": false,
-   "mks": [
-    "2026-12",
-    "2027-01",
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11",
-    "2027-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 28 Dec 2027",
-   "description": "From medieval Fez to bustling Marrakech, Morocco delights with iconic architecture, intoxicating aromas and uniquely hospitable people. Explore these timeless cities, get a taste of local Berber life in the ruggedly beautiful Atlas Mountains and sleep under the stars at A&K’s Private Desert Camp, nestled among towering Sahara dunes.",
-   "included": [
-    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
-    "Airport Meet and Greet with Private Transfers",
-    "Travelling Bell Boy® Luggage Handling",
-    "Traveller’s Valet® Laundry Service",
-    "Internet Access",
-    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
-    "24/7 A&K On-Call Support"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Casablanca"
-    },
-    {
-     "d": 2,
-     "n": "Fez"
-    },
-    {
-     "d": 5,
-     "n": "Erfoud"
-    },
-    {
-     "d": 7,
-     "n": "Ouarzazate"
-    },
-    {
-     "d": 9,
-     "n": "Marrakech"
-    }
-   ],
-   "route": "18361363"
   },
   {
    "id": "18383999",

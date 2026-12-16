@@ -1,11 +1,11 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-14T00:44:13.333Z",
+  "generated": "2026-12-16T04:16:03.979Z",
   "feedSynced": null,
   "localCount": 2475,
-  "feedCount": 2105,
-  "matchedCount": 2327
+  "feedCount": 2107,
+  "matchedCount": 2326
  },
  "overrides": {
   "h_00408": "6176935",
@@ -8881,12 +8881,6 @@
    "localName": "The Connaught, London",
    "virtuosoName": "The Connaught, London"
   },
-  "h_01950": {
-   "vid": "14874033",
-   "how": "name+country",
-   "localName": "The Cosmopolitan of Las Vegas",
-   "virtuosoName": "The Cosmopolitan of Las Vegas"
-  },
   "h_01951": {
    "vid": "15226469",
    "how": "name+country",
@@ -9138,12 +9132,6 @@
    "how": "name+country",
    "localName": "The Hotel Hershey",
    "virtuosoName": "The Hotel Hershey"
-  },
-  "h_01999": {
-   "vid": "18239494",
-   "how": "name+country",
-   "localName": "The Huntington Hotel - A Virtuoso Preview Property",
-   "virtuosoName": "The Huntington Hotel - A Virtuoso Preview Property"
   },
   "h_02000": {
    "vid": "6164054",
@@ -9474,12 +9462,6 @@
    "how": "name+country",
    "localName": "The Norman Tel Aviv",
    "virtuosoName": "The Norman Tel Aviv"
-  },
-  "h_02077": {
-   "vid": "6164321",
-   "how": "name+country",
-   "localName": "The Oberoi Beach Resort, Mauritius",
-   "virtuosoName": "The Oberoi Beach Resort, Mauritius"
   },
   "h_02078": {
    "vid": "16208697",
@@ -12733,6 +12715,12 @@
    "localName": "The Oberoi Beach Resort, Bali",
    "virtuosoName": "The Oberoi, Bali"
   },
+  "h_02077": {
+   "vid": "6164321",
+   "how": "fuzzy:0.80",
+   "localName": "The Oberoi Beach Resort, Mauritius",
+   "virtuosoName": "The Oberoi, Mauritius"
+  },
   "h_02080": {
    "vid": "6163728",
    "how": "duplicate-of:h_02081",
@@ -13056,6 +13044,12 @@
    "how": "geo:7m",
    "localName": "The Cooper - A Virtuoso Preview Property",
    "virtuosoName": "The Cooper"
+  },
+  "h_01999": {
+   "vid": "18239494",
+   "how": "geo:17m",
+   "localName": "The Huntington Hotel - A Virtuoso Preview Property",
+   "virtuosoName": "The Huntington Hotel"
   },
   "h_00001": {
    "vid": "17904237",
@@ -25073,6 +25067,24 @@
    "reason": "same location, unrelated names — confirm before merging"
   },
   {
+   "id": "h_00469",
+   "name": "Crockfords Las Vegas",
+   "vid": "14874033",
+   "virtuosoName": "The Cosmopolitan by MGM",
+   "metresApart": 39,
+   "nameScore": 0,
+   "reason": "same location, unrelated names — confirm before merging"
+  },
+  {
+   "id": "h_00605",
+   "name": "Fairmont San Francisco",
+   "vid": "18239494",
+   "virtuosoName": "The Huntington Hotel",
+   "metresApart": 176,
+   "nameScore": 0,
+   "reason": "same location, unrelated names — confirm before merging"
+  },
+  {
    "id": "h_00842",
    "name": "Hotel Cipriani",
    "vid": "16918921",
@@ -25115,6 +25127,15 @@
    "virtuosoName": "The Potomac Hotel, Autograph Collection",
    "metresApart": 46,
    "nameScore": 0,
+   "reason": "same location, unrelated names — confirm before merging"
+  },
+  {
+   "id": "h_01950",
+   "name": "The Cosmopolitan of Las Vegas",
+   "vid": "14874033",
+   "virtuosoName": "The Cosmopolitan by MGM",
+   "metresApart": 40,
+   "nameScore": 0.33,
    "reason": "same location, unrelated names — confirm before merging"
   }
  ],
@@ -25904,6 +25925,13 @@
    "program": "Virtuoso"
   },
   {
+   "id": "h_01950",
+   "name": "The Cosmopolitan of Las Vegas",
+   "city": "Las Vegas",
+   "country": "United States",
+   "program": "Virtuoso"
+  },
+  {
    "id": "h_01988",
    "name": "The Grand",
    "city": "Brighton",
@@ -26446,6 +26474,12 @@
    "country": "United States"
   },
   {
+   "vid": "18751307",
+   "name": "Fuji Speedway Hotel",
+   "city": "Shizuoka",
+   "country": "Japan"
+  },
+  {
    "vid": "18535520",
    "name": "GRACE LA MARGNA ST MORITZ",
    "city": "St. Moritz",
@@ -26468,6 +26502,12 @@
    "name": "Gundari",
    "city": "Folégandros",
    "country": "Greece"
+  },
+  {
+   "vid": "18666865",
+   "name": "Hotel B",
+   "city": "Lima",
+   "country": "Peru"
   },
   {
    "vid": "18575535",
@@ -27010,6 +27050,12 @@
    "country": "Italy"
   },
   {
+   "vid": "14874033",
+   "name": "The Cosmopolitan by MGM",
+   "city": "Las Vegas",
+   "country": "United States"
+  },
+  {
    "vid": "18649682",
    "name": "The Florentin by Althoff Collection",
    "city": "Frankfurt",
@@ -27053,7 +27099,7 @@
   },
   {
    "vid": "18384480",
-   "name": "The Observatory, A Viceroy Resort - A Virtuoso Preview Property",
+   "name": "The Observatory, A Viceroy Resort",
    "city": "Ketchum",
    "country": "United States"
   },

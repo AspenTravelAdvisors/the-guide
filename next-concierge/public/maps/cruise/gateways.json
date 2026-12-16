@@ -5,54 +5,16 @@
   "atlas": "cruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 4535,
-  "journeysWithStays": 3823,
+  "journeysTotal": 4533,
+  "journeysWithStays": 3821,
   "journeysWithHouse": 0,
   "gateways": 110,
-  "hotels": 289,
+  "hotels": 290,
   "houses": []
  },
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
-  "h_01583": {
-   "n": "REMOTA",
-   "house": null,
-   "aff": null,
-   "city": "Puerto Natales",
-   "country": "Chile",
-   "ll": [
-    -51.7088,
-    -72.5077
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4387_2_0.webp",
-   "rooms": 72,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_02239": {
-   "n": "The Singular Patagonia, Chile",
-   "house": null,
-   "aff": null,
-   "city": "Puerto Natales",
-   "country": "Chile",
-   "ll": [
-    -51.7003,
-    -72.5258
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/13102422_2_7.webp",
-   "rooms": 57,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_00141": {
    "n": "Arakur Ushuaia Resort & Spa",
    "house": null,
@@ -319,6 +281,63 @@
    ],
    "promo": 0
   },
+  "h_v18666865": {
+   "n": "Hotel B",
+   "house": null,
+   "aff": null,
+   "city": "Lima",
+   "country": "Peru",
+   "ll": [
+    -11.97,
+    -76.9984
+   ],
+   "thumb": null,
+   "rooms": 20,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01583": {
+   "n": "REMOTA",
+   "house": null,
+   "aff": null,
+   "city": "Puerto Natales",
+   "country": "Chile",
+   "ll": [
+    -51.7088,
+    -72.5077
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4387_2_0.webp",
+   "rooms": 72,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_02239": {
+   "n": "The Singular Patagonia, Chile",
+   "house": null,
+   "aff": null,
+   "city": "Puerto Natales",
+   "country": "Chile",
+   "ll": [
+    -51.7003,
+    -72.5258
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/13102422_2_7.webp",
+   "rooms": 57,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_01284": {
    "n": "Mango House Seychelles, LXR Hotels & Resorts",
    "house": "Hilton Luxury Brands",
@@ -450,7 +469,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00877": {
    "n": "Hotel Kamp",
@@ -661,6 +680,61 @@
    ],
    "promo": 1
   },
+  "h_v16336357": {
+   "n": "Sofitel Fiji Resort & Spa",
+   "house": null,
+   "aff": null,
+   "city": "Denarau",
+   "country": "Fiji",
+   "ll": [
+    -17.7735,
+    177.366
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16333478_2_0.webp",
+   "rooms": 295,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Airport transfer"
+   ],
+   "promo": 0
+  },
+  "h_01792": {
+   "n": "Six Senses Fiji",
+   "house": "IHG Hotels & Resorts",
+   "aff": null,
+   "city": "Mamanuca Islands",
+   "country": "Fiji",
+   "ll": [
+    -17.7584,
+    177.159
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16117023_2_0.webp",
+   "rooms": 43,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Spa treatment"
+   ],
+   "promo": 1
+  },
+  "h_00360": {
+   "n": "Castaway Island, Fiji",
+   "house": null,
+   "aff": null,
+   "city": "Mamanuca Islands",
+   "country": "Fiji",
+   "ll": [
+    -17.733186,
+    177.134185
+   ],
+   "thumb": null,
+   "rooms": null,
+   "perks": [
+    "Property credit"
+   ],
+   "promo": 0
+  },
   "h_01674": {
    "n": "Royal Mansour Casablanca",
    "house": null,
@@ -829,61 +903,6 @@
     "Daily breakfast",
     "$100 credit",
     "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16336357": {
-   "n": "Sofitel Fiji Resort & Spa",
-   "house": null,
-   "aff": null,
-   "city": "Denarau",
-   "country": "Fiji",
-   "ll": [
-    -17.7735,
-    177.366
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16333478_2_0.webp",
-   "rooms": 295,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Airport transfer"
-   ],
-   "promo": 0
-  },
-  "h_01792": {
-   "n": "Six Senses Fiji",
-   "house": "IHG Hotels & Resorts",
-   "aff": null,
-   "city": "Mamanuca Islands",
-   "country": "Fiji",
-   "ll": [
-    -17.7584,
-    177.159
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16117023_2_0.webp",
-   "rooms": 43,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Spa treatment"
-   ],
-   "promo": 1
-  },
-  "h_00360": {
-   "n": "Castaway Island, Fiji",
-   "house": null,
-   "aff": null,
-   "city": "Mamanuca Islands",
-   "country": "Fiji",
-   "ll": [
-    -17.733186,
-    177.134185
-   ],
-   "thumb": null,
-   "rooms": null,
-   "perks": [
-    "Property credit"
    ],
    "promo": 0
   },
@@ -5349,7 +5368,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01030": {
    "n": "Jumby Bay Island, Oetker Hotels",
@@ -5390,7 +5409,7 @@
    "promo": 0
   },
   "h_02077": {
-   "n": "The Oberoi Beach Resort, Mauritius",
+   "n": "The Oberoi, Mauritius",
    "house": "The Oberoi Group",
    "aff": null,
    "city": "Terre Rouge",
@@ -5505,23 +5524,6 @@
   }
  },
  "GATES": {
-  "Puerto Natales, Chile": {
-   "n": "Puerto Natales, Chile",
-   "ll": [
-    -51.7333,
-    -72.5167
-   ],
-   "h": [
-    [
-     "h_01583",
-     2.8
-    ],
-    [
-     "h_02239",
-     3.7
-    ]
-   ]
-  },
   "Ushuaia, Argentina": {
    "n": "Ushuaia, Argentina",
    "ll": [
@@ -5620,6 +5622,27 @@
     [
      "h_01317",
      9.8
+    ],
+    [
+     "h_v18666865",
+     10.5
+    ]
+   ]
+  },
+  "Puerto Natales, Chile": {
+   "n": "Puerto Natales, Chile",
+   "ll": [
+    -51.7333,
+    -72.5167
+   ],
+   "h": [
+    [
+     "h_01583",
+     2.8
+    ],
+    [
+     "h_02239",
+     3.7
     ]
    ]
   },
@@ -5797,6 +5820,27 @@
     ]
    ]
   },
+  "Lautoka, Fiji": {
+   "n": "Lautoka, Fiji",
+   "ll": [
+    -17.6167,
+    177.467
+   ],
+   "h": [
+    [
+     "h_v16336357",
+     20.5
+    ],
+    [
+     "h_01792",
+     36.2
+    ],
+    [
+     "h_00360",
+     37.6
+    ]
+   ]
+  },
   "Zanzibar, Tanzania": {
    "n": "Zanzibar, Tanzania",
    "ll": [
@@ -5870,27 +5914,6 @@
     [
      "h_00709",
      22.6
-    ]
-   ]
-  },
-  "Lautoka, Fiji": {
-   "n": "Lautoka, Fiji",
-   "ll": [
-    -17.6167,
-    177.467
-   ],
-   "h": [
-    [
-     "h_v16336357",
-     20.5
-    ],
-    [
-     "h_01792",
-     36.2
-    ],
-    [
-     "h_00360",
-     37.6
     ]
    ]
   },
@@ -7761,10 +7784,6 @@
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
   },
-  "16845312": {
-   "pre": "Puerto Natales, Chile",
-   "post": "Puerto Natales, Chile"
-  },
   "16845313": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
@@ -8580,10 +8599,6 @@
   "18049025": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
-  },
-  "18049040": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
   },
   "18049041": {
    "pre": "Ushuaia, Argentina",
@@ -12172,10 +12187,6 @@
   "18273935": {
    "pre": "Calgary, AB, Canada",
    "post": "Toronto, ON, Canada"
-  },
-  "18273936": {
-   "pre": "Valletta, Malta",
-   "post": "Lisbon, Portugal"
   },
   "18273937": {
    "pre": "Edinburgh, United Kingdom",
@@ -16412,6 +16423,10 @@
   "18535951": {
    "pre": "Seattle, WA, United States",
    "post": null
+  },
+  "18545325": {
+   "pre": "Papeete, French Polynesia",
+   "post": "Lautoka, Fiji"
   },
   "18546386": {
    "pre": "Buenos Aires, Argentina",

@@ -5,8 +5,8 @@
   "atlas": "worldcruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 367,
-  "journeysWithStays": 363,
+  "journeysTotal": 369,
+  "journeysWithStays": 365,
   "journeysWithHouse": 0,
   "gateways": 57,
   "hotels": 187,
@@ -263,7 +263,7 @@
    "promo": 0
   },
   "h_01999": {
-   "n": "The Huntington Hotel - A Virtuoso Preview Property",
+   "n": "The Huntington Hotel",
    "house": null,
    "aff": null,
    "city": "San Francisco",
@@ -521,6 +521,63 @@
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16562779_2_0.webp",
    "rooms": 192,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00436": {
+   "n": "Conrad Hamburg",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Hamburg",
+   "country": "Germany",
+   "ll": [
+    53.551,
+    10.003
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18082096_2_0.webp",
+   "rooms": 283,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_00588": {
+   "n": "Fairmont Hotel Vier Jahreszeiten Hamburg",
+   "house": "Accor",
+   "aff": null,
+   "city": "Hamburg",
+   "country": "Germany",
+   "ll": [
+    53.5554,
+    9.99173
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4378_2_0.webp",
+   "rooms": 156,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01981": {
+   "n": "The Fontenay Hamburg",
+   "house": null,
+   "aff": null,
+   "city": "Hamburg",
+   "country": "Germany",
+   "ll": [
+    53.5654,
+    9.99771
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15269054_2_1.webp",
+   "rooms": 130,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -982,7 +1039,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01605": {
    "n": "Rancho Valencia Resort & Spa",
@@ -1072,63 +1129,6 @@
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4291_2_0.webp",
    "rooms": 557,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00436": {
-   "n": "Conrad Hamburg",
-   "house": "Hilton Luxury Brands",
-   "aff": null,
-   "city": "Hamburg",
-   "country": "Germany",
-   "ll": [
-    53.551,
-    10.003
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18082096_2_0.webp",
-   "rooms": 283,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00588": {
-   "n": "Fairmont Hotel Vier Jahreszeiten Hamburg",
-   "house": "Accor",
-   "aff": null,
-   "city": "Hamburg",
-   "country": "Germany",
-   "ll": [
-    53.5554,
-    9.99173
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4378_2_0.webp",
-   "rooms": 156,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01981": {
-   "n": "The Fontenay Hamburg",
-   "house": null,
-   "aff": null,
-   "city": "Hamburg",
-   "country": "Germany",
-   "ll": [
-    53.5654,
-    9.99771
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15269054_2_1.webp",
-   "rooms": 130,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -3339,7 +3339,7 @@
    "promo": 1
   },
   "h_02077": {
-   "n": "The Oberoi Beach Resort, Mauritius",
+   "n": "The Oberoi, Mauritius",
    "house": "The Oberoi Group",
    "aff": null,
    "city": "Terre Rouge",
@@ -3739,6 +3739,27 @@
     ]
    ]
   },
+  "Hamburg, Germany": {
+   "n": "Hamburg, Germany",
+   "ll": [
+    53.55,
+    10
+   ],
+   "h": [
+    [
+     "h_00436",
+     0.2
+    ],
+    [
+     "h_00588",
+     0.8
+    ],
+    [
+     "h_01981",
+     1.7
+    ]
+   ]
+  },
   "Miami, FL, United States": {
    "n": "Miami, FL, United States",
    "ll": [
@@ -3924,27 +3945,6 @@
     [
      "h_v6164110",
      3.9
-    ]
-   ]
-  },
-  "Hamburg, Germany": {
-   "n": "Hamburg, Germany",
-   "ll": [
-    53.55,
-    10
-   ],
-   "h": [
-    [
-     "h_00436",
-     0.2
-    ],
-    [
-     "h_00588",
-     0.8
-    ],
-    [
-     "h_01981",
-     1.7
     ]
    ]
   },
@@ -4863,6 +4863,10 @@
    "pre": "New York City, NY, United States",
    "post": "Southampton, United Kingdom"
   },
+  "16895882": {
+   "pre": "Hamburg, Germany",
+   "post": "Hamburg, Germany"
+  },
   "16895883": {
    "pre": "Southampton, United Kingdom",
    "post": "Southampton, United Kingdom"
@@ -5770,6 +5774,10 @@
   "18491959": {
    "pre": "Tokyo, Japan",
    "post": "Hong Kong, China"
+  },
+  "18507842": {
+   "pre": "San Diego, CA, United States",
+   "post": "Singapore, Singapore"
   },
   "18513606": {
    "pre": "Fort Lauderdale, FL, United States",

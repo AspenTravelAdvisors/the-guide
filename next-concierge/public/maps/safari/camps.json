@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 259,
-  "journeysTotal": 515,
+  "journeysWithCamps": 257,
+  "journeysTotal": 512,
   "campsMatched": 42
  },
  "radiusKm": 25,
@@ -29,7 +29,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01181": {
    "n": "Lion Sands Game Reserve",
@@ -181,7 +181,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00537": {
    "n": "Elewana the Manor at Ngorongoro",
@@ -210,6 +210,23 @@
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16114504_2_0.webp",
    "rooms": 12,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_00594": {
+   "n": "Fairmont Mara Safari Club",
+   "house": "Accor",
+   "country": "Kenya",
+   "ll": [
+    -1.23185,
+    35.0051
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
+   "rooms": 38,
    "perks": [
     "Daily breakfast",
     "Room upgrade",
@@ -265,7 +282,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00971": {
    "n": "Inkaterra Machu Picchu Pueblo Hotel",
@@ -587,23 +604,6 @@
     "Daily breakfast",
     "Room upgrade",
     "Spa treatment"
-   ],
-   "promo": 0
-  },
-  "h_00594": {
-   "n": "Fairmont Mara Safari Club",
-   "house": "Accor",
-   "country": "Kenya",
-   "ll": [
-    -1.23185,
-    35.0051
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
-   "rooms": 38,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
    ],
    "promo": 0
   },
@@ -1574,20 +1574,6 @@
     "km": 18.1
    }
   ],
-  "16922126": [
-   {
-    "id": "h_02374",
-    "stop": "Victoria Falls",
-    "day": 1,
-    "km": 3.4
-   },
-   {
-    "id": "h_01349",
-    "stop": "Victoria Falls",
-    "day": 1,
-    "km": 22.4
-   }
-  ],
   "18092022": [
    {
     "id": "h_01207",
@@ -1660,24 +1646,18 @@
     "km": 18.1
    }
   ],
-  "18106461": [
+  "18106547": [
    {
-    "id": "h_02374",
-    "stop": "Victoria Falls",
-    "day": 8,
-    "km": 3.4
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 6,
+    "km": 19.6
    },
    {
-    "id": "h_01349",
-    "stop": "Victoria Falls",
-    "day": 8,
-    "km": 22.4
-   },
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
     "day": 11,
-    "km": 19.9
+    "km": 18.1
    }
   ],
   "18106557": [
@@ -1736,20 +1716,6 @@
     "stop": "Ngorongoro",
     "day": 4,
     "km": 19.6
-   }
-  ],
-  "18114408": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 5,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 9,
-    "km": 18.1
    }
   ],
   "18117628": [
@@ -2088,6 +2054,22 @@
     "km": 19.6
    }
   ],
+  "18360041": [
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 6,
+    "km": 18.1
+   }
+  ],
+  "18360283": [
+   {
+    "id": "h_01778",
+    "stop": "Serengeti National Park",
+    "day": 8,
+    "km": 23.9
+   }
+  ],
   "18360363": [
    {
     "id": "h_01778",
@@ -2166,24 +2148,18 @@
     "km": 23.9
    }
   ],
-  "18364254": [
+  "18363897": [
    {
-    "id": "h_02374",
-    "stop": "Livingstone",
-    "day": 2,
-    "km": 10.1
+    "id": "h_01778",
+    "stop": "Serengeti National Park",
+    "day": 4,
+    "km": 23.9
    },
    {
-    "id": "h_01349",
-    "stop": "Livingstone",
-    "day": 2,
-    "km": 19.8
-   },
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
+    "id": "h_00594",
+    "stop": "Maasai Mara National Reserve",
     "day": 6,
-    "km": 19.9
+    "km": 23.2
    }
   ],
   "18365575": [
@@ -2246,14 +2222,6 @@
     "stop": "Thornybush Game Reserve",
     "day": 7,
     "km": 23.9
-   }
-  ],
-  "18381038": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 4,
-    "km": 19.6
    }
   ],
   "18383217": [
@@ -2592,26 +2560,6 @@
     "stop": "Maasai Mara National Reserve",
     "day": 5,
     "km": 23.2
-   }
-  ],
-  "18488335": [
-   {
-    "id": "h_02374",
-    "stop": "Livingstone",
-    "day": 2,
-    "km": 10.1
-   },
-   {
-    "id": "h_01349",
-    "stop": "Livingstone",
-    "day": 2,
-    "km": 19.8
-   },
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
-    "day": 4,
-    "km": 19.9
    }
   ],
   "18505877": [

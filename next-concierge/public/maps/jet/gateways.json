@@ -5,11 +5,11 @@
   "atlas": "jet",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 131,
-  "journeysWithStays": 128,
+  "journeysTotal": 132,
+  "journeysWithStays": 129,
   "journeysWithHouse": 22,
-  "gateways": 92,
-  "hotels": 310,
+  "gateways": 94,
+  "hotels": 314,
   "houses": [
    "Aman",
    "Four Seasons"
@@ -3222,7 +3222,7 @@
    "promo": 0
   },
   "h_01999": {
-   "n": "The Huntington Hotel - A Virtuoso Preview Property",
+   "n": "The Huntington Hotel",
    "house": null,
    "aff": null,
    "city": "San Francisco",
@@ -4093,7 +4093,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00066": {
    "n": "Amandari",
@@ -4570,6 +4570,62 @@
    ],
    "promo": 0
   },
+  "h_01417": {
+   "n": "One&Only Gorilla's Nest",
+   "house": "One&Only Resorts",
+   "aff": null,
+   "city": "Volcanoes National Park",
+   "country": "Rwanda",
+   "ll": [
+    -1.43207,
+    29.5666
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16122880_2_0.webp",
+   "rooms": 21,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01782": {
+   "n": "Singita - Singita Volcanoes National Park",
+   "house": "Singita",
+   "aff": null,
+   "city": "Volcanoes National Park",
+   "country": "Rwanda",
+   "ll": [
+    -1.43207,
+    29.5666
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16117027_2_0.webp",
+   "rooms": 9,
+   "perks": [
+    "Daily breakfast",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_00537": {
+   "n": "Elewana the Manor at Ngorongoro",
+   "house": "Minor Hotels",
+   "aff": null,
+   "city": "Ngorongoro Crater Conservation Area",
+   "country": "Tanzania",
+   "ll": [
+    -2.97531,
+    35.4504
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15493511_2_0.webp",
+   "rooms": 19,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Spa treatment"
+   ],
+   "promo": 0
+  },
   "h_00611": {
    "n": "Fairmont The Norfolk",
    "house": "Accor",
@@ -5007,6 +5063,25 @@
    ],
    "promo": 0
   },
+  "h_v18666865": {
+   "n": "Hotel B",
+   "house": null,
+   "aff": null,
+   "city": "Lima",
+   "country": "Peru",
+   "ll": [
+    -11.97,
+    -76.9984
+   ],
+   "thumb": null,
+   "rooms": 20,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
   "h_00569": {
    "n": "Explora Uyuni",
    "house": "Explora",
@@ -5400,7 +5475,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01080": {
    "n": "Kona Village, A Rosewood Resort",
@@ -5791,7 +5866,7 @@
     -84.722
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15561427_2_0.webp",
-   "rooms": 105,
+   "rooms": 108,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -7531,6 +7606,36 @@
     ]
    ]
   },
+  "Volcanoes National Park": {
+   "n": "Volcanoes National Park",
+   "ll": [
+    -1.5196,
+    29.4497
+   ],
+   "h": [
+    [
+     "h_01417",
+     16.2
+    ],
+    [
+     "h_01782",
+     16.2
+    ]
+   ]
+  },
+  "Ngorongoro Crater": {
+   "n": "Ngorongoro Crater",
+   "ll": [
+    -3.2089,
+    35.4628
+   ],
+   "h": [
+    [
+     "h_00537",
+     26
+    ]
+   ]
+  },
   "Nairobi": {
    "n": "Nairobi",
    "ll": [
@@ -7708,6 +7813,10 @@
     [
      "h_01317",
      9.8
+    ],
+    [
+     "h_v18666865",
+     10.5
     ]
    ]
   },
@@ -8607,6 +8716,10 @@
   "18751284": {
    "pre": "Edinburgh, Scotland",
    "post": null
+  },
+  "18751882": {
+   "pre": "Volcanoes National Park",
+   "post": "Ngorongoro Crater"
   }
  }
 }

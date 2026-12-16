@@ -573,6 +573,162 @@
     ]
    }
   ],
+  "16265380": [
+   {
+    "n": "Vancouver",
+    "r": "CANADA",
+    "ll": [
+     49.25,
+     -123.133
+    ]
+   },
+   {
+    "n": "Campbell River",
+    "r": "CANADA",
+    "ll": [
+     50.0167,
+     -125.25
+    ]
+   },
+   {
+    "n": "Black Creek",
+    "r": "CANADA",
+    "ll": [
+     52.3,
+     -121.117
+    ]
+   },
+   {
+    "n": "Vancouver",
+    "r": "CANADA",
+    "ll": [
+     49.25,
+     -123.133
+    ]
+   },
+   {
+    "n": "Campbell River",
+    "r": "CANADA",
+    "ll": [
+     50.0167,
+     -125.25
+    ]
+   },
+   {
+    "n": "Vancouver",
+    "r": "CANADA",
+    "ll": [
+     49.2683,
+     -123.154
+    ]
+   },
+   {
+    "n": "Jasper",
+    "r": "CANADA",
+    "ll": [
+     52.875,
+     -118.075
+    ]
+   },
+   {
+    "n": "Lake Louise",
+    "r": "CANADA",
+    "ll": [
+     51.4253,
+     -116.177
+    ]
+   },
+   {
+    "n": "Banff",
+    "r": "CANADA",
+    "ll": [
+     51.1667,
+     -115.569
+    ]
+   },
+   {
+    "n": "Calgary",
+    "r": "CANADA",
+    "ll": [
+     51.0497,
+     -114.07
+    ]
+   }
+  ],
+  "16265779": [
+   {
+    "n": "Vancouver",
+    "r": "CANADA",
+    "ll": [
+     49.25,
+     -123.133
+    ]
+   },
+   {
+    "n": "Comox",
+    "r": "CANADA",
+    "ll": [
+     49.6833,
+     -124.933
+    ]
+   },
+   {
+    "n": "Vancouver",
+    "r": "CANADA",
+    "ll": [
+     49.25,
+     -123.133
+    ]
+   },
+   {
+    "n": "Kamloops",
+    "r": "CANADA",
+    "ll": [
+     50.6667,
+     -120.333
+    ]
+   },
+   {
+    "n": "Jasper",
+    "r": "CANADA",
+    "ll": [
+     52.875,
+     -118.075
+    ]
+   },
+   {
+    "n": "Banff",
+    "r": "CANADA",
+    "ll": [
+     51.1667,
+     -115.569
+    ]
+   },
+   {
+    "n": "Lake Louise",
+    "r": "CANADA",
+    "ll": [
+     51.4253,
+     -116.177
+    ]
+   },
+   {
+    "n": "Banff",
+    "r": "CANADA",
+    "ll": [
+     51.1667,
+     -115.569
+    ]
+   },
+   {
+    "n": "Calgary",
+    "r": "CANADA",
+    "ll": [
+     51.0833,
+     -114.083
+    ]
+   }
+  ],
   "16265799": [
    {
     "n": "Vancouver",
@@ -940,6 +1096,74 @@
     "ll": [
      64.8834,
      -147.498
+    ]
+   }
+  ],
+  "16517339": [
+   {
+    "n": "Pretoria",
+    "r": "AFRICA",
+    "ll": [
+     -25.7069,
+     28.2294
+    ]
+   },
+   {
+    "n": "Kimberley",
+    "r": "AFRICA",
+    "ll": [
+     -28.7333,
+     24.7667
+    ]
+   },
+   {
+    "n": "Matjiesfontein",
+    "r": "AFRICA",
+    "ll": [
+     -33.2315,
+     20.58
+    ]
+   },
+   {
+    "n": "Cape Town",
+    "r": "AFRICA",
+    "ll": [
+     -33.9167,
+     18.4167
+    ]
+   }
+  ],
+  "16517350": [
+   {
+    "n": "Cape Town",
+    "r": "AFRICA",
+    "ll": [
+     -33.9167,
+     18.4167
+    ]
+   },
+   {
+    "n": "Matjiesfontein",
+    "r": "AFRICA",
+    "ll": [
+     -33.2315,
+     20.58
+    ]
+   },
+   {
+    "n": "Kimberley",
+    "r": "AFRICA",
+    "ll": [
+     -28.7333,
+     24.7667
+    ]
+   },
+   {
+    "n": "Pretoria",
+    "r": "AFRICA",
+    "ll": [
+     -25.7069,
+     28.2294
     ]
    }
   ],
@@ -5159,7 +5383,6 @@
    "train": "Eastern & Oriental Express",
    "world": true,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -5799,6 +6022,87 @@
     }
    ],
    "route": "18535974"
+  },
+  {
+   "id": "16265380",
+   "n": "Grizzly Bears & the Canadian Rockies Train Vacation",
+   "b": "canadabydesign",
+   "g": [
+    "CANADA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16265380/grizzlybearsthecanadianrockiestrainvacation",
+   "days": 13,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/14853773_2_482.webp",
+   "from": "Vancouver, Canada",
+   "to": "Banff, Canada",
+   "country": "Canada",
+   "train": "VIA Rail Canadian",
+   "world": true,
+   "mks": [
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 06 Oct 2026",
+   "description": "Dreaming of a Canada Train Trip & seeing Grizzly Bears in the wild? On this 12 day tour from Vancouver to Calgary, you'll explore Vancouver and Victoria before flying to a remote lodge in the wild to see bears in their natural habitat. Spend a night in a private cabin on VIA Rail as you head into the Canadian Rockies, then spend the next 4 days in Jasper, Lake Louise and Banff before ending in Calgary.",
+   "included": [
+    "Sleeping berth onboard VIA Rail Sleeper Touring service for 1 night",
+    "1 Night at Knight Inlet Lodge Interpretive guided bear viewing tours Knight Inlet sightseeing cruise (weather permitting, no substitute)",
+    "Use of kayaks on organized estuary tours All meals and snacks while at the lodge Complimentary house wine with dinner Rain gear if required: rubber boots, coats, pants",
+    "3 nights accommodation in Vancouver 1 night accommodation in Campbell River 2 nights accommodation in Jasper 1 night accommodation in Lake Louise 2 nights accommodation in Banff",
+    "Vancouver | Freedom of Choice - Choose 1 of 3 Excursions Vancouver City Highlights & Capilano Suspension Bridge Granville Island Market Tour",
+    "Grand E-bike Tour of Stanley Park, Granville Island & Vancouver Return flight from Vancouver | Campbell River | Knight Inlet Lodge",
+    "Return transfer Campbell River Airport to Hotel and seaplane terminal",
+    "VIA Rail Train Vancouver to Jasper with overnight accommodation"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Vancouver"
+    },
+    {
+     "d": 3,
+     "n": "Campbell River"
+    },
+    {
+     "d": 4,
+     "n": "Black Creek"
+    },
+    {
+     "d": 1,
+     "n": "Vancouver"
+    },
+    {
+     "d": 3,
+     "n": "Campbell River"
+    },
+    {
+     "d": 1,
+     "n": "Vancouver"
+    },
+    {
+     "d": 8,
+     "n": "Jasper"
+    },
+    {
+     "d": 10,
+     "n": "Lake Louise"
+    },
+    {
+     "d": 11,
+     "n": "Banff"
+    },
+    {
+     "d": 13,
+     "n": "Calgary"
+    }
+   ],
+   "route": "16265380"
   },
   {
    "id": "18578694",
@@ -8125,6 +8429,137 @@
    "route": "18358391"
   },
   {
+   "id": "16517350",
+   "n": "Rovos Rail: Cape Town-Pretoria",
+   "b": "andbeyond",
+   "g": [
+    "AFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16517350/rovosrailcapetownpretoria",
+   "days": 4,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15687445_2_1.webp",
+   "from": "Cape Town, South Africa",
+   "to": "Pretoria, South Africa",
+   "country": "South Africa",
+   "train": "Rovos Rail",
+   "world": true,
+   "mks": [
+    "2026-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 29 Dec 2026",
+   "description": "This meander is a perfect illustration of South Africa as a world in one country. Travel the grasslands of the gold-rich Highveld to the haunting barrenness of the Great Karoo; trundle through the spectacular mountain ranges and scenic winelands of the Cape. The Mother City of South Africa, cradled by the imposing bulk of Table Mountain, Devil’s Peak and Lion’s Head. Highlights of the north- and southbound routes include a visit to the historic village of Matjiesfontein, an authentically preserved Victorian Village founded as a refreshment stop in 1890, which also boasts an impressive museum on the platform. Another stop is made in Kimberley to visit the Diamond Mine Museum and the world’s…",
+   "included": [
+    "Accommodation; all meals; all beverages on board; room service; limited laundry; guided excursions (where applicable); entrance fees as per itinerary;",
+    "government tax; on-board historian and doctor (Dar + Lobito only); hair stylist (Dar only); Golf Safari + African Collage green fees, carts and halfway house meals, water and tea/coffee"
+   ],
+   "promotions": [
+    {
+     "name": "Milestone Celebrations Offer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding certificate as proof. What's includedStandard &Beyond lodge, camp or yacht…"
+    },
+    {
+     "name": "Honeymoon offer",
+     "endDate": "2027-12-20",
+     "exclusive": false,
+     "description": "Save 50% on one partner's accommodation Embrace wild romance with an African Safari Honeymoon One of the best honeymoon destinations in the world. We’re often asked, which is the best country to visit for a honeymoon. We can say, without a doubt, that a honeymoon safari in East, Southern or South Africa should be high up on any newlywed couple’s list of honeymoon ideas. Africa is home to a plethora of romantic adventures and awe-inspiring landscapes such as the Masai Mara, Serengeti and the world-famous Kruger National Park. Whether it be a safari or bush and beach combination honeymoon, the…"
+    },
+    {
+     "name": "Fly Me to Phinda",
+     "endDate": "2028-01-10",
+     "exclusive": false,
+     "description": "Give them longer at Phinda. Let your guests diiscover one of the continent’s finest game viewing experiences at Phinda Private Game Reserve, which is home to Africa’s Big Five and more than 436 bird species. The reserve is particularly well known for close-up sightings of the elegant yet elusive cheetah, as well as the rare black rhino. The details:Guests staying for more than 3 nights at any combination of Phinda lodges receive credits to the value of ZAR 5,250 per Federal Air flight leg (to or from the Phinda airstrip). Alternatively, if they choose not to fly directly into the game…"
+    }
+   ],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Cape Town"
+    },
+    {
+     "d": 2,
+     "n": "Matjiesfontein"
+    },
+    {
+     "d": 3,
+     "n": "Kimberley"
+    },
+    {
+     "d": 4,
+     "n": "Pretoria"
+    }
+   ],
+   "route": "16517350"
+  },
+  {
+   "id": "16517339",
+   "n": "Rovos Rail: Pretoria-Cape Town",
+   "b": "andbeyond",
+   "g": [
+    "AFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16517339/rovosrailpretoriacapetown",
+   "days": 4,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15687445_2_0.webp",
+   "from": "Pretoria, South Africa",
+   "to": "Cape Town, South Africa",
+   "country": "South Africa",
+   "train": "Rovos Rail",
+   "world": true,
+   "mks": [
+    "2026-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 28 Dec 2026",
+   "description": "Guests arrive at Rovos Rail Station, Pretoria, one hour minimum before departure. • Sparkling wine, orange juice and light canapés are served while background musicians play light classical music. • Guests’ luggage is tagged and placed in suites. • A steam loco idles on the platform adjoining the lounge allowing guests photographic opportunities. • The loco moves off to collect the train. This is an ideal time for speeches/presentations as the lounge/platform area is quiet. • After an intro by the Train Manager, guests are escorted to their suites. • The train departs* then returns to RVR Station at the end of the journey.",
+   "included": [
+    "Accommodation; all meals; all beverages on board; room service; limited laundry;",
+    "Guided excursions (where applicable); entrance fees as per itinerary; government tax; on-board historian and doctor (Dar + Lobito only); Golf Safari + African",
+    "Collage green fees, carts and halfway house meals, water and tea/coffee."
+   ],
+   "promotions": [
+    {
+     "name": "Milestone Celebrations Offer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding certificate as proof. What's includedStandard &Beyond lodge, camp or yacht…"
+    },
+    {
+     "name": "Honeymoon offer",
+     "endDate": "2027-12-20",
+     "exclusive": false,
+     "description": "Save 50% on one partner's accommodation Embrace wild romance with an African Safari Honeymoon One of the best honeymoon destinations in the world. We’re often asked, which is the best country to visit for a honeymoon. We can say, without a doubt, that a honeymoon safari in East, Southern or South Africa should be high up on any newlywed couple’s list of honeymoon ideas. Africa is home to a plethora of romantic adventures and awe-inspiring landscapes such as the Masai Mara, Serengeti and the world-famous Kruger National Park. Whether it be a safari or bush and beach combination honeymoon, the…"
+    },
+    {
+     "name": "Fly Me to Phinda",
+     "endDate": "2028-01-10",
+     "exclusive": false,
+     "description": "Give them longer at Phinda. Let your guests diiscover one of the continent’s finest game viewing experiences at Phinda Private Game Reserve, which is home to Africa’s Big Five and more than 436 bird species. The reserve is particularly well known for close-up sightings of the elegant yet elusive cheetah, as well as the rare black rhino. The details:Guests staying for more than 3 nights at any combination of Phinda lodges receive credits to the value of ZAR 5,250 per Federal Air flight leg (to or from the Phinda airstrip). Alternatively, if they choose not to fly directly into the game…"
+    }
+   ],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Pretoria"
+    },
+    {
+     "d": 2,
+     "n": "Kimberley"
+    },
+    {
+     "d": 3,
+     "n": "Matjiesfontein"
+    },
+    {
+     "d": 4,
+     "n": "Cape Town"
+    }
+   ],
+   "route": "16517339"
+  },
+  {
    "id": "16517354",
    "n": "Rovos Rail: Pretoria-Durban",
    "b": "andbeyond",
@@ -8434,6 +8869,83 @@
     }
    ],
    "route": "18300296"
+  },
+  {
+   "id": "16265779",
+   "n": "Sonora Resort | Canadian Rockies Train Trip Combo",
+   "b": "canadabydesign",
+   "g": [
+    "CANADA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16265779/sonoraresortcanadianrockiestraintripcombo",
+   "days": 10,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/14853773_2_397.webp",
+   "from": "Vancouver, Canada",
+   "to": "Banff, Canada",
+   "country": "Canada",
+   "train": "Rocky Mountaineer",
+   "world": true,
+   "mks": [
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 06 Oct 2026",
+   "description": "Combine a luxury coastal wilderness resort with a Canadian Rockies train trip to see stunning landscapes, wildlife and the iconic hotels of Canada's west. On this 7-day train trip you'll spend two nights at Sonora Resort, a jewel amid one of Canada's most alluring and pristine environments. Enjoy luxurious amenities, unique activities, gourmet meals and helicopter or float plane transfers, then board Rocky Mountaineer for Jasper, Banff and Calgary with Fairmont hotels included. An Ice Explorer Ride onto the Athabasca Glacier is a highlight.",
+   "included": [
+    "2 nights accommodation at Sonora Resort & with the following inclusions: Return helicopter or floatplane transfer Vancouver to Sonora Resort All cuisine including breakfast, lunch, dinner, and snacks.",
+    "Beverages (house wine, beer and non-alcoholic beverages). Premium wine and spirits available at an additional cost.",
+    "Use of 5-star facilities including: an outdoor heated pool, hot tubs, steam rooms, a tennis court, a nine-hole putting green, a games room complete with billiards, shuffleboard and foosball, and more.",
+    "Access to the Island Currents Spa facilities: fitness room and gym facilities, outdoor mineral pools, sauna, steam and Swiss shower. Complimentary high speed wireless and free long distance calling. Eco Adventure Tour | 1 Hour",
+    "1 night accommodation in Vancouver 1 night accommodation in Kamloops provided by Rocky Mountaineer 2 nights accommodation in Jasper 1 night Lake Louise",
+    "2 nights accommodation in Banff Private SUV transfer from Vancouver Sonora Flight Terminal to Hotel Private SUV transfer from Hotel to Rocky Mountaineer Train Station Rocky Mountaineer Train between Vancouver and Jasper",
+    "Return transfers between rail depot and hotel in Kamloops Transfer between rail depot and hotel in Jasper",
+    "Jasper | Freedom of Choice - Choose 1 of 5 Excursions 1. Morning Maligne Valley with Medicine Lake Tour 2. Evening Discover Jasper & its Wildlife 3. Gentle Raft Float on the Athabasca River"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Vancouver"
+    },
+    {
+     "d": 1,
+     "n": "Comox"
+    },
+    {
+     "d": 1,
+     "n": "Vancouver"
+    },
+    {
+     "d": 4,
+     "n": "Kamloops"
+    },
+    {
+     "d": 5,
+     "n": "Jasper"
+    },
+    {
+     "d": 6,
+     "n": "Banff"
+    },
+    {
+     "d": 7,
+     "n": "Lake Louise"
+    },
+    {
+     "d": 6,
+     "n": "Banff"
+    },
+    {
+     "d": 10,
+     "n": "Calgary"
+    }
+   ],
+   "route": "16265779"
   },
   {
    "id": "18225459",
