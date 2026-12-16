@@ -153,6 +153,9 @@
   "h_00188": {"bearing":282,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-04"},
   "h_00189": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-04"},
   "h_00190": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-06"},
+  "h_00191": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-16"},
+  "h_00193": {"bearing":82,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-16"},
+  "h_00197": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-16"},
   "h_00393": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-11-02"},
   "h_01482": {"bearing":182,"tilt":62,"range":240,"lift":10,"arrive":{"range":340,"tilt":55},"height":6,"clear":true,"at":"2026-11-02"},
   "h_01882": {"bearing":322,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-13"},
@@ -162,6 +165,7 @@
   "h_v18402385": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-11-24"},
   "h_v18548922": {"bearing":312,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-04"},
   "h_v18620918": {"bearing":327,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-04"},
+  "h_v18666381": {"bearing":292,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-12-16"},
   "h_v6164008": {"bearing":52,"tilt":62,"range":240,"lift":15,"arrive":{"range":340,"tilt":55},"height":null,"clear":true,"at":"2026-11-02"}
  }
 }
