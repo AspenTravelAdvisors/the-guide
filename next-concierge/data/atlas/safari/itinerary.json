@@ -675,6 +675,56 @@
     ]
    }
   ],
+  "12875368": [
+   {
+    "n": "Manila",
+    "r": null,
+    "ll": [
+     14.6042,
+     120.982
+    ]
+   },
+   {
+    "n": "Banaue",
+    "r": null,
+    "ll": [
+     16.912,
+     121.079
+    ]
+   },
+   {
+    "n": "Sagada",
+    "r": null,
+    "ll": [
+     17.0864,
+     120.907
+    ]
+   },
+   {
+    "n": "Vigan",
+    "r": null,
+    "ll": [
+     17.5747,
+     120.387
+    ]
+   },
+   {
+    "n": "Manila",
+    "r": null,
+    "ll": [
+     14.6042,
+     120.982
+    ]
+   },
+   {
+    "n": "El Nido",
+    "r": "BORNEO",
+    "ll": [
+     11.2146,
+     119.433
+    ]
+   }
+  ],
   "12876214": [
    {
     "n": "New Delhi",
@@ -4687,72 +4737,6 @@
     ]
    }
   ],
-  "16902832": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Lake Manyara",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.5833,
-     35.8333
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Amboseli National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.6414,
-     37.2481
-    ]
-   },
-   {
-    "n": "Nanyuki",
-    "r": "EASTAFRICA",
-    "ll": [
-     0.0167,
-     37.0667
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   }
-  ],
   "16903135": [
    {
     "n": "Arusha",
@@ -5561,77 +5545,53 @@
     ]
    }
   ],
-  "18117628": [
+  "18114408": [
    {
-    "n": "Melbourne",
-    "r": null,
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
     "ll": [
-     -37.8167,
-     144.967
+     -1.2833,
+     36.8167
     ]
    },
    {
-    "n": "Uluru",
-    "r": null,
+    "n": "Amboseli National Park",
+    "r": "EASTAFRICA",
     "ll": [
-     -25.325,
-     131
+     -2.6414,
+     37.2481
     ]
    },
    {
-    "n": "Daintree National Park",
-    "r": null,
+    "n": "Ngorongoro",
+    "r": "EASTAFRICA",
     "ll": [
-     -16.25,
-     145.325
+     -3.15,
+     35.475
     ]
    },
    {
-    "n": "Great Barrier Reef",
-    "r": null,
+    "n": "Serengeti",
+    "r": "EASTAFRICA",
     "ll": [
-     -16.95,
-     146.3
+     -2.3308,
+     34.8333
     ]
    },
    {
-    "n": "Daintree National Park",
-    "r": null,
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
     "ll": [
-     -16.25,
-     145.325
+     -1.4999,
+     35.1527
     ]
    },
    {
-    "n": "Sydney",
-    "r": null,
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
     "ll": [
-     -33.8833,
-     151.217
-    ]
-   },
-   {
-    "n": "Wellington",
-    "r": null,
-    "ll": [
-     -41.3,
-     174.783
-    ]
-   },
-   {
-    "n": "Queenstown",
-    "r": null,
-    "ll": [
-     -45.0211,
-     168.739
-    ]
-   },
-   {
-    "n": "Auckland",
-    "r": null,
-    "ll": [
-     -36.8667,
-     174.767
+     -1.2833,
+     36.8167
     ]
    }
   ],
@@ -8809,6 +8769,48 @@
     ]
    }
   ],
+  "18361363": [
+   {
+    "n": "Casablanca",
+    "r": null,
+    "ll": [
+     33.5931,
+     -7.6164
+    ]
+   },
+   {
+    "n": "Fez",
+    "r": null,
+    "ll": [
+     34.0528,
+     -4.9828
+    ]
+   },
+   {
+    "n": "Erfoud",
+    "r": null,
+    "ll": [
+     31.4361,
+     -4.2328
+    ]
+   },
+   {
+    "n": "Ouarzazate",
+    "r": null,
+    "ll": [
+     30.9217,
+     -6.9175
+    ]
+   },
+   {
+    "n": "Marrakech",
+    "r": null,
+    "ll": [
+     31.6333,
+     -8
+    ]
+   }
+  ],
   "18361539": [
    {
     "n": "Beijing",
@@ -8840,32 +8842,6 @@
     "ll": [
      31.2222,
      121.458
-    ]
-   }
-  ],
-  "18363205": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Maasai Mara",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.49,
-     35.1439
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
     ]
    }
   ],
@@ -21487,50 +21463,6 @@
    "route": "18521709"
   },
   {
-   "id": "18363205",
-   "n": "A&K Sanctuary Kenya Safari",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18363205/aksanctuarykenyasafari",
-   "days": 8,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 23 Dec 2026",
-   "description": "Get a taste for untamed Kenya, where Abercrombie & Kent has its roots, on a classic East African safari experience offering up-close encounters with wild game roaming vast, sun-drenched panoramas. Take in the majesty of the African night during stays at A&K properties in two of the country’s most iconic wildlife areas. Begin at Tambarare Camp, an A&K Sanctuary on the rolling, rhinoceros-rich plateau of Ol Pejeta Conservancy in central Kenya. From there, take a flight to the lush grazing land of the Maasai Mara, home to herbivores and carnivores alike.",
-   "included": [
-    "English-Speaking Local Guides",
-    "Airport Meet and Greet with Private Transfers",
-    "Entrance Fees and Taxes",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$1,685 value) Nairobi/Ol Pejeta/Maasai Mara/Nairobi"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 5,
-     "n": "Maasai Mara"
-    },
-    {
-     "d": 1,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "18363205"
-  },
-  {
    "id": "18377118",
    "n": "A&K Sanctuary Peruvian Amazon Cruise (5 Days)",
    "b": "ak",
@@ -23976,89 +23908,6 @@
    "route": "18553095"
   },
   {
-   "id": "18117628",
-   "n": "Australia and New Zealand: An Epic Adventure",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18117628/australiaandnewzealandanepicadventure",
-   "days": 17,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_1.webp",
-   "from": "Melbourne, Australia",
-   "to": "Auckland, New Zealand",
-   "country": "Australia",
-   "world": false,
-   "d": "12/19/2026",
-   "r": "1/4/2027",
-   "mks": [
-    "2026-12",
-    "2027-01"
-   ],
-   "win": "Dates: 19 Dec 2026 - 04 Jan 2027",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [
-    "An island continent brimming with natural wonders and fascinating cultures both ancient and modern, Australia captivates and compels. Add in New Zealand, with its geography worthy of epic fantasy and a history all its own, and you have a truly grand adventure in the rousing A&K tradition. Venture from Australia’s fabled Outback and Great Barrier Reef to New Zealand’s dazzling Milford Sound, exploring vibrant cities like Sydney and sampling the best food and wine along the way."
-   ],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Melbourne"
-    },
-    {
-     "d": 3,
-     "n": "Uluru"
-    },
-    {
-     "d": 5,
-     "n": "Daintree National Park"
-    },
-    {
-     "d": 6,
-     "n": "Great Barrier Reef"
-    },
-    {
-     "d": 5,
-     "n": "Daintree National Park"
-    },
-    {
-     "d": 8,
-     "n": "Sydney"
-    },
-    {
-     "d": 11,
-     "n": "Wellington"
-    },
-    {
-     "d": 13,
-     "n": "Queenstown"
-    },
-    {
-     "d": 16,
-     "n": "Auckland"
-    }
-   ],
-   "route": "18117628"
-  },
-  {
    "id": "18386596",
    "n": "Bali Beneath the Waves",
    "b": "ak",
@@ -25066,16 +24915,16 @@
      "description": "Experience the serene beauty of Bhutan with an exclusive stay at &Beyond Punakha River Lodge Stay for three nights or more at &Beyond Punakha River Lodge, and we’ll cover your Sustainable Development Fee (SDF), allowing you to immerse yourself in the wonders of this Himalayan kingdom without the added cost. Validity dates: 03 Jan – 28 Feb 2026 01 Jun – 31 Aug 2026 01 – 22 Dec 2026 Book your journey today and discover the magic of Bhutan—stress-free!"
     },
     {
-     "name": "Milestone Celebrations Offer",
-     "endDate": "2026-12-31",
-     "exclusive": false,
-     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
-    },
-    {
      "name": "Punakha Honeymoon",
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
+    },
+    {
+     "name": "Milestone Celebrations Offer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
     }
    ],
    "itin": [
@@ -27749,6 +27598,94 @@
     }
    ],
    "route": "16523580"
+  },
+  {
+   "id": "12875368",
+   "n": "Classic Philippines",
+   "b": "remotelands",
+   "g": [
+    "BORNEO"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/12875368/classicphilippines",
+   "days": 11,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/657266_2_240.webp",
+   "from": "Manila, Philippines",
+   "to": "El Nido, Philippines",
+   "country": "Philippines",
+   "world": false,
+   "mks": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12",
+    "2029-01",
+    "2029-02",
+    "2029-03",
+    "2029-04",
+    "2029-05",
+    "2029-06",
+    "2029-07"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 31 Jul 2029",
+   "description": "The Philippines, an archipleagic nation consisting of over 7,000 islands and islets, is a tropical destination offering some of the world's most stunning beaches, mountains, diverse cultures, indigenous traditions, and rich history. Discover some of the Philippines' classic destinations on this 11-day journey which takes you from the bustling capital Manila to stunning hand-carved ancient rice terraces in the northern mountains, indigenous cliff-side burials of Sagada, and down to the beach paradise of El Nido where sunshine, warm clear waters, and pristine white sands round out your trip. HIGHLIGHTS • ANCIENT RICE TERRACES:Carved by hand into the mountainside over 2,000 years ago by the…",
+   "included": [
+    "Transfers as specified",
+    "Private English-speaking guide",
+    "Use of private vehicle and driver",
+    "Activities and entrance fees while touring",
+    "Daily breakfasts",
+    "Lunches that are specified"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Manila"
+    },
+    {
+     "d": 3,
+     "n": "Banaue"
+    },
+    {
+     "d": 5,
+     "n": "Sagada"
+    },
+    {
+     "d": 6,
+     "n": "Vigan"
+    },
+    {
+     "d": 1,
+     "n": "Manila"
+    },
+    {
+     "d": 8,
+     "n": "El Nido"
+    }
+   ],
+   "route": "12875368"
   },
   {
    "id": "18346149",
@@ -30573,6 +30510,75 @@
    "route": "12892134"
   },
   {
+   "id": "18114408",
+   "n": "Family Safari in Kenya and Tanzania",
+   "b": "ak",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18114408/familysafariinkenyaandtanzania",
+   "days": 12,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_180.webp",
+   "from": "Nairobi, Kenya",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
+   "world": false,
+   "mks": [
+    "2026-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures: 15 Dec 2026 - 31 Dec 2026",
+   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
+   "included": [],
+   "promotions": [
+    {
+     "name": "Air Credit Offer - TBD",
+     "endDate": "2027-01-31",
+     "exclusive": false,
+     "description": "Offer coming soon on November 12"
+    },
+    {
+     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
+     "endDate": "2027-03-31",
+     "exclusive": false,
+     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
+    },
+    {
+     "name": "The A&K Worldwide Sale",
+     "endDate": "2027-05-31",
+     "exclusive": false,
+     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
+    }
+   ],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Nairobi"
+    },
+    {
+     "d": 3,
+     "n": "Amboseli National Park"
+    },
+    {
+     "d": 5,
+     "n": "Ngorongoro"
+    },
+    {
+     "d": 7,
+     "n": "Serengeti"
+    },
+    {
+     "d": 9,
+     "n": "Masai Mara National Reserve"
+    },
+    {
+     "d": 1,
+     "n": "Nairobi"
+    }
+   ],
+   "route": "18114408"
+  },
+  {
    "id": "18473628",
    "n": "Family Safari in Kenya and Tanzania",
    "b": "ak",
@@ -31325,6 +31331,12 @@
    "description": "Discover wildlife found nowhere else in the world... designed for families, tour the wondrous islands of the Galapagos featuring a four-night cruise aboard the expeditionary yacht Santa Cruz II.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -32207,6 +32219,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -32276,6 +32294,12 @@
    "description": "Small Group Departures averaging 15 guests! Follow wildebeest and zebra on their annual trek from Tanzania's Serengeti National Park to Kenya's Maasai Mara National Reserve in search of greener pastures on this nine-day safari - to witness this Great Migration is a unique experience that should be at the top of the bucket list of every safari enthusiast.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -34456,74 +34480,6 @@
    "route": "15702363"
   },
   {
-   "id": "16902832",
-   "n": "Kenya & Tanzania: A Classic Safari",
-   "b": "tauck",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16902832/kenyatanzaniaaclassicsafari",
-   "days": 13,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2834_2_104.webp",
-   "from": "Arusha, Tanzania",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "d": "12/19/2026",
-   "r": "12/31/2026",
-   "mks": [
-    "2026-12"
-   ],
-   "win": "Dates: 19 Dec 2026 - 31 Dec 2026",
-   "description": "This classic African safari evokes safaris of yesteryear... you'll embark on an expedition to get to know the world's most majestic animals, the \"Big Five,\" in their natural habitats within the magnificent national parks of Kenya and Tanzania.",
-   "included": [
-    "A safari in Kenya and Tanzania - the Maasai call the Serengeti ecosystem \"Siringitu\" which means \"the place where the land moves on forever.\" Here columns of wildebeest plod along centuries-old migration routes; behind them, prides of lions prowl, completing the circle of life... elephants, buffaloes and hippos graze upon the large coarse grasses, while zebras and topi wait their turn... This is the Serengeti, one of the world's extraordinary safari experiences. In Tanzania, you can find a birdwatcher's paradise in Lake Manyara and Africa's \"Garden of Eden\" in Ngorongoro Crater. The circle of life continues in the savannas of Kenya, where indescribable vignettes play out before your eyes in Maasai Mara National Reserve and Amboseli National Park... Return to a time when the Great Rift Valley held the secrets of the origins of mankind... Observe huge herds roaming the Serengeti, the \"lost world\" of Ngorongoro Crater, and free-ranging elephants in Amboseli National Park.. soar in a hot air balloon over the Maasai Mara at dawn - capped by a champagne breakfast in the bush... view rescued chimpanzees and protected black rhinos at Ol Pejeta Conservancy... attend a special barbecue dinner accompanied by Maasai cultural performance in the Serengeti... enjoy a two-night stay at fabled Fairmont Mount Kenya Safari Club... meet the weavers of a local village... travel in exclusive open-top safari vehicles, and stay in luxurious tented camps and safari lodges..."
-   ],
-   "promotions": [
-    {
-     "name": "Tauck Bridges: Save When You Travel As A Group",
-     "endDate": "2027-12-31",
-     "exclusive": false,
-     "description": "Tauck Bridges family adventures are designed to bring generations together through enriching experiences, shared discoveries and seamless planning. From grandparents and parents to children and grandchildren, families can explore the world together while Tauck takes care of the details. When 8 guests travel together on the same departure, the 9th guest travels free — and groups of exactly 8 receive 50% off one guest’s fare. It’s an unforgettable way to celebrate life’s special moments while making the most of your time together."
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 2,
-     "n": "Lake Manyara"
-    },
-    {
-     "d": 3,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 4,
-     "n": "Serengeti"
-    },
-    {
-     "d": 7,
-     "n": "Amboseli National Park"
-    },
-    {
-     "d": 9,
-     "n": "Nanyuki"
-    },
-    {
-     "d": 11,
-     "n": "Masai Mara National Reserve"
-    },
-    {
-     "d": 13,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "16902832"
-  },
-  {
    "id": "18295011",
    "n": "Kenya & Tanzania: A Classic Safari",
    "b": "tauck",
@@ -34556,6 +34512,12 @@
    "description": "This classic African safari evokes safaris of yesteryear... you'll embark on an expedition to get to know the world's most majestic animals, the \"Big Five,\" in their natural habitats within the magnificent national parks of Kenya and Tanzania.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -34632,6 +34594,12 @@
    "description": "This classic African safari evokes safaris of yesteryear... you'll embark on an expedition to get to know the world's most majestic animals, the \"Big Five,\" in their natural habitats within the magnificent national parks of Kenya and Tanzania.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -38585,6 +38553,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -38654,6 +38628,12 @@
    ],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -38715,6 +38695,12 @@
    "description": "Once-in-a-lifetime opportunities abound on this small group safari. Intimate game drives in wildlife-rich national parks promise up-close animal encounters. A private ocean safari and spice tour in Zanzibar reveal cultural treasures. And a gorilla trek in Rwanda is a true bucket list experience!",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -40144,6 +40130,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -40419,6 +40411,12 @@
     "Where the timeless natural world of the Galápagos Islands combines with exploration of the ancient empire of the Incas... Unravel the mysteries of the centuries on a visit to Machu Picchu, the spectacular \"Lost City of the Incas\" - one of the must-see destinations on any world-traveler's list. Enjoy a six-night cruise aboard one of the finest expeditionary-style yachts in the Galápagos, the Isabela II - where you'll be accompanied by naturalists who inform and inspire with insights into the amazing wildlife including the giant Galápagos tortoises, blue-footed boobies, sea lions, marine iguanas, and penguins. Meet the famed Paso horses on a Peruvian ranch... a weaving demonstration at a local farm... and a scenic rail journey to the gateway to Machu Picchu for an overnight stay next to the ancient Incan site."
    ],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -42108,6 +42106,12 @@
     "Sharing the storied coast of the Sea of Japan, South Korea and Japan reveal a compelling blend of ancient traditions and modern vitality. Begin with three nights in Seoul, exploring royal palaces, vibrant markets, and centuries-old cultural landmarks before traveling by high-speed train to Busan to embark on an 8-night cruise aboard Le Soleal. Sail to historic Japanese ports rich in heritage and hospitality, including the fishing port of Sakaiminato, the castle town of Hagi, the hot springs of Beppu, pearl-farming Uwajima, sacred Miyajima and Hiroshima, and the art-inspired shores of Tamano. After disembarking in Osaka, journey by Shinkansen to Tokyo for a two-night stay in Japan's dynamic capital. Along the way, savor regional flavors and authentic cultural encounters that bring daily life vividly into focus."
    ],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -44966,6 +44970,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -45029,6 +45039,12 @@
    "description": "Join us on a 10-day family safari in Tanzania, for the ultimate adventure across the African landscape where you'll have an opportunity to view Africa's \"Big Five\" on daily game drives in a few of the region's national parks.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -45233,6 +45249,12 @@
    ],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -45297,6 +45319,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -45360,6 +45388,12 @@
    "description": "Enjoy a grand safari adventure in Tanzania plus a visit to the tropical island archipelago of Zanzibar. Your journey includes outstanding wildlife viewing on game drives that take you from Ngorongoro Crater to the famed Serengeti to observe Africa's Big Five.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -50376,6 +50410,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -50440,6 +50480,12 @@
    "description": "Our 12-day safari journey takes you inside national parks and private game reserves in South Africa, Zimbabwe, and Botswana for unrivaled big game viewing... plus excursions to South African vineyards and wine estates, and the cutting edge of art, culture, and cuisine in exciting Cape Town.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -50854,6 +50900,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -50895,6 +50947,12 @@
    "description": "Feel like you have Yellowstone National Park all to yourself in a wonderland of amazing wintertime geothermal features and wildlife - a unique tour through Yellowstone that concludes in trendy Jackson Hole, Wyoming.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
@@ -51076,6 +51134,70 @@
     }
    ],
    "route": "16393117"
+  },
+  {
+   "id": "18361363",
+   "n": "Wonders of Morocco: From Souks to the Sahara",
+   "b": "ak",
+   "g": [],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361363/wondersofmoroccofromsoukstothesahara",
+   "days": 12,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Casablanca, Morocco",
+   "to": "Marrakech, Morocco",
+   "country": "Morocco",
+   "world": false,
+   "mks": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 28 Dec 2027",
+   "description": "From medieval Fez to bustling Marrakech, Morocco delights with iconic architecture, intoxicating aromas and uniquely hospitable people. Explore these timeless cities, get a taste of local Berber life in the ruggedly beautiful Atlas Mountains and sleep under the stars at A&K’s Private Desert Camp, nestled among towering Sahara dunes.",
+   "included": [
+    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
+    "Airport Meet and Greet with Private Transfers",
+    "Travelling Bell Boy® Luggage Handling",
+    "Traveller’s Valet® Laundry Service",
+    "Internet Access",
+    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
+    "24/7 A&K On-Call Support"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Casablanca"
+    },
+    {
+     "d": 2,
+     "n": "Fez"
+    },
+    {
+     "d": 5,
+     "n": "Erfoud"
+    },
+    {
+     "d": 7,
+     "n": "Ouarzazate"
+    },
+    {
+     "d": 9,
+     "n": "Marrakech"
+    }
+   ],
+   "route": "18361363"
   },
   {
    "id": "18383999",
@@ -51570,6 +51692,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -51631,6 +51759,12 @@
    "included": [],
    "promotions": [
     {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
+    {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",
      "exclusive": false,
@@ -51686,6 +51820,12 @@
    "description": "Discover Yellowstone during its most dynamic seasons on a 6-day journey in spring and fall. Search for wolves, bison, and bears on wildlife safaris through the Lamar Valley, gain expert insights into the park's ecosystem, and enjoy rare behind-the-scenes access to the Yellowstone Heritage and Research Center. Seasonal landscapes, fewer crowds, and special guest experiences reveal a deeper side of America's first national park.",
    "included": [],
    "promotions": [
+    {
+     "name": "Take Off With Tauck",
+     "endDate": "2027-08-31",
+     "exclusive": false,
+     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
+    },
     {
      "name": "Tauck Bridges: Save When You Travel As A Group",
      "endDate": "2027-12-31",

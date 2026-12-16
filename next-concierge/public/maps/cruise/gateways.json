@@ -5,8 +5,8 @@
   "atlas": "cruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 4533,
-  "journeysWithStays": 3821,
+  "journeysTotal": 4535,
+  "journeysWithStays": 3824,
   "journeysWithHouse": 0,
   "gateways": 110,
   "hotels": 290,
@@ -50,139 +50,6 @@
     "Daily breakfast",
     "Room upgrade",
     "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_02434": {
-   "n": "W Santiago",
-   "house": "Luxury Group at Marriott International",
-   "aff": null,
-   "city": "Santiago",
-   "country": "Chile",
-   "ll": [
-    -33.4165,
-    -70.5992
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12301356_2_0.webp",
-   "rooms": 196,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_02200": {
-   "n": "The Ritz-Carlton, Santiago",
-   "house": "Luxury Group at Marriott International",
-   "aff": "Ritz-Carlton",
-   "city": "Santiago",
-   "country": "Chile",
-   "ll": [
-    -33.416,
-    -70.5952
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4136_2_0.webp",
-   "rooms": 205,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01279": {
-   "n": "Mandarin Oriental, Santiago",
-   "house": "Mandarin Oriental",
-   "aff": null,
-   "city": "Santiago",
-   "country": "Chile",
-   "ll": [
-    -33.4001,
-    -70.5743
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3728_2_1.webp",
-   "rooms": 299,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00055": {
-   "n": "Alvear Palace Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5876,
-    -58.3889
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
-   "rooms": 207,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01455": {
-   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5883,
-    -58.3862
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16828211": {
-   "n": "Sofitel Buenos Aires Recoleta",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5896,
-    -58.3841
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
-   "rooms": 175,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00641": {
-   "n": "Four Seasons Hotel Buenos Aires",
-   "house": "Four Seasons Hotels and Resorts",
-   "aff": "Four Seasons",
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5899,
-    -58.3824
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
    ],
    "promo": 0
   },
@@ -293,6 +160,139 @@
    ],
    "thumb": null,
    "rooms": 20,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00055": {
+   "n": "Alvear Palace Hotel",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5876,
+    -58.3889
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
+   "rooms": 207,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01455": {
+   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5883,
+    -58.3862
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v16828211": {
+   "n": "Sofitel Buenos Aires Recoleta",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5896,
+    -58.3841
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
+   "rooms": 175,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00641": {
+   "n": "Four Seasons Hotel Buenos Aires",
+   "house": "Four Seasons Hotels and Resorts",
+   "aff": "Four Seasons",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5899,
+    -58.3824
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02434": {
+   "n": "W Santiago",
+   "house": "Luxury Group at Marriott International",
+   "aff": null,
+   "city": "Santiago",
+   "country": "Chile",
+   "ll": [
+    -33.4165,
+    -70.5992
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12301356_2_0.webp",
+   "rooms": 196,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02200": {
+   "n": "The Ritz-Carlton, Santiago",
+   "house": "Luxury Group at Marriott International",
+   "aff": "Ritz-Carlton",
+   "city": "Santiago",
+   "country": "Chile",
+   "ll": [
+    -33.416,
+    -70.5952
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4136_2_0.webp",
+   "rooms": 205,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01279": {
+   "n": "Mandarin Oriental, Santiago",
+   "house": "Mandarin Oriental",
+   "aff": null,
+   "city": "Santiago",
+   "country": "Chile",
+   "ll": [
+    -33.4001,
+    -70.5743
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3728_2_1.webp",
+   "rooms": 299,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -1588,7 +1588,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00977": {
    "n": "InterContinental Auckland",
@@ -4646,7 +4646,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_02021": {
    "n": "Mandarin Oriental The Landmark, Hong Kong",
@@ -5541,52 +5541,6 @@
     ]
    ]
   },
-  "Santiago, Chile": {
-   "n": "Santiago, Chile",
-   "ll": [
-    -33.45,
-    -70.6667
-   ],
-   "h": [
-    [
-     "h_02434",
-     7.3
-    ],
-    [
-     "h_02200",
-     7.6
-    ],
-    [
-     "h_01279",
-     10.2
-    ]
-   ]
-  },
-  "Buenos Aires, Argentina": {
-   "n": "Buenos Aires, Argentina",
-   "ll": [
-    -34.5875,
-    -58.6725
-   ],
-   "h": [
-    [
-     "h_00055",
-     26
-    ],
-    [
-     "h_01455",
-     26.2
-    ],
-    [
-     "h_v16828211",
-     26.4
-    ],
-    [
-     "h_00641",
-     26.6
-    ]
-   ]
-  },
   "Quito, Ecuador": {
    "n": "Quito, Ecuador",
    "ll": [
@@ -5626,6 +5580,52 @@
     [
      "h_v18666865",
      10.5
+    ]
+   ]
+  },
+  "Buenos Aires, Argentina": {
+   "n": "Buenos Aires, Argentina",
+   "ll": [
+    -34.5875,
+    -58.6725
+   ],
+   "h": [
+    [
+     "h_00055",
+     26
+    ],
+    [
+     "h_01455",
+     26.2
+    ],
+    [
+     "h_v16828211",
+     26.4
+    ],
+    [
+     "h_00641",
+     26.6
+    ]
+   ]
+  },
+  "Santiago, Chile": {
+   "n": "Santiago, Chile",
+   "ll": [
+    -33.45,
+    -70.6667
+   ],
+   "h": [
+    [
+     "h_02434",
+     7.3
+    ],
+    [
+     "h_02200",
+     7.6
+    ],
+    [
+     "h_01279",
+     10.2
     ]
    ]
   },
@@ -7976,10 +7976,6 @@
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
-  "16845707": {
-   "pre": "Santiago, Chile",
-   "post": "Buenos Aires, Argentina"
-  },
   "16845708": {
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
@@ -8636,10 +8632,6 @@
    "pre": "Baltra Island, Ecuador",
    "post": "Baltra Island, Ecuador"
   },
-  "18052132": {
-   "pre": "Baltra Island, Ecuador",
-   "post": "Baltra Island, Ecuador"
-  },
   "18052133": {
    "pre": "Baltra Island, Ecuador",
    "post": "Baltra Island, Ecuador"
@@ -9109,10 +9101,6 @@
    "post": "Ushuaia, Argentina"
   },
   "18081410": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
-  "18081412": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
@@ -12187,6 +12175,10 @@
   "18273935": {
    "pre": "Calgary, AB, Canada",
    "post": "Toronto, ON, Canada"
+  },
+  "18273936": {
+   "pre": "Valletta, Malta",
+   "post": "Lisbon, Portugal"
   },
   "18273937": {
    "pre": "Edinburgh, United Kingdom",
@@ -15556,6 +15548,14 @@
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
   },
+  "18492212": {
+   "pre": "Quito, Ecuador",
+   "post": "Guayaquil, Ecuador"
+  },
+  "18492213": {
+   "pre": "Quito, Ecuador",
+   "post": "Guayaquil, Ecuador"
+  },
   "18492214": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
@@ -15783,6 +15783,10 @@
   "18492331": {
    "pre": "Seattle, WA, United States",
    "post": "New York City, NY, United States"
+  },
+  "18492333": {
+   "pre": "New York City, NY, United States",
+   "post": "Seattle, WA, United States"
   },
   "18492334": {
    "pre": "Glasgow, United Kingdom",
@@ -23051,6 +23055,14 @@
   "18751457": {
    "pre": "Nice, France",
    "post": "Lavrion, Greece"
+  },
+  "18752767": {
+   "pre": "Belfast, Ireland",
+   "post": "Reykjavík, Iceland"
+  },
+  "18752768": {
+   "pre": "Belfast, Ireland",
+   "post": null
   }
  }
 }

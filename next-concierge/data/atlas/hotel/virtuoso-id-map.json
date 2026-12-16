@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-16T04:16:03.979Z",
+  "generated": "2026-12-16T19:25:08.540Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2107,
@@ -10763,7 +10763,7 @@
    "vid": "15290391",
    "how": "name+country",
    "localName": "Vermejo, A Ted Turner Reserve",
-   "virtuosoName": "Vermejo, A Ted Turner Reserve"
+   "virtuosoName": "Vermejo, a Ted Turner Reserve"
   },
   "h_02366": {
    "vid": "18049590",
@@ -13901,7 +13901,7 @@
    "vid": "15290391",
    "how": "ledger-of:h_02365",
    "localName": "Vermejo",
-   "virtuosoName": "Vermejo, A Ted Turner Reserve"
+   "virtuosoName": "Vermejo, a Ted Turner Reserve"
   },
   "h_02401": {
    "vid": "6163903",
@@ -20001,7 +20001,7 @@
   },
   {
    "vid": "15290391",
-   "virtuosoName": "Vermejo, A Ted Turner Reserve",
+   "virtuosoName": "Vermejo, a Ted Turner Reserve",
    "localIds": [
     "h_02365",
     "h_02364"
@@ -24413,7 +24413,7 @@
   },
   {
    "vid": "15290391",
-   "virtuosoName": "Vermejo, A Ted Turner Reserve",
+   "virtuosoName": "Vermejo, a Ted Turner Reserve",
    "keep": "h_02365",
    "drop": "h_02364",
    "keepName": "Vermejo, A Ted Turner Reserve",
