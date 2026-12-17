@@ -5,16 +5,92 @@
   "atlas": "cruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 4535,
-  "journeysWithStays": 3824,
+  "journeysTotal": 4558,
+  "journeysWithStays": 3849,
   "journeysWithHouse": 0,
-  "gateways": 110,
-  "hotels": 290,
+  "gateways": 112,
+  "hotels": 298,
   "houses": []
  },
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
+  "h_00055": {
+   "n": "Alvear Palace Hotel",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5876,
+    -58.3889
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
+   "rooms": 207,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01455": {
+   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5883,
+    -58.3862
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v16828211": {
+   "n": "Sofitel Buenos Aires Recoleta",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5896,
+    -58.3841
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
+   "rooms": 175,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00641": {
+   "n": "Four Seasons Hotel Buenos Aires",
+   "house": "Four Seasons Hotels and Resorts",
+   "aff": "Four Seasons",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5899,
+    -58.3824
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
   "h_00141": {
    "n": "Arakur Ushuaia Resort & Spa",
    "house": null,
@@ -160,82 +236,6 @@
    ],
    "thumb": null,
    "rooms": 20,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00055": {
-   "n": "Alvear Palace Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5876,
-    -58.3889
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
-   "rooms": 207,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01455": {
-   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5883,
-    -58.3862
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16828211": {
-   "n": "Sofitel Buenos Aires Recoleta",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5896,
-    -58.3841
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
-   "rooms": 175,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00641": {
-   "n": "Four Seasons Hotel Buenos Aires",
-   "house": "Four Seasons Hotels and Resorts",
-   "aff": "Four Seasons",
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5899,
-    -58.3824
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
-   "rooms": 165,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -509,25 +509,6 @@
    ],
    "promo": 1
   },
-  "h_00937": {
-   "n": "Hotel del Parque",
-   "house": null,
-   "aff": null,
-   "city": "Guayaquil",
-   "country": "Ecuador",
-   "ll": [
-    -2.14516,
-    -79.8701
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15802824_2_0.webp",
-   "rooms": 44,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Spa treatment"
-   ],
-   "promo": 0
-  },
   "h_00532": {
    "n": "El Silencio Lodge & Spa -  Relais & Chateaux",
    "house": null,
@@ -679,6 +660,25 @@
     "Room upgrade"
    ],
    "promo": 1
+  },
+  "h_00937": {
+   "n": "Hotel del Parque",
+   "house": null,
+   "aff": null,
+   "city": "Guayaquil",
+   "country": "Ecuador",
+   "ll": [
+    -2.14516,
+    -79.8701
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15802824_2_0.webp",
+   "rooms": 44,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Spa treatment"
+   ],
+   "promo": 0
   },
   "h_v16336357": {
    "n": "Sofitel Fiji Resort & Spa",
@@ -2465,7 +2465,7 @@
    "promo": 0
   },
   "h_v18207002": {
-   "n": "Bayou Villas",
+   "n": "BAYOU Lara Luxury Suites & Villas",
    "house": null,
    "aff": null,
    "city": "Antalya",
@@ -3091,82 +3091,6 @@
    ],
    "promo": 0
   },
-  "h_01777": {
-   "n": "Singer Palace Hotel Roma",
-   "house": null,
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.899,
-    12.4811
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16561895_2_0.webp",
-   "rooms": 29,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01800": {
-   "n": "Six Senses Rome",
-   "house": "IHG Hotels & Resorts",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.8986,
-    12.4814
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16648038_2_0.webp",
-   "rooms": 96,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_v18666267": {
-   "n": "Palazzo Talia",
-   "house": null,
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9029,
-    12.4836
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18655340_2_0.webp",
-   "rooms": 26,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00463": {
-   "n": "Corinthia Rome",
-   "house": "Corinthia Hotels",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9024,
-    12.4789
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16635407_2_0.webp",
-   "rooms": 60,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_02498": {
    "n": "the DOUGLAS, an Autograph Collection Hotel",
    "house": "Luxury Group at Marriott International",
@@ -3356,6 +3280,82 @@
     "Room upgrade"
    ],
    "promo": 0
+  },
+  "h_01777": {
+   "n": "Singer Palace Hotel Roma",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.899,
+    12.4811
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16561895_2_0.webp",
+   "rooms": 29,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01800": {
+   "n": "Six Senses Rome",
+   "house": "IHG Hotels & Resorts",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.8986,
+    12.4814
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16648038_2_0.webp",
+   "rooms": 96,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_v18666267": {
+   "n": "Palazzo Talia",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9029,
+    12.4836
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18655340_2_0.webp",
+   "rooms": 26,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00463": {
+   "n": "Corinthia Rome",
+   "house": "Corinthia Hotels",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9024,
+    12.4789
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16635407_2_0.webp",
+   "rooms": 60,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
   },
   "h_00517": {
    "n": "Dylan Hotel, Dublin",
@@ -3775,82 +3775,6 @@
    ],
    "promo": 0
   },
-  "h_00704": {
-   "n": "Gansevoort Meatpacking",
-   "house": null,
-   "aff": null,
-   "city": "New York City",
-   "country": "United States",
-   "ll": [
-    40.7128,
-    -74.006
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4196_2_0.webp",
-   "rooms": 187,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01825": {
-   "n": "Soho Grand Hotel",
-   "house": null,
-   "aff": null,
-   "city": "New York City",
-   "country": "United States",
-   "ll": [
-    40.7221,
-    -74.0046
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16921306_2_0.webp",
-   "rooms": 347,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v18459650": {
-   "n": "Nine Orchard",
-   "house": null,
-   "aff": null,
-   "city": "New York",
-   "country": "United States",
-   "ll": [
-    40.7148,
-    -73.9921
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18405612_2_3.webp",
-   "rooms": 113,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01908": {
-   "n": "The Beekman, A Thompson Hotel",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "New York City",
-   "country": "United States",
-   "ll": [
-    40.7112,
-    -74.0069
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15563970_2_38.webp",
-   "rooms": 287,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_01405": {
    "n": "Octant Ponta Delgada",
    "house": "Octant Hotels",
@@ -4058,6 +3982,82 @@
     "Room upgrade"
    ],
    "promo": 0
+  },
+  "h_00704": {
+   "n": "Gansevoort Meatpacking",
+   "house": null,
+   "aff": null,
+   "city": "New York City",
+   "country": "United States",
+   "ll": [
+    40.7128,
+    -74.006
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4196_2_0.webp",
+   "rooms": 187,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01825": {
+   "n": "Soho Grand Hotel",
+   "house": null,
+   "aff": null,
+   "city": "New York City",
+   "country": "United States",
+   "ll": [
+    40.7221,
+    -74.0046
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16921306_2_0.webp",
+   "rooms": 347,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v18459650": {
+   "n": "Nine Orchard",
+   "house": null,
+   "aff": null,
+   "city": "New York",
+   "country": "United States",
+   "ll": [
+    40.7148,
+    -73.9921
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18405612_2_3.webp",
+   "rooms": 113,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01908": {
+   "n": "The Beekman, A Thompson Hotel",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "New York City",
+   "country": "United States",
+   "ll": [
+    40.7112,
+    -74.0069
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15563970_2_38.webp",
+   "rooms": 287,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
   },
   "h_01576": {
    "n": "Pulitzer Amsterdam",
@@ -5521,9 +5521,186 @@
     "Room upgrade"
    ],
    "promo": 0
+  },
+  "h_00993": {
+   "n": "InterContinental Marseille - Hotel Dieu",
+   "house": "IHG Hotels & Resorts",
+   "aff": null,
+   "city": "Marseille",
+   "country": "France",
+   "ll": [
+    43.2984,
+    5.36978
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12979298_2_0.webp",
+   "rooms": 194,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01170": {
+   "n": "Les Roches Blanches",
+   "house": null,
+   "aff": null,
+   "city": "Cassis",
+   "country": "France",
+   "ll": [
+    43.2117,
+    5.52956
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16769758_2_10.webp",
+   "rooms": 45,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02390": {
+   "n": "Villa Gallici",
+   "house": null,
+   "aff": null,
+   "city": "Aix-en-Provence",
+   "country": "France",
+   "ll": [
+    43.5352,
+    5.44916
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3914_2_0.webp",
+   "rooms": 23,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02490": {
+   "n": "Zannier Île de Bendor",
+   "house": null,
+   "aff": null,
+   "city": "Bandol",
+   "country": "France",
+   "ll": [
+    43.1275,
+    5.74982
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18170865_2_0.webp",
+   "rooms": 93,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_00343": {
+   "n": "Caruso, A Belmond Hotel, Amalfi Coast",
+   "house": "Belmond",
+   "aff": "Belmond",
+   "city": "Ravello",
+   "country": "Italy",
+   "ll": [
+    40.6515,
+    14.6127
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4565_2_0.webp",
+   "rooms": 50,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01467": {
+   "n": "Palazzo Avino",
+   "house": null,
+   "aff": null,
+   "city": "Ravello",
+   "country": "Italy",
+   "ll": [
+    40.6497,
+    14.6129
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4312_2_47.webp",
+   "rooms": 43,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00099": {
+   "n": "Anantara Convento di Amalfi Grand Hotel",
+   "house": "Minor Hotels",
+   "aff": null,
+   "city": "Amalfi",
+   "country": "Italy",
+   "ll": [
+    40.6329,
+    14.5973
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16752134_2_0.webp",
+   "rooms": 52,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_v18623686": {
+   "n": "Hotel Miramalfi",
+   "house": null,
+   "aff": null,
+   "city": "Amalfi",
+   "country": "Italy",
+   "ll": [
+    40.6305,
+    14.5946
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18619277_2_0.webp",
+   "rooms": 36,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
   }
  },
  "GATES": {
+  "Buenos Aires, Argentina": {
+   "n": "Buenos Aires, Argentina",
+   "ll": [
+    -34.5875,
+    -58.6725
+   ],
+   "h": [
+    [
+     "h_00055",
+     26
+    ],
+    [
+     "h_01455",
+     26.2
+    ],
+    [
+     "h_v16828211",
+     26.4
+    ],
+    [
+     "h_00641",
+     26.6
+    ]
+   ]
+  },
   "Ushuaia, Argentina": {
    "n": "Ushuaia, Argentina",
    "ll": [
@@ -5580,31 +5757,6 @@
     [
      "h_v18666865",
      10.5
-    ]
-   ]
-  },
-  "Buenos Aires, Argentina": {
-   "n": "Buenos Aires, Argentina",
-   "ll": [
-    -34.5875,
-    -58.6725
-   ],
-   "h": [
-    [
-     "h_00055",
-     26
-    ],
-    [
-     "h_01455",
-     26.2
-    ],
-    [
-     "h_v16828211",
-     26.4
-    ],
-    [
-     "h_00641",
-     26.6
     ]
    ]
   },
@@ -5718,19 +5870,6 @@
     ]
    ]
   },
-  "Guayaquil, Ecuador": {
-   "n": "Guayaquil, Ecuador",
-   "ll": [
-    -2.1667,
-    -79.9
-   ],
-   "h": [
-    [
-     "h_00937",
-     4.1
-    ]
-   ]
-  },
   "San Jose, Costa Rica": {
    "n": "San Jose, Costa Rica",
    "ll": [
@@ -5796,6 +5935,19 @@
     [
      "h_01525",
      2.1
+    ]
+   ]
+  },
+  "Guayaquil, Ecuador": {
+   "n": "Guayaquil, Ecuador",
+   "ll": [
+    -2.1667,
+    -79.9
+   ],
+   "h": [
+    [
+     "h_00937",
+     4.1
     ]
    ]
   },
@@ -6739,31 +6891,6 @@
     ]
    ]
   },
-  "Rome, Italy": {
-   "n": "Rome, Italy",
-   "ll": [
-    41.9,
-    12.4833
-   ],
-   "h": [
-    [
-     "h_01777",
-     0.2
-    ],
-    [
-     "h_01800",
-     0.2
-    ],
-    [
-     "h_v18666267",
-     0.3
-    ],
-    [
-     "h_00463",
-     0.5
-    ]
-   ]
-  },
   "Vancouver, BC, Canada": {
    "n": "Vancouver, BC, Canada",
    "ll": [
@@ -6837,6 +6964,31 @@
     [
      "h_01106",
      31.1
+    ]
+   ]
+  },
+  "Rome, Italy": {
+   "n": "Rome, Italy",
+   "ll": [
+    41.9,
+    12.4833
+   ],
+   "h": [
+    [
+     "h_01777",
+     0.2
+    ],
+    [
+     "h_01800",
+     0.2
+    ],
+    [
+     "h_v18666267",
+     0.3
+    ],
+    [
+     "h_00463",
+     0.5
     ]
    ]
   },
@@ -7031,31 +7183,6 @@
     ]
    ]
   },
-  "New York City, NY, United States": {
-   "n": "New York City, NY, United States",
-   "ll": [
-    40.7167,
-    -74
-   ],
-   "h": [
-    [
-     "h_00704",
-     0.7
-    ],
-    [
-     "h_01825",
-     0.7
-    ],
-    [
-     "h_v18459650",
-     0.7
-    ],
-    [
-     "h_01908",
-     0.8
-    ]
-   ]
-  },
   "Ponta Delgada, Portugal": {
    "n": "Ponta Delgada, Portugal",
    "ll": [
@@ -7133,6 +7260,31 @@
     [
      "h_01392",
      4.3
+    ]
+   ]
+  },
+  "New York City, NY, United States": {
+   "n": "New York City, NY, United States",
+   "ll": [
+    40.7167,
+    -74
+   ],
+   "h": [
+    [
+     "h_00704",
+     0.7
+    ],
+    [
+     "h_01825",
+     0.7
+    ],
+    [
+     "h_v18459650",
+     0.7
+    ],
+    [
+     "h_01908",
+     0.8
     ]
    ]
   },
@@ -7765,6 +7917,56 @@
      3
     ]
    ]
+  },
+  "Marseille, France": {
+   "n": "Marseille, France",
+   "ll": [
+    43.3,
+    5.4
+   ],
+   "h": [
+    [
+     "h_00993",
+     2.5
+    ],
+    [
+     "h_01170",
+     14.4
+    ],
+    [
+     "h_02390",
+     26.5
+    ],
+    [
+     "h_02490",
+     34.2
+    ]
+   ]
+  },
+  "Salerno, Italy": {
+   "n": "Salerno, Italy",
+   "ll": [
+    40.6833,
+    14.7833
+   ],
+   "h": [
+    [
+     "h_00343",
+     14.8
+    ],
+    [
+     "h_01467",
+     14.8
+    ],
+    [
+     "h_00099",
+     16.7
+    ],
+    [
+     "h_v18623686",
+     17
+    ]
+   ]
   }
  },
  "BYTRIP": {
@@ -8204,10 +8406,6 @@
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
   },
-  "16852231": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16852237": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
@@ -8323,10 +8521,6 @@
   "16857873": {
    "pre": "Lima, Peru",
    "post": "Lima, Peru"
-  },
-  "16857891": {
-   "pre": "Lima, Peru",
-   "post": "Quito, Ecuador"
   },
   "16857892": {
    "pre": "Lima, Peru",
@@ -9873,10 +10067,6 @@
    "post": "Quito, Ecuador"
   },
   "18137605": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137606": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
@@ -11800,10 +11990,6 @@
    "pre": "Reykjavík, Iceland",
    "post": "Reykjavík, Iceland"
   },
-  "18214728": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
   "18214737": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -11847,10 +12033,6 @@
   "18216502": {
    "pre": null,
    "post": "Lisbon, Portugal"
-  },
-  "18216506": {
-   "pre": "Nice, France",
-   "post": "Rome, Italy"
   },
   "18217419": {
    "pre": "Edinburgh, United Kingdom",
@@ -13328,10 +13510,6 @@
    "pre": "Nice, France",
    "post": "Barcelona, Spain"
   },
-  "18375797": {
-   "pre": "Keelung, Taiwan",
-   "post": "Singapore, Singapore"
-  },
   "18375798": {
    "pre": "Piraeus, Greece",
    "post": "Nice, France"
@@ -13547,10 +13725,6 @@
   "18392679": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "Zanzibar City, Tanzania"
-  },
-  "18392681": {
-   "pre": "Glasgow, United Kingdom",
-   "post": null
   },
   "18392682": {
    "pre": "Glasgow, United Kingdom",
@@ -14752,10 +14926,6 @@
    "pre": "Reykjavík, Iceland",
    "post": null
   },
-  "18482462": {
-   "pre": null,
-   "post": "Lisbon, Portugal"
-  },
   "18482463": {
    "pre": "Fortaleza, Brazil",
    "post": null
@@ -14819,10 +14989,6 @@
   "18482862": {
    "pre": "Papeete, French Polynesia",
    "post": "Papeete, French Polynesia"
-  },
-  "18482889": {
-   "pre": "Casablanca, Morocco",
-   "post": null
   },
   "18482890": {
    "pre": "Bridgetown, Barbados",
@@ -15152,10 +15318,6 @@
    "pre": null,
    "post": "Vancouver, BC, Canada"
   },
-  "18492047": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
   "18492048": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
@@ -15268,10 +15430,6 @@
    "pre": null,
    "post": "Oslo, Norway"
   },
-  "18492119": {
-   "pre": "Quito, Ecuador",
-   "post": "Guayaquil, Ecuador"
-  },
   "18492120": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
@@ -15366,10 +15524,6 @@
   },
   "18492143": {
    "pre": "Quito, Ecuador",
-   "post": "Guayaquil, Ecuador"
-  },
-  "18492155": {
-   "pre": "Lima, Peru",
    "post": "Guayaquil, Ecuador"
   },
   "18492156": {
@@ -15496,6 +15650,10 @@
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
   },
+  "18492198": {
+   "pre": "Quito, Ecuador",
+   "post": "Guayaquil, Ecuador"
+  },
   "18492199": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
@@ -15575,34 +15733,6 @@
   "18492218": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
-  },
-  "18492264": {
-   "pre": "New York City, NY, United States",
-   "post": "New York City, NY, United States"
-  },
-  "18492265": {
-   "pre": "New York City, NY, United States",
-   "post": "New York City, NY, United States"
-  },
-  "18492266": {
-   "pre": "New York City, NY, United States",
-   "post": null
-  },
-  "18492267": {
-   "pre": "New York City, NY, United States",
-   "post": null
-  },
-  "18492268": {
-   "pre": "New York City, NY, United States",
-   "post": null
-  },
-  "18492270": {
-   "pre": "New York City, NY, United States",
-   "post": null
-  },
-  "18492276": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
   },
   "18492277": {
    "pre": "Buenos Aires, Argentina",
@@ -15737,10 +15867,6 @@
    "post": "Buenos Aires, Argentina"
   },
   "18492317": {
-   "pre": "Santiago, Chile",
-   "post": "Santiago, Chile"
-  },
-  "18492318": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
   },
@@ -16079,10 +16205,6 @@
   "18508089": {
    "pre": "Santiago, Chile",
    "post": "Montevideo, Uruguay"
-  },
-  "18513616": {
-   "pre": "Glasgow, United Kingdom",
-   "post": null
   },
   "18514747": {
    "pre": "Zanzibar, Tanzania",
@@ -22636,14 +22758,6 @@
    "pre": "Reykjavík, Iceland",
    "post": null
   },
-  "18666557": {
-   "pre": "Reykjavík, Iceland",
-   "post": "Reykjavík, Iceland"
-  },
-  "18666558": {
-   "pre": "Reykjavík, Iceland",
-   "post": "Reykjavík, Iceland"
-  },
   "18666559": {
    "pre": "Reykjavík, Iceland",
    "post": "Reykjavík, Iceland"
@@ -22778,10 +22892,6 @@
   },
   "18666595": {
    "pre": "Reykjavík, Iceland",
-   "post": "Reykjavík, Iceland"
-  },
-  "18666596": {
-   "pre": null,
    "post": "Reykjavík, Iceland"
   },
   "18666597": {
@@ -23063,6 +23173,198 @@
   "18752768": {
    "pre": "Belfast, Ireland",
    "post": null
+  },
+  "18753524": {
+   "pre": "Nice, France",
+   "post": "Nice, France"
+  },
+  "18753525": {
+   "pre": "Nice, France",
+   "post": "Nice, France"
+  },
+  "18753526": {
+   "pre": "Venice, Italy",
+   "post": "Venice, Italy"
+  },
+  "18753527": {
+   "pre": "Valletta, Malta",
+   "post": "Salerno, Italy"
+  },
+  "18753528": {
+   "pre": "Piraeus, Greece",
+   "post": null
+  },
+  "18753529": {
+   "pre": "Palermo, Italy",
+   "post": "Valletta, Malta"
+  },
+  "18753530": {
+   "pre": "Salerno, Italy",
+   "post": "Valletta, Malta"
+  },
+  "18753531": {
+   "pre": null,
+   "post": "Nice, France"
+  },
+  "18753532": {
+   "pre": "Dubrovnik, Croatia",
+   "post": "Venice, Italy"
+  },
+  "18753533": {
+   "pre": "Dubrovnik, Croatia",
+   "post": "Venice, Italy"
+  },
+  "18753534": {
+   "pre": "Dubrovnik, Croatia",
+   "post": "Venice, Italy"
+  },
+  "18753535": {
+   "pre": null,
+   "post": "Piraeus, Greece"
+  },
+  "18753537": {
+   "pre": "Livorno, Italy",
+   "post": "Palermo, Italy"
+  },
+  "18753538": {
+   "pre": "Valletta, Malta",
+   "post": "Venice, Italy"
+  },
+  "18753539": {
+   "pre": "Valletta, Malta",
+   "post": "Civitavecchia, Italy"
+  },
+  "18753540": {
+   "pre": "Málaga, Spain",
+   "post": "Leixoes, Portugal"
+  },
+  "18753541": {
+   "pre": "Venice, Italy",
+   "post": "Valletta, Malta"
+  },
+  "18753542": {
+   "pre": "Nice, France",
+   "post": "Venice, Italy"
+  },
+  "18753543": {
+   "pre": "Marseille, France",
+   "post": "Málaga, Spain"
+  },
+  "18753544": {
+   "pre": null,
+   "post": "Venice, Italy"
+  },
+  "18753545": {
+   "pre": "Venice, Italy",
+   "post": null
+  },
+  "18753546": {
+   "pre": "Lisbon, Portugal",
+   "post": "Valletta, Malta"
+  },
+  "18753547": {
+   "pre": null,
+   "post": "Livorno, Italy"
+  },
+  "18753548": {
+   "pre": "Nice, France",
+   "post": "Venice, Italy"
+  },
+  "18753549": {
+   "pre": "Venice, Italy",
+   "post": "Dubrovnik, Croatia"
+  },
+  "18753550": {
+   "pre": "Valletta, Malta",
+   "post": "Valletta, Malta"
+  },
+  "18753551": {
+   "pre": "Málaga, Spain",
+   "post": "Leixoes, Portugal"
+  },
+  "18753552": {
+   "pre": "Nice, France",
+   "post": null
+  },
+  "18753578": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753579": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753580": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753581": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753582": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753583": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753584": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753585": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753586": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753587": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753588": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753589": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753590": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753591": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753592": {
+   "pre": "Casablanca, Morocco",
+   "post": null
+  },
+  "18753593": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753594": {
+   "pre": null,
+   "post": "Lisbon, Portugal"
+  },
+  "18753595": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753596": {
+   "pre": "Cape Town, South Africa",
+   "post": "Ushuaia, Argentina"
+  },
+  "18753597": {
+   "pre": "Ushuaia, Argentina",
+   "post": "Ushuaia, Argentina"
   }
  }
 }

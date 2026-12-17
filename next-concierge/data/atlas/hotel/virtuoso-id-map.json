@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-16T19:25:08.540Z",
+  "generated": "2026-12-17T15:44:22.439Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2107,
@@ -1014,12 +1014,6 @@
    "how": "name+country",
    "localName": "Bela Vista Hotel & Spa",
    "virtuosoName": "Bela Vista Hotel & Spa"
-  },
-  "h_00210": {
-   "vid": "6164377",
-   "how": "name+country",
-   "localName": "Bellagio",
-   "virtuosoName": "Bellagio"
   },
   "h_00211": {
    "vid": "6164146",
@@ -11508,6 +11502,12 @@
    "how": "duplicate-of:h_00207",
    "localName": "Beau-Rivage",
    "virtuosoName": "Beau-Rivage, Geneva"
+  },
+  "h_00210": {
+   "vid": "6164377",
+   "how": "fuzzy:0.67",
+   "localName": "Bellagio",
+   "virtuosoName": "Bellagio by MGM"
   },
   "h_00230": {
    "vid": "18232453",
@@ -26241,7 +26241,7 @@
   },
   {
    "vid": "18207002",
-   "name": "Bayou Villas",
+   "name": "BAYOU Lara Luxury Suites & Villas",
    "city": "Antalya",
    "country": "Türkiye"
   },

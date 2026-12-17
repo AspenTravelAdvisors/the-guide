@@ -5,8 +5,8 @@
   "atlas": "worldcruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 369,
-  "journeysWithStays": 365,
+  "journeysTotal": 363,
+  "journeysWithStays": 359,
   "journeysWithHouse": 0,
   "gateways": 57,
   "hotels": 187,
@@ -4875,21 +4875,9 @@
    "pre": "Fort Lauderdale, FL, United States",
    "post": "Fort Lauderdale, FL, United States"
   },
-  "16895899": {
-   "pre": "Southampton, United Kingdom",
-   "post": "Hamburg, Germany"
-  },
   "16895904": {
    "pre": "Hong Kong, China",
    "post": "Southampton, United Kingdom"
-  },
-  "16895905": {
-   "pre": "Los Angeles, CA, United States",
-   "post": "Southampton, United Kingdom"
-  },
-  "16895911": {
-   "pre": "Southampton, United Kingdom",
-   "post": "Sydney, Australia"
   },
   "16895938": {
    "pre": "Sydney, Australia",
@@ -5270,10 +5258,6 @@
   "18214643": {
    "pre": "Trieste, Italy",
    "post": "Southampton, United Kingdom"
-  },
-  "18214652": {
-   "pre": "Auckland, New Zealand",
-   "post": "Civitavecchia, Italy"
   },
   "18256909": {
    "pre": "Lisbon, Portugal",
@@ -5775,10 +5759,6 @@
    "pre": "Tokyo, Japan",
    "post": "Hong Kong, China"
   },
-  "18507842": {
-   "pre": "San Diego, CA, United States",
-   "post": "Singapore, Singapore"
-  },
   "18513606": {
    "pre": "Fort Lauderdale, FL, United States",
    "post": "Greenwich, United Kingdom"
@@ -6210,10 +6190,6 @@
   "18666556": {
    "pre": "Reykjavík, Iceland",
    "post": null
-  },
-  "18666557": {
-   "pre": "Reykjavík, Iceland",
-   "post": "Reykjavík, Iceland"
   },
   "18666566": {
    "pre": "Reykjavík, Iceland",

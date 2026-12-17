@@ -3060,7 +3060,7 @@
     31.222309,
     121.44836
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/5601896_2_22.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/5601896_2_2.webp",
    "rooms": 229,
    "perks": [
     "Daily breakfast",
@@ -5513,7 +5513,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00685": {
    "n": "Four Seasons Resort Peninsula Papagayo, Costa Rica",

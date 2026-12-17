@@ -5,9 +5,9 @@
   "atlas": "yacht",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 590,
-  "journeysWithStays": 589,
-  "journeysWithHouse": 589,
+  "journeysTotal": 591,
+  "journeysWithStays": 590,
+  "journeysWithHouse": 590,
   "gateways": 57,
   "hotels": 188,
   "houses": [
@@ -6878,6 +6878,11 @@
   "18599878": {
    "pre": "Nice, France",
    "post": "Majorca, Spain",
+   "house": "Four Seasons"
+  },
+  "18599880": {
+   "pre": "Salerno, Italy",
+   "post": "Piraeus, Greece",
    "house": "Four Seasons"
   },
   "18611959": {

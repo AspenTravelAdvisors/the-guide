@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 255,
-  "journeysTotal": 512,
+  "journeysWithCamps": 254,
+  "journeysTotal": 511,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -2093,14 +2093,6 @@
     "stop": "Okavango Delta",
     "day": 11,
     "km": 19.9
-   }
-  ],
-  "18363882": [
-   {
-    "id": "h_01778",
-    "stop": "Serengeti National Park",
-    "day": 6,
-    "km": 23.9
    }
   ],
   "18363897": [

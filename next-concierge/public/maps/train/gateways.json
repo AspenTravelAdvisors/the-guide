@@ -5,11 +5,11 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 98,
-  "journeysWithStays": 95,
-  "journeysWithHouse": 37,
-  "gateways": 43,
-  "hotels": 148,
+  "journeysTotal": 97,
+  "journeysWithStays": 94,
+  "journeysWithHouse": 36,
+  "gateways": 42,
+  "hotels": 144,
   "houses": [
    "Belmond",
    "Orient Express"
@@ -2184,82 +2184,6 @@
    ],
    "promo": 1
   },
-  "h_01465": {
-   "n": "Palais Coburg",
-   "house": null,
-   "aff": null,
-   "city": "Vienna",
-   "country": "Austria",
-   "ll": [
-    48.2059,
-    16.3767
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15552848_2_0.webp",
-   "rooms": 36,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01664": {
-   "n": "Rosewood Vienna",
-   "house": "Rosewood",
-   "aff": null,
-   "city": "Vienna",
-   "country": "Austria",
-   "ll": [
-    48.2096,
-    16.3697
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16568516_2_0.webp",
-   "rooms": 100,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_v18385734": {
-   "n": "Mandarin Oriental, Vienna",
-   "house": "Mandarin Oriental",
-   "aff": null,
-   "city": "Vienna",
-   "country": "Austria",
-   "ll": [
-    48.2074,
-    16.3771
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18385677_2_0.webp",
-   "rooms": 138,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00050": {
-   "n": "Almanac Palais Vienna",
-   "house": null,
-   "aff": null,
-   "city": "Vienna",
-   "country": "Austria",
-   "ll": [
-    48.2042,
-    16.377
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18052048_2_0.webp",
-   "rooms": 111,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_01588": {
    "n": "Raffles Europejski Warsaw",
    "house": "Accor",
@@ -2300,7 +2224,7 @@
   },
   "h_00018": {
    "n": "ARIA Sky Suites",
-   "house": "MGM Resorts International Operations, Inc.",
+   "house": "MGM Destinations",
    "aff": null,
    "city": "Las Vegas",
    "country": "United States",
@@ -2318,8 +2242,8 @@
    "promo": 0
   },
   "h_00210": {
-   "n": "Bellagio",
-   "house": "MGM Resorts International Operations, Inc.",
+   "n": "Bellagio by MGM",
+   "house": "MGM Destinations",
    "aff": null,
    "city": "Las Vegas",
    "country": "United States",
@@ -3605,31 +3529,6 @@
     ]
    ]
   },
-  "Vienna": {
-   "n": "Vienna",
-   "ll": [
-    48.2082,
-    16.3738
-   ],
-   "h": [
-    [
-     "h_01465",
-     0.3
-    ],
-    [
-     "h_01664",
-     0.3
-    ],
-    [
-     "h_v18385734",
-     0.3
-    ],
-    [
-     "h_00050",
-     0.5
-    ]
-   ]
-  },
   "Warsaw": {
    "n": "Warsaw",
    "ll": [
@@ -4058,11 +3957,6 @@
   "18535436": {
    "pre": "Paris",
    "post": "Istanbul",
-   "house": "Belmond"
-  },
-  "18535439": {
-   "pre": "Paris",
-   "post": "Vienna",
    "house": "Belmond"
   },
   "18535441": {
