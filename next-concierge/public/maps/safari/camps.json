@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 254,
-  "journeysTotal": 511,
+  "journeysWithCamps": 253,
+  "journeysTotal": 508,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -1679,20 +1679,6 @@
     "stop": "Ngorongoro",
     "day": 4,
     "km": 19.6
-   }
-  ],
-  "18114408": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 5,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 9,
-    "km": 18.1
    }
   ],
   "18230568": [

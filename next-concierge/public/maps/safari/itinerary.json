@@ -5545,56 +5545,6 @@
     ]
    }
   ],
-  "18114408": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Amboseli National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.6414,
-     37.2481
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   }
-  ],
   "18126117": [
    {
     "n": "Dublin",
@@ -8319,16 +8269,6 @@
     ]
    }
   ],
-  "18360198": [
-   {
-    "n": "Entebbe",
-    "r": "GREATAPES",
-    "ll": [
-     0.0644,
-     32.4469
-    ]
-   }
-  ],
   "18360283": [
    {
     "n": "Nairobi",
@@ -8610,88 +8550,6 @@
     "ll": [
      22.3667,
      31.6167
-    ]
-   },
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
-    ]
-   }
-  ],
-  "18361272": [
-   {
-    "n": "Amman",
-    "r": null,
-    "ll": [
-     31.95,
-     35.9333
-    ]
-   },
-   {
-    "n": "Wadi Rum",
-    "r": null,
-    "ll": [
-     29.5871,
-     35.417
-    ]
-   },
-   {
-    "n": "Petra",
-    "r": null,
-    "ll": [
-     30.3167,
-     35.4833
-    ]
-   },
-   {
-    "n": "Dead Sea",
-    "r": null,
-    "ll": [
-     31.33,
-     35.5
-    ]
-   },
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
-    ]
-   },
-   {
-    "n": "Luxor",
-    "r": null,
-    "ll": [
-     25.6833,
-     32.7
-    ]
-   },
-   {
-    "n": "Valley of the Kings",
-    "r": null,
-    "ll": [
-     25.75,
-     32.6
-    ]
-   },
-   {
-    "n": "Edfu",
-    "r": null,
-    "ll": [
-     24.9724,
-     32.8742
-    ]
-   },
-   {
-    "n": "Aswan",
-    "r": null,
-    "ll": [
-     24.0875,
-     32.8989
     ]
    },
    {
@@ -21120,55 +20978,6 @@
    "route": "18521706"
   },
   {
-   "id": "18360198",
-   "n": "A&K Sanctuary Gorilla Trekking in Uganda",
-   "b": "ak",
-   "g": [
-    "GREATAPES"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18360198/aksanctuarygorillatrekkinginuganda",
-   "days": 5,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_316.webp",
-   "from": "Entebbe, Uganda",
-   "to": "Entebbe, Uganda",
-   "country": "Uganda",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures: 01 Oct 2026 - 27 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Entebbe"
-    }
-   ],
-   "route": "18360198"
-  },
-  {
    "id": "18521707",
    "n": "A&K Sanctuary Gorilla Trekking in Uganda",
    "b": "ak",
@@ -24815,16 +24624,16 @@
    ],
    "promotions": [
     {
-     "name": "Punakha Honeymoon",
-     "endDate": "2026-12-31",
-     "exclusive": false,
-     "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
-    },
-    {
      "name": "Milestone Celebrations Offer",
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
+    },
+    {
+     "name": "Punakha Honeymoon",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
     },
     {
      "name": "Stay 3, SDF Free at Punakha",
@@ -30414,75 +30223,6 @@
     }
    ],
    "route": "12892134"
-  },
-  {
-   "id": "18114408",
-   "n": "Family Safari in Kenya and Tanzania",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18114408/familysafariinkenyaandtanzania",
-   "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2591_2_180.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures: 15 Dec 2026 - 31 Dec 2026",
-   "description": "Abercrombie & Kent is the world’s leading luxury travel company, renowned for creating thrilling, innovative and ultra-exclusive experiences on all seven continents. Since 1962, when we pioneered a safari camp unprecedented in its sophistication, we have been spinning dreams into adventures for the most discerning of travellers. Immersive moments are at the heart of every A&K journey, whether you choose an Expedition Cruise to the far corners of the earth, a globe-spanning voyage by Private Jet or a Tailormade adventure custom designed for just you and your private party. Backing them all is an international network of more than 3,000 staff, in over 70 offices serving 83 countries,…",
-   "included": [],
-   "promotions": [
-    {
-     "name": "Air Credit Offer - TBD",
-     "endDate": "2027-01-31",
-     "exclusive": false,
-     "description": "Offer coming soon on November 12"
-    },
-    {
-     "name": "Save up to $2,500 per person on select departures of Small Group, Small Jet",
-     "endDate": "2027-03-31",
-     "exclusive": false,
-     "description": "Save up to $2,500 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Offer valid on new bookings for select departure dates as indicated on abercrombiekent.com for 2026 Small Group, Small Jet, and Private Ready-to-Book Journeys. Offer not combinable with Prepay and Save, subject to availability and may be withdrawn at any time. Other restrictions may apply."
-    },
-    {
-     "name": "The A&K Worldwide Sale",
-     "endDate": "2027-05-31",
-     "exclusive": false,
-     "description": "Save up to $3,000 per person on select departures of Small Group, Small Jet and Private Ready-to-Book Journeys. Plus, $1,000 air credit each. US Terms and Conditions: Offer valid for international air only on new bookings for 2027 journeys made between November 10-January 31, 2027. Air must be booked and ticketed through Abercrombie & Kent. Air credit will appear as a discount off the journey on the traveller's invoice. Excludes Tailormade Journeys, A&K Villas, Canal Barge Cruises, Beaches and A&K Sanctuary Stays. Guest can alternatively convert air credit to a $500 savings per person. Up to…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 3,
-     "n": "Amboseli National Park"
-    },
-    {
-     "d": 5,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    },
-    {
-     "d": 9,
-     "n": "Masai Mara National Reserve"
-    },
-    {
-     "d": 1,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "18114408"
   },
   {
    "id": "18473628",
@@ -40458,92 +40198,6 @@
     }
    ],
    "route": "18613383"
-  },
-  {
-   "id": "18361272",
-   "n": "Petra, the Pyramids and a Nile Yacht Cruise",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361272/petrathepyramidsandanileyachtcruise",
-   "days": 13,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_7.webp",
-   "from": "Amman, Jordan",
-   "to": "Cairo, Egypt",
-   "country": "Egypt",
-   "world": false,
-   "mks": [
-    "2026-12",
-    "2027-01",
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11",
-    "2027-12",
-    "2028-01"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 05 Jan 2028",
-   "description": "Ask any of our guests and they’ll agree: our acclaimed Egyptologists and local experts reveal both ancient and modern Jordan and Egypt like no one else. Experience this difference firsthand as our experts unlock the secrets of Wadi Rum’s Valley of the Moon and Petra’s iconic Treasury. Then, sail the Upper Nile from Luxor to Aswan aboard bespoke dahabeah Zein Nile Chateau, an A&K Sanctuary, pausing to take in ancient sites along the way and returning to Cairo for the Great Pyramids of Giza.",
-   "included": [
-    "Travelling Bell Boy® Luggage Handling",
-    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
-    "Airport Meet and Greet with Private Transfers",
-    "Traveller’s Valet® Laundry Service",
-    "Internet Access",
-    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$2,295 value) Amman/Cairo/Luxor; Aswan/Abu Simbel/Aswan/Cairo"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Amman"
-    },
-    {
-     "d": 3,
-     "n": "Wadi Rum"
-    },
-    {
-     "d": 4,
-     "n": "Petra"
-    },
-    {
-     "d": 5,
-     "n": "Dead Sea"
-    },
-    {
-     "d": 6,
-     "n": "Cairo"
-    },
-    {
-     "d": 7,
-     "n": "Luxor"
-    },
-    {
-     "d": 8,
-     "n": "Valley of the Kings"
-    },
-    {
-     "d": 9,
-     "n": "Edfu"
-    },
-    {
-     "d": 10,
-     "n": "Aswan"
-    },
-    {
-     "d": 6,
-     "n": "Cairo"
-    }
-   ],
-   "route": "18361272"
   },
   {
    "id": "18574257",

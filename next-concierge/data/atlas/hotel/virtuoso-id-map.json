@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-17T15:44:22.439Z",
+  "generated": "2026-12-18T15:43:37.621Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2107,
@@ -2010,12 +2010,6 @@
    "how": "name+country",
    "localName": "Conrad Nashville",
    "virtuosoName": "Conrad Nashville"
-  },
-  "h_00442": {
-   "vid": "16882282",
-   "how": "name+country",
-   "localName": "Conrad Orlando",
-   "virtuosoName": "Conrad Orlando"
   },
   "h_00443": {
    "vid": "15782777",
@@ -11676,6 +11670,12 @@
    "how": "duplicate-of:h_00430",
    "localName": "Conrad Athens The Ilisian - A Virtuoso Preview Property",
    "virtuosoName": "Conrad Athens, The Ilisian"
+  },
+  "h_00442": {
+   "vid": "16882282",
+   "how": "fuzzy:0.80",
+   "localName": "Conrad Orlando",
+   "virtuosoName": "Conrad Orlando at Evermore"
   },
   "h_00448": {
    "vid": "15872353",
