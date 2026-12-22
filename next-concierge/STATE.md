@@ -2867,21 +2867,18 @@ three places rather than playing it.
   the reel read the same numbers. Hotels without one arrive at 380 m (was
   450 m).
 - **The framings are built, not surveyed live.**
-  `scripts/build-flyover-framing.mjs` (Overpass for buildings, AWS Terrarium
+  `scripts/build-flyover-framing.mjs` (Overture Maps for buildings since
+  2026-12-22 — Overpass kept refusing a whole catalogue; AWS Terrarium
   tiles for terrain — the Maps key is referrer-locked and will not serve a
   build) writes `data/atlas/hotel/flyover-framing.json`, resumable, one hotel
   a line. `.github/workflows/flyover-framing.yml` runs it daily at 11:40 UTC,
-  600 hotels a run, until all ~2,200 are done, then re-surveys any older than
-  180 days. The file starts empty; until the first runs land, everything
-  arrives on the defaults.
+  for new hotels and any framing older than 180 days.
 - **Aspen is not terrain.** Real Terrarium profiles: the ground behind The
   Little Nell rises 38 m in 240 m — too gentle to block the camera; Aspen
   Mountain steepens beyond the hover's reach. What hides Aspen hotels is
   neighbouring buildings (often unmeasured in OSM, counted as two storeys) and
   trees (not in OSM at all). Tune mode is the fix there.
-- Overpass is unreachable from the sandbox this was built in: the build was
-  run against a stand-in Overpass with real terrain, and the geometry is in
-  `verify:flyover`. The first real run is the workflow's.
+- The geometry is checked in `verify:flyover`.
 
 ## Lead engine: partner links, bucket-list watch, reels in every hand-off (2026-10-31)
 

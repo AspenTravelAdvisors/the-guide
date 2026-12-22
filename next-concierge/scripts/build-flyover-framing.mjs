@@ -9,27 +9,27 @@
  * the hotel panel's Flyover and the /demo/hotel reel all read.
  *
  * Sources, one per kind of obstacle:
- *   buildings  OpenStreetMap through the public Overpass API, one query per
- *              hotel, spaced out as its usage policy asks.
+ *   buildings  Overture Maps, the open monthly dataset that merges OpenStreetMap
+ *              with other mapped footprints, read in place from public storage
+ *              (scripts/lib/overture-buildings.mjs). The browser asks a live
+ *              OpenStreetMap server instead; that is fine for one hotel, but
+ *              those servers refuse a whole catalogue.
  *   terrain    The open Terrarium elevation tiles on AWS (no key). The browser
  *              uses Google's elevation service instead, but the site's Maps
  *              key is restricted to its own pages and will not serve a build.
  *
  * Resumable and incremental: it surveys hotels with no framing first, then the
- * oldest, up to --limit per run, writes after every hotel, and stops early if
- * Overpass keeps refusing. Run it again and it carries on. The workflow in
- * .github/workflows/flyover-framing.yml does exactly that until every hotel
- * is done, and from then on re-surveys the oldest few each week.
+ * oldest, up to --limit per run, and writes after every hotel. Run it again and
+ * it carries on. The workflow in .github/workflows/flyover-framing.yml does
+ * exactly that every day, for new hotels and for the few that have aged.
  *
  *   node scripts/build-flyover-framing.mjs [--limit 300] [--ids h_1,h_2]
  *        [--stale-days 180] [--minutes 75] [--dry]
- *   OVERPASS_URL=… overrides the servers, comma-separated (mirrors, or a
- *   fixture in testing).
  *
  * The geometry is the app's own (lib/atlas/surroundings-core.ts and
  * lib/atlas/framing.ts), imported directly — Node strips their types, and the
  * small resolver below lets their extensionless imports find each other — so
- * a framing built here is exactly what the browser would have worked out.
+ * a framing built here follows the same rules as one worked out in the browser.
  */
 
 import { readFileSync, writeFileSync, renameSync } from "node:fs";
@@ -37,6 +37,7 @@ import { register } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { inflateSync } from "node:zlib";
+import { eachWithBuildings } from "./lib/overture-buildings.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "data/atlas/hotel/flyover-framing.json");
@@ -71,18 +72,6 @@ const ONLY = arg("ids", "") ? new Set(arg("ids", "").split(",").map((s) => s.tri
 const DRY = args.includes("--dry");
 /** Stop starting new hotels after this long, so the run ends by itself and its work is saved. */
 const MINUTES = Number(arg("minutes", 0));
-/**
- * The main server and a public mirror of the same data. The main one is often
- * overloaded for days (504s, 502s, or no answer at all); whichever answered
- * last is asked first.
- */
-const OVERPASS_URLS = process.env.OVERPASS_URL
-  ? process.env.OVERPASS_URL.split(",")
-  : [core.OVERPASS_URL, "https://overpass.private.coffee/api/interpreter"];
-/** Overpass asks for no more than about one request a second from one client. */
-const OVERPASS_GAP_MS = Number(process.env.OVERPASS_GAP_MS ?? 1500);
-/** Give up on the run (not the hotel) after this many refusals in a row. */
-const MAX_STRIKES = 5;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -170,47 +159,9 @@ async function elevation(lat, lng) {
   return t.data[i] * 256 + t.data[i + 1] + t.data[i + 2] / 256 - 32768;
 }
 
-/* ── Buildings: Overpass ───────────────────────────────────────────────── */
-
-let lastOverpass = 0;
-/** The footprints round a point; null when Overpass will not answer. */
-async function footprints(lat, lng) {
-  for (let attempt = 0; attempt < 4; attempt++) {
-    const wait = lastOverpass + OVERPASS_GAP_MS * (attempt + 1) ** 2 - Date.now();
-    if (wait > 0) await sleep(wait);
-    lastOverpass = Date.now();
-    try {
-      const res = await fetch(OVERPASS_URLS[0], {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded",
-          "User-Agent": "expedition-bucket-list-flyover-framing/1 (+https://guide.expeditionbucketlist.com)",
-        },
-        body: new URLSearchParams({ data: core.overpassQuery(lat, lng) }),
-        signal: AbortSignal.timeout(40000),
-      });
-      if (res.ok) {
-        const json = await res.json();
-        // A query that ran out of time answers 200 with a remark and part of
-        // the buildings, or none. Stored, that would read as open ground.
-        if (!json.remark) return json.elements ?? [];
-      }
-      // 400 is our query, which no other server will like better.
-      if (res.status === 400) return null;
-    } catch {
-      /* network, timeout, or an error page sent as 200: retried */
-    }
-    // Busy or broken: the next attempt goes to the other server.
-    OVERPASS_URLS.push(OVERPASS_URLS.shift());
-  }
-  return null;
-}
-
 /* ── The run ───────────────────────────────────────────────────────────── */
 
-async function survey(h) {
-  const ways = await footprints(h.lat, h.lng);
-  if (!ways) return null;
+async function survey(h, ways) {
   const ground = await elevation(h.lat, h.lng);
   const ring = core.terrainRing(h.lat, h.lng);
   const heights = ground == null ? null : await Promise.all(ring.map((p) => elevation(p.lat, p.lng)));
@@ -218,7 +169,9 @@ async function survey(h) {
     heights && heights.every((e) => e != null)
       ? ring.map((p, i) => ({ bearing: p.bearing, distance: p.distance, top: heights[i] - ground }))
       : [];
-  const { buildings, hotelHeight } = core.buildingsFrom(ways, h.lat, h.lng);
+  const { buildings: found, hotelHeight } = core.buildingsFrom(ways, h.lat, h.lng);
+  // The dataset is searched by box, whose corners reach past the survey's circle.
+  const buildings = found.filter((b) => b.distance <= core.SURVEY_RADIUS);
   return { buildings, terrain, hotelHeight, sources: { buildings: true, terrain: terrain.length > 0 } };
 }
 
@@ -267,24 +220,15 @@ console.log(
 
 const today = new Date().toISOString().slice(0, 10);
 const started = Date.now();
-let done = 0, failed = 0, strikes = 0, steep = 0;
-for (const h of due) {
-  if (MINUTES && Date.now() - started > MINUTES * 60000) {
-    console.log(`  ${MINUTES} minutes are up; stopping here. The next run carries on.`);
-    break;
-  }
-  const s = await survey(h);
-  if (!s) {
+const outOfTime = () => MINUTES > 0 && Date.now() - started > MINUTES * 60000;
+let done = 0, failed = 0, steep = 0;
+async function frame(h, ways) {
+  if (!ways) {
     failed++;
-    strikes++;
-    console.log(`  ✗ ${h.id} ${h.name} — Overpass did not answer`);
-    if (strikes >= MAX_STRIKES) {
-      console.log(`  Overpass refused ${MAX_STRIKES} in a row; stopping here. The next run carries on.`);
-      break;
-    }
-    continue;
+    console.log(`  ✗ ${h.id} ${h.name} — its buildings could not be read`);
+    return;
   }
-  strikes = 0;
+  const s = await survey(h, ways);
   const f = framingFromSurvey(s);
   file.hotels[h.id] = { ...f, at: today };
   done++;
@@ -298,7 +242,13 @@ for (const h of due) {
   );
   save(file);
 }
+if (due.length) {
+  await eachWithBuildings(due, core.SURVEY_RADIUS, { onPoint: frame, stop: outOfTime, log: console.log });
+}
 save(file);
+if (done + failed < due.length) {
+  console.log(`  ${MINUTES} minutes are up; ${due.length - done - failed} left for the next run.`);
+}
 
 console.log(
   `\nflyover framing: surveyed ${done} (${steep} needed a steeper angle), ${failed} failed; ` +
