@@ -24,6 +24,7 @@ import { arrivalSource } from "./arrival";
 import { referralCode } from "./referral";
 import { campaignName } from "./campaign";
 import { gaEvent } from "./ga";
+import { visitorClass } from "./visitor";
 
 type Props = Record<string, string | number | boolean | null>;
 
@@ -58,7 +59,7 @@ function emit(event: string, props?: Props) {
 }
 
 export function askSent(source: AskSource, isFirst: boolean) {
-  emit("ask_sent", { source, first: isFirst });
+  emit("ask_sent", { source, first: isFirst, visitor: visitorClass() });
 }
 
 /**
@@ -66,14 +67,20 @@ export function askSent(source: AskSource, isFirst: boolean) {
  * BotID refusal is an ordinary 200 stream with a meta frame too, so without
  * `stop` a hand-off counted as an answer. `stop` is the server's stop reason
  * ("end_turn", "advisor_handoff", "max_tool_rounds", ...). Filter on
- * `eventData/stop eq 'end_turn'` for real answers.
+ * `eventData/stop eq 'end_turn'` for real answers, and on
+ * `eventData/visitor eq 'engaged'` for the ones a person was there to read.
  *
  * A hand-off showing up here at all is itself a signal: scripts posting
  * straight to /api/guide never run this code, so every `advisor_handoff` in
  * analytics is a real browser the classifier turned away.
  */
 export function resultsReturned(type: string, count: number, stop: string) {
-  emit("results_returned", { type: type || "none", count, stop: stop || "unknown" });
+  emit("results_returned", {
+    type: type || "none",
+    count,
+    stop: stop || "unknown",
+    visitor: visitorClass(),
+  });
 }
 
 /**
@@ -85,7 +92,21 @@ export function resultsReturned(type: string, count: number, stop: string) {
  * asks − results_returned − ask_failed ≈ visitors who left before it finished.
  */
 export function askFailed(reason: string) {
-  emit("ask_failed", { reason });
+  emit("ask_failed", { reason, visitor: visitorClass() });
+}
+
+/**
+ * The bot check refused someone who has really touched the page, and the chat
+ * asked once more. `recovered` is whether the second check let them through.
+ * This is the false-positive rate lib/guide-botid.ts says is unmeasured.
+ */
+export function askRechecked(recovered: boolean) {
+  emit("ask_rechecked", { recovered });
+}
+
+/** One per visit, at the first real input. The denominator for people. */
+export function visitorEngaged(returning: boolean, days: number) {
+  emit("visitor_engaged", { returning, days });
 }
 
 export function advisorCtaClicked(category: string, source: AdvisorSource) {
@@ -271,7 +292,7 @@ export function tourFinished(step: number, total: number) {
  * only ever saves one thing.
  */
 export function bucketListSaved(type: string, source: BucketSource, size: number) {
-  emit("bucket_list_saved", { type: type || "none", source, size });
+  emit("bucket_list_saved", { type: type || "none", source, size, visitor: visitorClass() });
 }
 
 export function bucketListRemoved(type: string, source: BucketSource, size: number) {
@@ -288,6 +309,8 @@ export type BucketSource =
   | "pin"
   /** The property dossier. */
   | "dossier"
+  /** A trip in the long homepage's collection sections. */
+  | "home"
   /** The bucket list page itself — removals, and the clear-all. */
   | "list";
 

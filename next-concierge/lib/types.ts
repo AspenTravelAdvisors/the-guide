@@ -102,6 +102,9 @@ export interface GuideMeta {
  */
 export const ADVISOR_HANDOFF = "advisor_handoff";
 
+/** Set on a hand-off made by the bot check, not by the model declining. */
+export const GUIDE_RECHECK_HEADER = "x-guide-recheck";
+
 export type GuideFrame =
   | { type: "status"; text: string }
   | { type: "delta"; text: string }

@@ -1,33 +1,33 @@
 /**
- * The home globe's demonstration — one script, four ways in.
+ * The home globe's demonstration — one script, three ways in.
  *
  * It exists because the legend is a FOCUS control (see soloLayer in
  * AtlasShell): it shows one collection or all of them, never "these three so
  * far", so the one story the globe tells best — watch it fill — cannot be
  * told by clicking. The demo stages that build itself.
  *
- *   intro    A first visit to `/`. Title, build, total, then the page is
- *            handed over with the Guide collapsed. Any touch skips it. Plays once per browser, and
- *            replaces the four-stop ambient tour that used to run on arrival.
- *   howto    "How this works" (or `/?howto` from any other page). The intro
- *            again, ending on a card that offers the explainer slides.
+ *   howto    "How this works" (or `/?howto` from any other page). Title,
+ *            build, total, ending on a card that offers the explainer slides.
+ *            Any touch skips it.
  *   layers   `/?demo=layers` — a capture mode for filming: the build and the
  *            total, with the page chrome cleared and nothing skippable.
  *   ask      `/?demo` or `/?demo=<question>` — the capture with the real Guide
  *            answering a question live, ending on a card that hands the
  *            visitor into that same conversation.
  *
+ * Nothing plays unasked. The build used to run on every first visit, which put
+ * about twenty seconds between a new visitor and the question box; the page now
+ * opens on the question (see HomeSplit) and this is one click away.
+ *
  * Everything that asks "is a demo playing" asks here, and the answer is
- * computed once per page load: the intro marks itself seen as it starts, and
- * a component whose effect ran a tick later must not get a different answer.
+ * computed once per page load: `?howto` is stripped as it is read, and a
+ * component whose effect ran a tick later must not get a different answer.
  */
 
 import type { OfferingType } from "./types";
 
 export const DEMO_PARAM = "demo";
 export const HOWTO_PARAM = "howto";
-/** Set once the intro has played (or been skipped) in this browser. */
-const INTRO_SEEN_KEY = "bevvip.introSeen";
 
 /**
  * Asked when `?demo` carries no question of its own.
@@ -59,7 +59,6 @@ export const DEMO_BUILD_ORDER: OfferingType[] = [
 
 export type DemoMode =
   | { kind: "off" }
-  | { kind: "intro" }
   | { kind: "howto" }
   | { kind: "layers" }
   | { kind: "ask"; question: string };
@@ -68,14 +67,6 @@ export type DemoMode =
 export function isCapture(mode: DemoMode): boolean {
   return mode.kind === "layers" || mode.kind === "ask";
 }
-
-/*
- * A link that already says where to look. The intro would hide the pins it
- * points at and spend fifteen seconds before the answer it was sent for.
- * Campaign tags (utm_*) are deliberately NOT here: a first visit from an ad is
- * exactly the visit the intro is for.
- */
-const LANDING_INTENT_PARAMS = ["ask", "style", "flat", "engine", "@"];
 
 let atLoad: DemoMode | undefined;
 
@@ -113,30 +104,10 @@ function readMode(): DemoMode {
   if (params.has(HOWTO_PARAM)) {
     // One-shot: a refresh after the demo should not replay it.
     stripParam(HOWTO_PARAM);
-    markIntroSeen();
     return { kind: "howto" };
   }
 
-  if (LANDING_INTENT_PARAMS.some((p) => params.has(p))) return { kind: "off" };
-  if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return { kind: "off" };
-  try {
-    if (window.localStorage.getItem(INTRO_SEEN_KEY)) return { kind: "off" };
-  } catch {
-    // Storage blocked: no way to remember a showing, so never impose one.
-    return { kind: "off" };
-  }
-  // Marked now, not when it finishes: a visitor who leaves or skips half way
-  // has seen it as far as they wanted to.
-  markIntroSeen();
-  return { kind: "intro" };
-}
-
-function markIntroSeen() {
-  try {
-    window.localStorage.setItem(INTRO_SEEN_KEY, "1");
-  } catch {
-    /* storage blocked */
-  }
+  return { kind: "off" };
 }
 
 export function stripParam(name: string) {

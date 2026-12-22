@@ -289,6 +289,29 @@ const cleanTitle = (s) =>
     .replace(/, a Belmond Train$/i, "")
     .replace(/, (Venice Simplon-Orient-Express|Royal Scotsman|Eastern & Oriental Express|Britannic Explorer)$/i, "");
 
+/**
+ * What the ♡ on a row keeps, in lib/bucket-list's shape.
+ *
+ * `id` is the departure's own feed id, the one the nightly watch looks up
+ * (lib/watch.ts) and the atlas card saves, so a trip kept here and again from
+ * the map is one entry. The link uses `atlasId`, which the atlas filter accepts.
+ */
+function savedJourney(j, d, op, s) {
+  if (!d) return null;
+  return {
+    type: s.collection,
+    id: String(d.id),
+    title: cleanTitle(j.title),
+    subtitle: [j.days ? `${j.days} days` : null, j.vessels[0] || j.countries[0] || null, d.startDate ? fmtDay(d.startDate) : null]
+      .filter(Boolean)
+      .join(" · ") || null,
+    brand: op.name,
+    thumb: (s.photos || []).find(([re]) => re.test(j.title))?.[1] || j.thumb || null,
+    href: `/atlas/${s.collection}?ids=${encodeURIComponent(d.atlasId)}`,
+    url: d.url || null,
+  };
+}
+
 /** @returns {any[]} */
 function journeyRows(op, s) {
   const from = isoPlusMonths(s.window[0]);
@@ -337,6 +360,7 @@ function journeyRows(op, s) {
         ? { main: "Your dates", sub: null }
         : { main: fmtDay(inWindow[0].startDate), sub: inWindow.length > 1 ? `${inWindow.length} departures` : null },
       ask: `Tell me about ${cleanTitle(j.title)} with ${op.name}. Which departure would suit me?`,
+      save: savedJourney(j, inWindow[0] || j.departures[0], op, s),
     }));
 }
 
@@ -379,6 +403,16 @@ function hotelSection(s) {
       meta: [`${h.city ? `${h.city}, ` : ""}${h.country}`, h.program].filter(Boolean).join(" · "),
       when: h.perksYear ? { main: `${h.perksYear} amenities`, sub: null } : null,
       ask: `Tell me about ${h.name}. What does Aspen add, and when is it best?`,
+      save: {
+        type: "hotel",
+        id: h.id,
+        title: h.name,
+        subtitle: [h.city, h.country].filter(Boolean).join(", ") || null,
+        brand: h.program || h.brand || null,
+        thumb: h.thumb || null,
+        href: `/atlas/hotel?hotel=${encodeURIComponent(h.id)}`,
+        url: h.bookUrl || null,
+      },
     }));
   return {
     rows,

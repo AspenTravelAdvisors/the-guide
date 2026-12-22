@@ -29,7 +29,7 @@ import type {
   GuideToolMeta,
 } from "@/lib/types";
 import { corsHeaders, isRetiredApiHost } from "@/lib/guide-cors";
-import { ADVISOR_HANDOFF } from "@/lib/types";
+import { ADVISOR_HANDOFF, GUIDE_RECHECK_HEADER } from "@/lib/types";
 import { leadTool } from "@/lib/guide-meta";
 import { isRateLimited, isRouteSaturated } from "@/lib/rate-limit";
 import {
@@ -696,6 +696,11 @@ function advisorHandoffStream(cors: Record<string, string>): Response {
         "Content-Type": "text/event-stream; charset=utf-8",
         "Cache-Control": "no-cache, no-transform",
         "X-Accel-Buffering": "no",
+        // Tells our own chat this is the bot check rather than the model
+        // declining, so it can put the turn through the same check once more
+        // for a visitor who has really touched the page (GuideChat's send).
+        // Nothing a script could not already read off the meta frame.
+        [GUIDE_RECHECK_HEADER]: "1",
       },
     },
   );

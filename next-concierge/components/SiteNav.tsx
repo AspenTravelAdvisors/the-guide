@@ -163,26 +163,24 @@ export default function SiteNav() {
       </Link>
 
       {/*
-        The list, with its count.
+        The list, always there.
 
-        Only once there is something in it. An empty "Bucket List (0)" in the
-        header is a permanent reminder of a thing you haven't done, and on a
-        first visit it names a feature the visitor has no reason to want yet —
-        the ♡ on the cards is where the feature introduces itself. Once
-        something is saved the count is the point: it is the only place in the
-        app that says the list is still there, days later, in another tab.
+        It used to appear only once something was saved, so that an empty list
+        did not nag. The cost: the feature the site is named after was invisible
+        to everyone who had not already found it, and nobody saved anything. The
+        count still waits for something to count — "Bucket List", never "(0)".
+        On a phone it is the heart alone (globals.css).
       */}
-      {saved > 0 && (
-        <Link
-          className="nav-link nav-saved"
-          href="/bucket-list"
-          data-active={pathname?.startsWith("/bucket-list") ? "true" : undefined}
-        >
-          <span className="nav-saved-glyph" aria-hidden="true">♥</span>
-          Bucket List
-          <span className="nav-saved-count">{saved}</span>
-        </Link>
-      )}
+      <Link
+        className="nav-link nav-saved"
+        href="/bucket-list"
+        data-active={pathname?.startsWith("/bucket-list") ? "true" : undefined}
+        aria-label={saved > 0 ? `Bucket List, ${saved} saved` : "Bucket List"}
+      >
+        <span className="nav-saved-glyph" aria-hidden="true">{saved > 0 ? "♥" : "♡"}</span>
+        <span className="nav-saved-word">Bucket List</span>
+        {saved > 0 && <span className="nav-saved-count">{saved}</span>}
+      </Link>
 
       {/* The tour used to hijack the "The Guide" tab: on the home page that tab
           swallowed the click and opened a modal instead of navigating. Same

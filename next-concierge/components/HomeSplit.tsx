@@ -2,10 +2,15 @@
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import AtlasDock from "./AtlasDock";
-import { demoMode, isCapture, type DemoGuideDetail } from "@/lib/demo";
+import type { DemoGuideDetail } from "@/lib/demo";
 
 // Base Camp is atlas-first at every size: the Living Atlas owns the full stage
 // and The Guide floats over it.
+//
+// ARRIVAL: until something has been asked, the Guide is the page's opening
+// question — the headline, the box and what happens next, in a card wide enough
+// to lead, with the globe whole beside it (home--arrival). The first question
+// turns that same card into the docked panel; Start over turns it back.
 //
 // Desktop/tablet (>640px): the chat is a docked panel on the left — Google
 // Maps' desktop grammar. Its width drags at the right edge (persisted), a tab
@@ -22,25 +27,12 @@ import { demoMode, isCapture, type DemoGuideDetail } from "@/lib/demo";
 // its ambient camera) into the strip of map that remains visible.
 
 const WIDTH_KEY = "bevvip.basecamp.guideW";
-/**
- * Longest the Guide will ever stay hidden waiting for the atlas to say it has
- * finished its ambient tour.
- *
- * This is a DEAD MAN'S SWITCH, not a schedule. The atlas emits
- * "bevvip:tour-ended" from every exit its tour has, and if that were the only
- * mechanism then any future edit that loses one of those exits — or a Mapbox
- * failure that means the tour never arms at all — would leave a visitor on a
- * page with no way to type and no indication anything was wrong. The failure
- * has to be a slightly early panel, never a missing one.
- *
- * Comfortably longer than the ~17.5s tour so it never pre-empts a healthy run,
- * and short enough that a broken one costs a few seconds rather than the visit.
- */
-const TOUR_WAIT_CAP_MS = 22000;
 const MIN_W = 420; // narrowest width where the booking strip's date windows still show a full mm/dd/yyyy
 const MAX_W = 680; // …and the map keeps the frame.
 const DEFAULT_W = 440;
 const PANEL_GAP = 16; // .home-chat's CSS left offset
+/** The opening card's width: room for the question to lead, never half the globe. */
+const ARRIVAL_W = "clamp(400px, 42vw, 580px)";
 
 type SheetState = "pill" | "half" | "full";
 
@@ -52,12 +44,15 @@ export default function HomeSplit({ chat, atlas }: { chat: ReactNode; atlas: Rea
   // Desktop panel open/closed. Phones never toggle this (the tab and pill that
   // drive it are hidden there), so the sheet styles are unaffected by it.
   //
-  // STARTS CLOSED, AND STAYS CLOSED. The Guide is offered, not opened at the
-  // visitor: it waits as the "Ask The Guide" pill until they reach for it, or
-  // until something they did needs it on screen — a question asked from a pin
-  // or a chip (see openChat), an ?ask= link, the demo's slides. A panel that
-  // slides over the map on its own is a pop-up, and pop-ups are stress.
-  const [panelOpen, setPanelOpen] = useState(false);
+  // STARTS OPEN. It used to rest as a small pill in the corner, on the reasoning
+  // that a panel sliding over the map is a pop-up. That holds for something
+  // that arrives after the page does; this is there from the first paint, as
+  // part of it. What the pill cost was the question itself: a desktop visitor
+  // never saw "Where are you headed next?" at all. The edge tab still closes it
+  // for the full map, and the pill brings it back.
+  const [panelOpen, setPanelOpen] = useState(true);
+  // True until a conversation exists. GuideChat announces both directions.
+  const [arrival, setArrival] = useState(true);
 
   // Mobile chat-sheet detent.
   //
@@ -68,7 +63,6 @@ export default function HomeSplit({ chat, atlas }: { chat: ReactNode; atlas: Rea
   // dock's pill, and comes up by itself only when something the visitor did
   // needs it — a chip, a pin's "Ask The Guide", an ?ask= link.
   const [sheet, setSheet] = useState<SheetState>("pill");
-  const [tourWaiting, setTourWaiting] = useState(true);
   // The detent, readable from event handlers that must not re-subscribe every
   // time it changes — see the map-gesture listener's `down`.
   const sheetRef = useRef<SheetState>("pill");
@@ -78,97 +72,27 @@ export default function HomeSplit({ chat, atlas }: { chat: ReactNode; atlas: Rea
     window.setTimeout(() => window.dispatchEvent(new Event("bevvip:atlas-refit")), 420);
   }, []);
 
-  /**
-   * Reveal the Guide.
-   *
-   * Three ways in, in priority order:
-   *
-   *  1. An ?ask= deep link. The traveler arrived knowing what they want, from
-   *     an atlas card or a campaign — there is nothing to demonstrate to them
-   *     and the streaming answer needs to be in view. Skips the tour wait
-   *     entirely and cancels the fallback.
-   *  2. The first-visit intro handing the Guide over (lib/demo.ts), when one
-   *     plays — at its end, or the moment the visitor skips it. Otherwise
-   *     "bevvip:tour-ended" from the atlas, which fires as soon as the map
-   *     boots (the home globe arms no tour any more) or fails to.
-   *  3. The fallback timer. See TOUR_WAIT_CAP_MS.
-   *
-   * All three land on the same resting state: the Guide collapsed but
-   * reachable — the "Ask The Guide" pill on a desktop, the dock's pill on a
-   * phone — with the waiting chrome released. Only the ?ask= link opens it,
-   * because that visitor arrived to read the answer it is about to stream.
-   * Nothing here can end with the Guide unreachable.
-   */
+  // An ?ask= link: the visitor came to read the answer it is about to stream,
+  // so the phone sheet comes up with it. (The desktop panel is already open.)
   useEffect(() => {
-    // Under a demo the script owns the reveal (see the demo-guide listener
-    // below), so the atlas's tour announcement — which comes the moment the
-    // map boots, since a demo arms no tour — is not a reason to show it. The
-    // first-visit intro keeps the dead man's switch: it is a visitor's page,
-    // and nothing it does may end with the Guide unreachable. A capture
-    // keeps no timer; its operator decides when the Guide appears.
-    const demo = demoMode();
-    if (isCapture(demo)) return;
-    const demoOwnsReveal = demo.kind !== "off";
-
-    let done = false;
-    // The composer is never auto-focused here, including in transaction mode:
-    // raising the keyboard on a phone before the visitor has seen the answer
-    // they were sent here for hides it behind the thing they'd type into.
-    const reveal = (open = false) => {
-      if (done) return;
-      done = true;
-      window.clearTimeout(fallback);
-      window.removeEventListener("bevvip:tour-ended", release);
-      setTourWaiting(false);
-      if (!open) return;
-      setSheet("half");
-      setPanelOpen(true);
-      // The map has just resized under the panel; re-frame anything plotted.
-      requestRefit();
-    };
-    const release = () => reveal(false);
-
-    const fallback = window.setTimeout(release, TOUR_WAIT_CAP_MS);
-    if (!demoOwnsReveal) window.addEventListener("bevvip:tour-ended", release);
-    // The intro's last word on the Guide is the reveal; the switch stands
-    // down so it cannot override what the visitor has done since.
-    const onDemoGuide = (e: Event) => {
-      if (!(e as CustomEvent<DemoGuideDetail>).detail?.done) return;
-      done = true;
-      window.clearTimeout(fallback);
-    };
-    if (demoOwnsReveal) window.addEventListener("bevvip:demo-guide", onDemoGuide as EventListener);
-
-    let askDeepLink = false;
     try {
-      askDeepLink = !!new URLSearchParams(window.location.search).get("ask")?.trim();
+      if (new URLSearchParams(window.location.search).get("ask")?.trim()) setSheet("half");
     } catch {
       /* no query / unavailable */
     }
-    // No intro playing means nothing to wait for: the home globe arms no tour
-    // any more, so holding the Guide for the atlas's announcement would only
-    // hide it for as long as Mapbox takes to boot.
-    if (askDeepLink) reveal(true);
-    else if (!demoOwnsReveal) release();
-
-    return () => {
-      window.clearTimeout(fallback);
-      window.removeEventListener("bevvip:tour-ended", release);
-      window.removeEventListener("bevvip:demo-guide", onDemoGuide as EventListener);
-    };
-  }, [requestRefit]);
+  }, []);
 
   /*
    * The demo parks the Guide and brings it back (lib/demo.ts). Always wired:
    * "How this works" starts the demo on a home page that has been open for a
-   * while, long after the arrival reveal above ran its course.
+   * while. When the run is over (`done`) the panel returns however it ended:
+   * the question box is the page's resting state, not something to earn back.
    */
   useEffect(() => {
     const onDemoGuide = (e: Event) => {
-      const open = !!(e as CustomEvent<DemoGuideDetail>).detail?.open;
-      setTourWaiting(false);
+      const { open = false, done = false } = (e as CustomEvent<DemoGuideDetail>).detail ?? {};
       setSheet(open ? "half" : "pill");
-      setPanelOpen(open);
+      setPanelOpen(open || done);
       requestRefit();
     };
     window.addEventListener("bevvip:demo-guide", onDemoGuide as EventListener);
@@ -182,11 +106,14 @@ export default function HomeSplit({ chat, atlas }: { chat: ReactNode; atlas: Rea
       // An open sheet settles back to half; a collapsed one stays collapsed —
       // the transcript loading empty on arrival sends this too, and must not
       // be what opens the Guide.
-      if (!active && !tourWaiting) setSheet((s) => (s === "pill" ? s : "half"));
+      if (!active) setSheet((s) => (s === "pill" ? s : "half"));
+      // The card changes width as it becomes the panel: re-frame the globe.
+      setArrival(!active);
+      requestRefit();
     }
     window.addEventListener("bevvip:guide-session", onSession as EventListener);
     return () => window.removeEventListener("bevvip:guide-session", onSession as EventListener);
-  }, [tourWaiting]);
+  }, [requestRefit]);
 
   const setSheetAndRefit = useCallback(
     (next: SheetState | ((s: SheetState) => SheetState)) => {
@@ -413,9 +340,9 @@ export default function HomeSplit({ chat, atlas }: { chat: ReactNode; atlas: Rea
     <div
       ref={rowRef}
       className={`home${dragging ? " dragging" : ""}${
-        tourWaiting ? " home--tour-waiting" : ""
+        arrival ? " home--arrival" : ""
       } home--sheet-${sheet}${panelOpen ? "" : " home--panel-closed"}`}
-      style={{ "--guide-panel-w": `${guideW}px` } as CSSProperties}
+      style={{ "--guide-panel-w": arrival ? ARRIVAL_W : `${guideW}px` } as CSSProperties}
     >
       <aside className="home-atlas" ref={atlasRef}>{atlas}</aside>
       <div className="home-chat">

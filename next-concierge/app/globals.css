@@ -2277,10 +2277,6 @@ main.page {
   .atlas-dock > * {
     pointer-events: auto;
   }
-  .home--tour-waiting .dock-chips,
-  .home--tour-waiting .dock-results {
-    display: none;
-  }
   /* Sheet up: the dock stands down. */
   .home--sheet-half .atlas-dock,
   .home--sheet-full .atlas-dock {
@@ -3519,7 +3515,7 @@ header.site > .site-nav {
     letter-spacing: 0;
   }
 }
-@media (max-width: 345px) {
+@media (max-width: 380px) {
   .site-nav .nav-cta-ask {
     display: none;
   }
@@ -6587,8 +6583,7 @@ button.atlas-cta {
 }
 
 /* ── The header's count ─────────────────────────────────────────────────────
-   Rendered only once something is saved (see SiteNav), so it never reads as an
-   empty promise on a first visit. */
+   The link is always there; the count waits for something to count. */
 .nav-saved-glyph {
   color: var(--gold);
   font-size: 12px;
@@ -7035,7 +7030,7 @@ html.demo-on .atlas-dock,
 html.demo-on .site-nav {
   display: none !important;
 }
-/* A traveller's run (the first-visit intro, "How this works") clears the same
+/* A traveller's run ("How this works") clears the same
    map chrome for its few seconds but keeps the site menu: this is someone's
    visit, and the way to anywhere else stays where they expect it. */
 html.intro-on .home-atlas-head,
@@ -9011,5 +9006,298 @@ a.browse-letter:hover {
   .empty-links {
     justify-content: flex-start;
     column-gap: 14px;
+  }
+}
+
+/* ── Arrival: the home page opens on the question ──────────────────────────
+   `.chat--welcome` is The Guide on the home page before anything is asked
+   (GuideChat, when it is handed `about`). The box moves up to sit under the
+   headline, with the examples and the three steps beneath it. It is the same
+   box in the same component: `display: contents` lets the transcript's children
+   and the composer be ordered as one column, so the first question turns this
+   into an ordinary conversation without the input being torn down. */
+.chat--welcome {
+  overflow-y: auto;
+}
+.chat--welcome .transcript,
+.chat--welcome .empty {
+  display: contents;
+}
+.chat--welcome .empty > *,
+.chat--welcome .composer {
+  flex: none;
+  order: 3;
+}
+.chat--welcome .empty > h1,
+.chat--welcome .empty > h1 + p,
+.chat--welcome .resume {
+  order: 1;
+}
+.chat--welcome .composer {
+  order: 2;
+  border-top: 0;
+  background: none;
+}
+.welcome-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  counter-reset: step;
+}
+.welcome-steps li {
+  counter-increment: step;
+  border-top: 1px solid var(--gold-dim);
+  padding-top: 9px;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.welcome-steps b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.welcome-steps b::before {
+  content: counter(step) ". ";
+  color: var(--gold);
+}
+.welcome-steps span {
+  color: var(--sub);
+}
+.empty .welcome-perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px 12px;
+  max-width: none;
+  margin: 16px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--sub);
+}
+.welcome-perks b {
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+}
+.welcome-perks b::before {
+  content: "✦ ";
+  color: var(--gold);
+}
+.welcome-perks > span {
+  flex: 1 0 100%;
+}
+
+@media (min-width: 641px) {
+  .home--arrival .chat--welcome {
+    padding: 24px 34px 18px;
+  }
+  .chat--welcome .empty {
+    text-align: left;
+  }
+  .chat--welcome .composer .row {
+    max-width: none;
+    align-items: stretch;
+  }
+  .chat--welcome .composer textarea {
+    font-size: 16px;
+    padding: 14px 16px;
+  }
+  /* A map that cannot load says so beside the card, not under it. */
+  .home:not(.home--panel-closed) .atlas-map .fallback {
+    margin-left: calc(var(--guide-panel-w, 440px) + 16px);
+  }
+  /* Auto margins, not justify-content: center, which would push the headline
+     out of reach above the scroller on a short window. */
+  .chat--welcome .empty > :first-child {
+    margin-top: auto;
+  }
+  .chat--welcome .empty > :last-child {
+    margin-bottom: auto;
+  }
+  .chat--welcome .empty > h1 {
+    font-size: clamp(32px, 3.05vw, 46px);
+    line-height: 1.08;
+  }
+  .chat--welcome .empty > h1 + p {
+    margin: 0 0 16px;
+    max-width: none;
+    font-size: 15.5px;
+    text-wrap: balance;
+  }
+  .chat--welcome .composer {
+    padding: 0 0 14px;
+  }
+  .chat--welcome .chips {
+    justify-content: flex-start;
+    margin-bottom: 22px;
+  }
+  .chat--welcome .empty-links {
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+  .chat--welcome .about-guide {
+    width: 100%;
+    max-width: none;
+    margin: 10px 0 0;
+  }
+  .chat--welcome .about-guide > summary {
+    text-align: left;
+  }
+  /* Its width is the design's, not a dragged one, until it is a panel. */
+  .home--arrival .home-gutter {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .chat--welcome {
+    padding: 8px 18px 10px;
+  }
+  .chat--welcome .empty > h1 {
+    font-size: 29px;
+    margin-bottom: 4px;
+  }
+  .chat--welcome .empty > h1 + p {
+    margin-bottom: 10px;
+  }
+  .chat--welcome .composer {
+    padding: 0 0 10px;
+  }
+  .welcome-steps {
+    grid-template-columns: 5fr 7fr 8fr;
+    gap: 10px;
+  }
+  .welcome-steps b {
+    font-size: 13.5px;
+  }
+  /* The headings carry it; three sentences would push the globe off screen. */
+  .welcome-steps span {
+    display: none;
+  }
+  .empty .welcome-perks {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .chat--welcome .about-guide {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+/* A homepage trip's two actions. */
+.home-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.home-row-save.bl-btn--button {
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-weight: 500;
+}
+@media (max-width: 520px) {
+  .home-row-save.bl-btn--button {
+    padding: 5px 10px;
+    font-size: 11.5px;
+  }
+}
+
+/* The note after a save (components/BucketNote). */
+.bl-note {
+  position: fixed;
+  right: 18px;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+  z-index: 40;
+  width: min(380px, calc(100vw - 28px));
+  padding: 13px 14px 13px 16px;
+  background: var(--panel);
+  border: 1px solid var(--gold-dim);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  font-size: 13.5px;
+}
+.bl-note-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.bl-note-head p {
+  margin: 0;
+  padding: 4px 0;
+}
+.bl-note-head .bl-glyph {
+  color: var(--gold);
+  margin-right: 7px;
+}
+.bl-note-head a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bl-note-close {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin: -2px -4px 0 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.bl-note .bl-watch {
+  margin: 8px 0 0;
+}
+@media (max-width: 640px) {
+  .bl-note {
+    right: 14px;
+    left: 14px;
+    width: auto;
+  }
+}
+
+/* The menu gained a permanent item, so the header gives way sooner: the
+   tagline first, then the list's words (the heart stays). */
+@media (max-width: 1560px) {
+  header.site .tag {
+    display: none;
+  }
+}
+@media (max-width: 1240px) {
+  .site-nav .nav-saved-word {
+    display: none;
+  }
+  .site-nav .nav-saved-glyph {
+    font-size: 17px;
+  }
+}
+@media (max-width: 440px) {
+  .site-nav .nav-link {
+    padding: 7px 5px;
+    letter-spacing: 0;
+  }
+  .site-nav .nav-cta {
+    padding: 7px 9px;
+    letter-spacing: 0;
+  }
+  .site-nav .nav-saved {
+    position: relative;
+    padding: 5px 7px;
+  }
+  .site-nav .nav-saved-count {
+    position: absolute;
+    top: -2px;
+    right: -4px;
+    min-width: 14px;
+    padding: 0 3px;
+    font-size: 9.5px;
+    background: var(--panel);
   }
 }

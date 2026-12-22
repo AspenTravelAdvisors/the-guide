@@ -2,7 +2,7 @@
 //
 // A server component on purpose: it is the part of the homepage a crawler and
 // a skimming reader see, so it ships as HTML in the static prerender, and only
-// the two buttons in components/HomeAsk.tsx hydrate. The content and the rules
+// the buttons hydrate (components/HomeAsk.tsx and each trip's ♡). The content and the rules
 // that pick it live in lib/home-sections.js.
 
 import Link from "next/link";
@@ -10,6 +10,7 @@ import { homeSections, homeQuestions, EDITION } from "@/lib/home-sections";
 import { ATLASES } from "@/lib/atlas-config";
 import SiteFooter from "@/components/SiteFooter";
 import AnswerAdvisorCta from "@/components/AnswerAdvisorCta";
+import BucketListButton from "@/components/BucketListButton";
 import { HomeAsk, HomeBackToGuide, HomeMoreBelow, HomeThumb } from "@/components/HomeAsk";
 
 // Every row and villa tile arrives with its own working photo: lib/home-sections.js
@@ -133,7 +134,10 @@ export default async function HomeSections() {
                         </span>
                       ) : null}
                     </Link>
-                    <HomeAsk text={r.ask} section={s.id} />
+                    <span className="home-row-actions">
+                      <HomeAsk text={r.ask} section={s.id} />
+                      {r.save ? <BucketListButton source="home" item={r.save} className="home-row-save" /> : null}
+                    </span>
                   </li>
                 ))}
               </ul>

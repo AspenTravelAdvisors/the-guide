@@ -7,7 +7,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { ChatMessage, GuideFrame, GuideMeta, GuideTurn, TripState } from "@/lib/types";
-import { ADVISOR_HANDOFF } from "@/lib/types";
+import { ADVISOR_HANDOFF, GUIDE_RECHECK_HEADER } from "@/lib/types";
 import { clearTrip, getTrip, onTrip, setTrip } from "@/lib/trip-state";
 import {
   buildAdvisorContext,
@@ -23,6 +23,7 @@ import {
 } from "@/lib/conversation-store";
 import {
   askFailed,
+  askRechecked,
   askSent,
   experiencesAsked,
   experiencesReturned,
@@ -35,6 +36,7 @@ import { demoMode, isCapture, startHowItWorks } from "@/lib/demo";
 import { askAboutDays, registerGuideHost } from "@/lib/atlas/ask";
 import { leadPlace } from "@/lib/guide-meta";
 import { MAX_USER_CHARS } from "@/lib/guide-tokens";
+import { visitorClass } from "@/lib/visitor";
 import { openAdvisor, ADVISOR_CTA, ADVISOR_SLA } from "./AdvisorRequest";
 import ResultCards from "./ResultCards";
 
@@ -74,6 +76,9 @@ export const GUIDE_CHIPS = [
   "Somewhere warm in February",
   "Four Seasons in the Caribbean",
 ];
+
+/** Pause before the second bot check, long enough for its signals to refresh. */
+const RECHECK_WAIT_MS = 1200;
 
 type Turn = GuideTurn;
 
@@ -119,8 +124,7 @@ export default function GuideChat({
     // A capture starts from an empty transcript and leaves the saved one
     // alone: it is usually run on the advisor's own browser, whose real
     // conversation must neither appear on camera nor be overwritten by the
-    // demo's. (The first-visit intro is an ordinary visit and restores as
-    // usual.) See the hand-off below for how a capture's chat is kept.
+    // demo's. See the hand-off below for how a capture's chat is kept.
     if (isCapture(demoMode())) {
       demoRef.current = true;
       setHydrated(true);
@@ -201,7 +205,9 @@ export default function GuideChat({
     } catch {
       /* leave the URL as-is */
     }
-    send(ask);
+    // "deeplink", said out loud: left to default this logged as "composer", and
+    // every crawler following an ask link counted as someone typing.
+    send(ask, "deeplink");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated]);
 
@@ -280,17 +286,30 @@ export default function GuideChat({
         body: JSON.stringify({ messages: history }),
         signal: ctrl.signal,
       };
-      let res: Response;
-      try {
-        res = await fetch("/api/guide", init);
-      } catch (e) {
-        // BotID wraps fetch; when its challenge script is blocked the wrapped
-        // call rejects before anything is sent. Send the turn once with the
-        // browser's own fetch (kept by instrumentation-client.ts): unsigned, so
-        // the server answers with the advisor hand-off rather than nothing.
-        const native = (window as Window & { __nativeFetch?: typeof fetch }).__nativeFetch;
-        if (ctrl.signal.aborted || !native) throw e;
-        res = await native("/api/guide", init);
+      const request = async (): Promise<Response> => {
+        try {
+          return await fetch("/api/guide", init);
+        } catch (e) {
+          // BotID wraps fetch; when its challenge script is blocked the wrapped
+          // call rejects before anything is sent. Send the turn once with the
+          // browser's own fetch (kept by instrumentation-client.ts): unsigned, so
+          // the server answers with the advisor hand-off rather than nothing.
+          const native = (window as Window & { __nativeFetch?: typeof fetch }).__nativeFetch;
+          if (ctrl.signal.aborted || !native) throw e;
+          return await native("/api/guide", init);
+        }
+      };
+      let res = await request();
+      // The bot check is a score, not a fact, and it can come back differently
+      // seconds apart: on 20 December 2026 iPhone visitors were refused
+      // repeatedly. Someone who has really touched the page gets one more go,
+      // through the same check, before being told the search cannot run.
+      if (res.headers.get(GUIDE_RECHECK_HEADER) && visitorClass() === "engaged") {
+        await res.body?.cancel().catch(() => {});
+        await new Promise((r) => window.setTimeout(r, RECHECK_WAIT_MS));
+        ctrl.signal.throwIfAborted();
+        res = await request();
+        askRechecked(res.ok && !res.headers.get(GUIDE_RECHECK_HEADER));
       }
       if (!res.ok || !res.body) {
         failReported = true;
@@ -471,7 +490,7 @@ export default function GuideChat({
   }, [hydrated, turns.length, firstAsk]);
 
   return (
-    <section className="chat">
+    <section className={`chat${about && turns.length === 0 ? " chat--welcome" : ""}`}>
       {/* The session bar carried its own "↺ Start over" while an identical one
           sat in the composer toolbar — same glyph, same words, both on screen
           at once. The composer keeps it (it's where the traveler's hands are);
@@ -547,11 +566,19 @@ export default function GuideChat({
             ) : (
               <>
                 <h1>Where are you headed next?</h1>
-                <p>
-                  Describe the trip in your own words &mdash; a region, a season, an occasion.
-                  The Guide searches {COLLECTION_SUMMARY}, then an Aspen advisor takes it from
-                  there. {ADVISOR_SLA}
-                </p>
+                {about ? (
+                  // The home page: why here, in one line. How it works is the
+                  // three steps under the box, so it is not said twice.
+                  <p>
+                    Ask what the insiders ask. Book with the people who&rsquo;ve been there.
+                  </p>
+                ) : (
+                  <p>
+                    Describe the trip in your own words &mdash; a region, a season, an occasion.
+                    The Guide searches {COLLECTION_SUMMARY}, then an Aspen advisor takes it from
+                    there. {ADVISOR_SLA}
+                  </p>
+                )}
 
                 <div className="chips">
                   {GUIDE_CHIPS.map((chip) => (
@@ -560,6 +587,8 @@ export default function GuideChat({
                     </button>
                   ))}
                 </div>
+
+                {about && <WelcomeSteps />}
 
                 {/* The tour's only other entry point is "How this works" in the
                     header, which is display:none below 720px — so on a phone the
@@ -670,6 +699,40 @@ export default function GuideChat({
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * What happens after you ask, and what booking here adds.
+ *
+ * Home page only, and gone with the first question. The perks line says "most"
+ * and "when available" because that is what is true: amenities are a hotel
+ * thing, set by the hotel, and an upgrade is never promised.
+ */
+function WelcomeSteps() {
+  return (
+    <div className="welcome-more">
+      <ol className="welcome-steps">
+        <li>
+          <b>Describe it</b>
+          <span>A region, a season, an occasion.</span>
+        </li>
+        <li>
+          <b>See it on the map</b>
+          <span>The places that fit, plotted on the globe.</span>
+        </li>
+        <li>
+          <b>An advisor books it</b>
+          <span>A person replies within 24 hours.</span>
+        </li>
+      </ol>
+      <p className="welcome-perks">
+        <span>At most hotels, booking with Aspen adds</span>
+        <b>an upgrade when available</b>
+        <b>daily breakfast for two</b>
+        <b>a hotel credit</b>
+      </p>
+    </div>
   );
 }
 

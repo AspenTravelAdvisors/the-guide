@@ -5,6 +5,7 @@ import AdvisorRequest from "@/components/AdvisorRequest";
 import ArrivalCapture from "@/components/ArrivalCapture";
 import PartnerRibbon from "@/components/PartnerRibbon";
 import IntroTour from "@/components/IntroTour";
+import BucketNote from "@/components/BucketNote";
 import SiteNav from "@/components/SiteNav";
 import { MAPBOX_JS, MAPBOX_CSS } from "@/lib/mapbox-cdn";
 import { SITE_URL } from "@/lib/answers";
@@ -185,6 +186,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* Mounted app-wide so the route to a human is available from every
               page, including ones with no chat on them. */}
           <AdvisorRequest />
+          <BucketNote />
           <IntroTour />
         </div>
         <ThemeWatcher />

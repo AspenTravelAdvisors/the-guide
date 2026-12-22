@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * The home globe's demonstration. See lib/demo.ts for the four ways in.
+ * The home globe's demonstration. See lib/demo.ts for the three ways in.
  *
  * One script, driven through the same event bus the product already runs on,
  * so nothing here is a mock of the site — it IS the site, conducted:
@@ -11,11 +11,10 @@
  *                 first, with each one's name and size and a running total.
  *   3. Question — capture only (`/?demo`): a question types itself, the real
  *                 Guide answers it, and the globe flies to the shortlist.
- *   4. Ending   — the first-visit intro hands the page over, Guide
- *                 collapsed; "How this works" offers the explainer slides; a capture ends on the
- *                 brand card, with the way into its conversation.
+ *   4. Ending   — "How this works" offers the explainer slides; a capture ends
+ *                 on the brand card, with the way into its conversation.
  *
- * A traveller's run (intro, howto) gives way to any touch, scroll or key. A
+ * A traveller's run ("How this works") gives way to any touch, scroll or key. A
  * capture does not: someone is filming it, and a stray click must not end
  * the take.
  */
@@ -41,16 +40,15 @@ import {
  * on screen for at least a second and a half, on a rhythm someone can cut
  * music to.
  *
- * VISIT is the same story told to someone using the site — the first-visit
- * intro and "How this works" alike. It was briefly held to ten seconds, and
+ * VISIT is the same story told to someone using the site, who asked for it
+ * from "How this works". It was briefly held to ten seconds, and
  * at 0.75s a beat the collections went by faster than their names could be
  * read; a build nobody can follow teaches nothing, so it is back to the pace
  * it shipped with (~16s, about the old ambient tour's 17.5s). Worst case,
- * with every feed slow: 0.9 + 0.7 + 6 + 8 × 0.95 + 2.2 + 1.8 ≈ 19.2s, still
- * inside HomeSplit's 22s dead man's switch.
+ * with every feed slow: 0.9 + 0.7 + 6 + 8 × 0.95 + 2.2 ≈ 17.4s.
  */
-const CAPTURE = { line: 1300, hold: 1200, beat: 1500, total: 3000, loadCap: 15000, handover: 1800 };
-const VISIT = { line: 900, hold: 700, beat: 950, total: 2200, loadCap: 6000, handover: 1800 };
+const CAPTURE = { line: 1300, hold: 1200, beat: 1500, total: 3000, loadCap: 15000 };
+const VISIT = { line: 900, hold: 700, beat: 950, total: 2200, loadCap: 6000 };
 const TYPE_CHAR_MS = 34;
 const QUESTION_HOLD_MS = 900;
 const ANSWER_HOLD_MS = 7000;
@@ -161,10 +159,10 @@ export default function AtlasDemo() {
 
     /**
      * Stop wherever the script is and leave the page as a visitor uses it:
-     * every collection drawn, the overlay gone, and the Guide collapsed —
-     * there to open, not opened at them. Only an ending that needs the chat
-     * on screen (a conversation to read, slides that point at the composer)
-     * opens it. Every ending and every skip comes through here.
+     * every collection drawn, the overlay gone, and The Guide back beside the
+     * globe where the page opens it (HomeSplit reads `done`). `openGuide` also
+     * raises the phone sheet, for an ending that needs the chat on screen.
+     * Every ending and every skip comes through here.
      */
     const finish = (openGuide = false) => {
       if (cancelled) return;
@@ -195,10 +193,8 @@ export default function AtlasDemo() {
     const order = DEMO_BUILD_ORDER.filter((t) => t in ATLASES);
 
     (async () => {
-      // Park the Guide and clear the stage. On arrival both are already so
-      // (the atlas starts a demo load empty); for "How this works" they are
-      // not, and the stage change is also what gets the atlas to report what
-      // it has loaded.
+      // Park the Guide and clear the stage. The stage change is also what gets
+      // the atlas to report what it has loaded.
       setScene(BLANK);
       guide(false);
       stage([]);
@@ -261,15 +257,6 @@ export default function AtlasDemo() {
       }
 
       // ── 4. Ending ───────────────────────────────────────────────────────
-      if (mode.kind === "intro") {
-        // Said, not sprung: the line names the Guide and the Guide stays a
-        // collapsed button. A panel sliding over the map the visitor was just
-        // shown is one more thing happening to them.
-        set({ total: null, caption: "Ask The Guide anything." });
-        await sleep(pace.handover);
-        finish();
-        return;
-      }
       // The card is the whole frame: the Guide is parked so an open panel
       // cannot sit beside it (desktop) or show through it (phone). And it is
       // a card with buttons, so a click on it is an answer, not a skip.
