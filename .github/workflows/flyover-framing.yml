@@ -44,9 +44,14 @@ jobs:
         working-directory: next-concierge
         env:
           LIMIT: ${{ inputs.limit || '600' }}
-        run: npm run build:flyover-framing -- --limit "$LIMIT"
+        # --minutes ends the run well inside timeout-minutes. A run that hits the
+        # job timeout is cancelled before the commit below, and loses everything.
+        run: npm run build:flyover-framing -- --limit "$LIMIT" --minutes 75
 
+      # Also after a failed or cancelled survey: the script saves after every
+      # hotel, so whatever it finished is good.
       - name: Commit the framings
+        if: ${{ always() }}
         run: |
           FILE="next-concierge/data/atlas/hotel/flyover-framing.json"
           if git diff --quiet -- "$FILE"; then
