@@ -255,7 +255,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00111": {
    "n": "Anantara Palazzo Naiadi Rome",
@@ -1997,7 +1997,7 @@
     -110.763
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16320081_2_0.webp",
-   "rooms": 55,
+   "rooms": 65,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -2364,7 +2364,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_v6163952": {
    "n": "The Potomac Hotel, Autograph Collection",
@@ -2440,7 +2440,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01103": {
    "n": "La Mamounia",
@@ -2991,7 +2991,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00046": {
    "n": "Alila Shanghai",
@@ -5346,7 +5346,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00996": {
    "n": "InterContinental Phuket Resort",
@@ -5359,7 +5359,7 @@
     98.2831
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16633734_2_0.webp",
-   "rooms": 264,
+   "rooms": 221,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -5475,7 +5475,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01080": {
    "n": "Kona Village, A Rosewood Resort",
@@ -5808,7 +5808,7 @@
     26.2041,
     -80.1604
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4262_2_11.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4262_2_13.webp",
    "rooms": 2500,
    "perks": [
     "Daily breakfast",

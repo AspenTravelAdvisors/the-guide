@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 253,
-  "journeysTotal": 508,
+  "journeysWithCamps": 243,
+  "journeysTotal": 490,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -217,23 +217,6 @@
    ],
    "promo": 0
   },
-  "h_00594": {
-   "n": "Fairmont Mara Safari Club",
-   "house": "Accor",
-   "country": "Kenya",
-   "ll": [
-    -1.23185,
-    35.0051
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
-   "rooms": 38,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
   "h_02339": {
    "n": "Tswalu Kalahari",
    "house": null,
@@ -299,7 +282,7 @@
     "Room upgrade",
     "Spa treatment"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00567": {
    "n": "Explora Rapa Nui",
@@ -587,6 +570,23 @@
     "Daily breakfast",
     "Room upgrade",
     "Spa treatment"
+   ],
+   "promo": 0
+  },
+  "h_00594": {
+   "n": "Fairmont Mara Safari Club",
+   "house": "Accor",
+   "country": "Kenya",
+   "ll": [
+    -1.23185,
+    35.0051
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/11398249_2_0.webp",
+   "rooms": 38,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Early check-in"
    ],
    "promo": 0
   },
@@ -1581,104 +1581,12 @@
     "km": 18.1
    }
   ],
-  "18104981": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 6,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 9,
-    "km": 18.1
-   }
-  ],
-  "18104993": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 5,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 9,
-    "km": 18.1
-   }
-  ],
-  "18106547": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 6,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 11,
-    "km": 18.1
-   }
-  ],
-  "18106557": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 6,
-    "km": 19.6
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 11,
-    "km": 18.1
-   }
-  ],
   "18112646": [
    {
     "id": "h_01207",
     "stop": "Masai Mara National Reserve",
     "day": 1,
     "km": 18.1
-   }
-  ],
-  "18114094": [
-   {
-    "id": "h_01409",
-    "stop": "Ol Pejeta Conservancy",
-    "day": 2,
-    "km": 9.1
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 4,
-    "km": 18.1
-   }
-  ],
-  "18114125": [
-   {
-    "id": "h_01409",
-    "stop": "Ol Pejeta Conservancy",
-    "day": 2,
-    "km": 9.1
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 5,
-    "km": 18.1
-   }
-  ],
-  "18114145": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 4,
-    "km": 19.6
    }
   ],
   "18230568": [
@@ -1703,28 +1611,6 @@
     "km": 18.1
    }
   ],
-  "18230587": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 7,
-    "km": 18.1
-   },
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 11,
-    "km": 19.6
-   }
-  ],
-  "18230588": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 8,
-    "km": 19.6
-   }
-  ],
   "18230663": [
    {
     "id": "h_00537",
@@ -1744,26 +1630,6 @@
     "id": "h_01782",
     "stop": "Volcanoes National Park",
     "day": 6,
-    "km": 16.2
-   }
-  ],
-  "18230727": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 3,
-    "km": 19.6
-   },
-   {
-    "id": "h_01417",
-    "stop": "Volcanoes National Park",
-    "day": 9,
-    "km": 16.2
-   },
-   {
-    "id": "h_01782",
-    "stop": "Volcanoes National Park",
-    "day": 9,
     "km": 16.2
    }
   ],
@@ -2003,14 +1869,6 @@
     "km": 19.6
    }
   ],
-  "18360041": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 6,
-    "km": 18.1
-   }
-  ],
   "18360283": [
    {
     "id": "h_01778",
@@ -2079,20 +1937,6 @@
     "stop": "Okavango Delta",
     "day": 11,
     "km": 19.9
-   }
-  ],
-  "18363897": [
-   {
-    "id": "h_01778",
-    "stop": "Serengeti National Park",
-    "day": 4,
-    "km": 23.9
-   },
-   {
-    "id": "h_00594",
-    "stop": "Maasai Mara National Reserve",
-    "day": 6,
-    "km": 23.2
    }
   ],
   "18365575": [
@@ -2997,26 +2841,6 @@
     "km": 0.2
    }
   ],
-  "18587818": [
-   {
-    "id": "h_01673",
-    "stop": "Thornybush Game Reserve",
-    "day": 9,
-    "km": 15.9
-   },
-   {
-    "id": "h_02345",
-    "stop": "Thornybush Game Reserve",
-    "day": 9,
-    "km": 23.4
-   },
-   {
-    "id": "h_01020",
-    "stop": "Thornybush Game Reserve",
-    "day": 9,
-    "km": 23.9
-   }
-  ],
   "18587863": [
    {
     "id": "h_02374",
@@ -3119,14 +2943,6 @@
     "km": 19.8
    }
   ],
-  "18597276": [
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
-    "day": 4,
-    "km": 19.9
-   }
-  ],
   "18597537": [
    {
     "id": "h_01417",
@@ -3161,26 +2977,6 @@
     "stop": "Okavango Delta",
     "day": 4,
     "km": 19.9
-   }
-  ],
-  "18597896": [
-   {
-    "id": "h_02374",
-    "stop": "Victoria Falls",
-    "day": 6,
-    "km": 3.4
-   },
-   {
-    "id": "h_01349",
-    "stop": "Victoria Falls",
-    "day": 6,
-    "km": 22.4
-   },
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 9,
-    "km": 18.1
    }
   ],
   "18597936": [
@@ -3595,6 +3391,14 @@
     "km": 0.2
    }
   ],
+  "18621622": [
+   {
+    "id": "h_00971",
+    "stop": "Machu Picchu",
+    "day": 4,
+    "km": 16.2
+   }
+  ],
   "18630977": [
    {
     "id": "h_02374",
@@ -3777,14 +3581,6 @@
     "stop": "Okavango Delta",
     "day": 4,
     "km": 19.9
-   }
-  ],
-  "18633000": [
-   {
-    "id": "h_00971",
-    "stop": "Machu Picchu",
-    "day": 4,
-    "km": 16.2
    }
   ],
   "18633802": [
@@ -4131,6 +3927,88 @@
     "stop": "Bali",
     "day": 10,
     "km": 13
+   }
+  ],
+  "18754448": [
+   {
+    "id": "h_02374",
+    "stop": "Victoria Falls",
+    "day": 5,
+    "km": 3.4
+   },
+   {
+    "id": "h_01349",
+    "stop": "Victoria Falls",
+    "day": 5,
+    "km": 22.4
+   },
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 9,
+    "km": 18.1
+   }
+  ],
+  "18754664": [
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 7,
+    "km": 18.1
+   },
+   {
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 11,
+    "km": 19.6
+   }
+  ],
+  "18754680": [
+   {
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 8,
+    "km": 19.6
+   }
+  ],
+  "18754760": [
+   {
+    "id": "h_01673",
+    "stop": "Thornybush Game Reserve",
+    "day": 9,
+    "km": 15.9
+   },
+   {
+    "id": "h_02345",
+    "stop": "Thornybush Game Reserve",
+    "day": 9,
+    "km": 23.4
+   },
+   {
+    "id": "h_01020",
+    "stop": "Thornybush Game Reserve",
+    "day": 9,
+    "km": 23.9
+   }
+  ],
+  "18755670": [
+   {
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 3,
+    "km": 19.6
+   },
+   {
+    "id": "h_01417",
+    "stop": "Volcanoes National Park",
+    "day": 9,
+    "km": 16.2
+   },
+   {
+    "id": "h_01782",
+    "stop": "Volcanoes National Park",
+    "day": 9,
+    "km": 16.2
    }
   ]
  }

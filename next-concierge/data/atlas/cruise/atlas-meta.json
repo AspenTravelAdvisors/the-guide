@@ -85,7 +85,7 @@
     -27,
     150
    ],
-   "count": 89
+   "count": 88
   },
   "Hawaii & Tahiti": {
    "name": "Hawaii & Tahiti",
@@ -93,7 +93,7 @@
     0,
     -152
    ],
-   "count": 145
+   "count": 144
   },
   "Norway, Fjords & Coast": {
    "name": "Norway, Fjords & Coast",
@@ -101,7 +101,7 @@
     66,
     12
    ],
-   "count": 93
+   "count": 92
   },
   "Amazon & South America": {
    "name": "Amazon & South America",
@@ -109,7 +109,7 @@
     -14,
     -66
    ],
-   "count": 216
+   "count": 215
   },
   "Central America & Panama": {
    "name": "Central America & Panama",
@@ -117,7 +117,7 @@
     9,
     -80
    ],
-   "count": 78
+   "count": 76
   },
   "Alaska & Yukon": {
    "name": "Alaska & Yukon",
@@ -133,7 +133,7 @@
     78.5,
     16
    ],
-   "count": 478
+   "count": 482
   },
   "Antarctica": {
    "name": "Antarctica",
@@ -141,7 +141,7 @@
     -64.5,
     -62
    ],
-   "count": 726
+   "count": 714
   },
   "Caribbean & Bermuda": {
    "name": "Caribbean & Bermuda",
@@ -157,7 +157,7 @@
     -0.7,
     -90.5
    ],
-   "count": 1450
+   "count": 1441
   },
   "Mediterranean": {
    "name": "Mediterranean",
@@ -165,7 +165,7 @@
     39,
     14
    ],
-   "count": 274
+   "count": 276
   },
   "Other": {
    "name": "Other & Repositioning",
@@ -181,7 +181,7 @@
     58,
     -3
    ],
-   "count": 153
+   "count": 152
   },
   "Asia & Mekong": {
    "name": "Asia & Mekong",
@@ -189,7 +189,7 @@
     14,
     105
    ],
-   "count": 199
+   "count": 196
   },
   "Atlantic Islands": {
    "name": "Atlantic Islands",
@@ -213,7 +213,7 @@
     24,
     -111.5
    ],
-   "count": 74
+   "count": 73
   },
   "Africa & Indian Ocean": {
    "name": "Africa & Indian Ocean",
@@ -221,7 +221,7 @@
     -12,
     45
    ],
-   "count": 90
+   "count": 86
   },
   "US Rivers & Coast": {
    "name": "US Rivers & Coast",
@@ -245,7 +245,7 @@
     -50.5,
     -73.5
    ],
-   "count": 24
+   "count": 23
   },
   "Northwest Passage": {
    "name": "Northwest Passage",
@@ -261,7 +261,7 @@
     44,
     -7
    ],
-   "count": 55
+   "count": 56
   }
  }
 }

@@ -19227,6 +19227,67 @@
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
   }
  },
+ "h_00897": {
+  "bestFit": "Celebration / milestone",
+  "intentTags": [
+   "Celebration / milestone"
+  ],
+  "serviceStyle": "Program-backed luxury",
+  "confidence": "Low",
+  "overallFitScore": 67.9,
+  "matchScores": {
+   "honeymoon": 60,
+   "family": 76,
+   "celebration": 64.8,
+   "business": 79,
+   "active": 72.8,
+   "uhnw": 65,
+   "simpleVip": 79
+  },
+  "criteriaScores": {
+   "guestIntent": 3,
+   "serviceStyleFit": 3.2,
+   "locationQuality": 4,
+   "roomSuiteReality": 3.2,
+   "valueWithinLuxury": 4.5,
+   "partnerStrength": 3.8,
+   "foodAndBeverage": 3,
+   "wellnessRecovery": 3,
+   "privacyExclusivity": 2.8,
+   "sceneFit": 3.8,
+   "familyMultigen": 3.1,
+   "accessibilityEase": 4.2,
+   "seasonalityRiskFit": 4.15,
+   "operationalReliability": 3.25,
+   "designSenseOfPlace": 3,
+   "destinationSpecificFit": 4,
+   "guestPersonalityFit": 3,
+   "budgetPsychologyFit": 3.75
+  },
+  "evaluationNotes": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "criteriaFound": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
+  "nearbyRank": 1,
+  "nearbyHotelCount": 1,
+  "description": "Hotel Pitrizza: an address in Porto Cervo, Sardegna for travelers who like the day well-managed and the night within reach; the Costa Smeralda address and an address that keeps the day moving. Behind it: luxury's practical machinery.",
+  "searchKeywords": [
+   "Hotel Pitrizza Porto Cervo",
+   "Hotel Pitrizza luxury hotel",
+   "best luxury hotels in Porto Cervo",
+   "Porto Cervo 5 star hotel",
+   "Porto Cervo luxury hotel"
+  ],
+  "forbesRating": null,
+  "forbesRatingYear": 2026,
+  "aaaDiamondRating": null,
+  "aaaDiamondYear": 2026,
+  "aaaFirstDiamondYear": null,
+  "ratingBadges": [],
+  "ratingsSource": {
+   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
+   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
+  }
+ },
  "h_00399": {
   "bestFit": "Beach / island escape",
   "intentTags": [
@@ -27190,6 +27251,67 @@
    "best luxury hotels in Rapallo",
    "Rapallo 5 star hotel",
    "Rapallo luxury hotel"
+  ],
+  "forbesRating": null,
+  "forbesRatingYear": 2026,
+  "aaaDiamondRating": null,
+  "aaaDiamondYear": 2026,
+  "aaaFirstDiamondYear": null,
+  "ratingBadges": [],
+  "ratingsSource": {
+   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
+   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
+  }
+ },
+ "h_00802": {
+  "bestFit": "Celebration / milestone",
+  "intentTags": [
+   "Celebration / milestone"
+  ],
+  "serviceStyle": "Program-backed luxury",
+  "confidence": "Low",
+  "overallFitScore": 67.9,
+  "matchScores": {
+   "honeymoon": 60,
+   "family": 76,
+   "celebration": 64.8,
+   "business": 79,
+   "active": 72.8,
+   "uhnw": 65,
+   "simpleVip": 79
+  },
+  "criteriaScores": {
+   "guestIntent": 3,
+   "serviceStyleFit": 3.2,
+   "locationQuality": 4,
+   "roomSuiteReality": 3.2,
+   "valueWithinLuxury": 4.5,
+   "partnerStrength": 3.8,
+   "foodAndBeverage": 3,
+   "wellnessRecovery": 3,
+   "privacyExclusivity": 2.8,
+   "sceneFit": 3.8,
+   "familyMultigen": 3.1,
+   "accessibilityEase": 4.2,
+   "seasonalityRiskFit": 4.15,
+   "operationalReliability": 3.25,
+   "designSenseOfPlace": 3,
+   "destinationSpecificFit": 4,
+   "guestPersonalityFit": 3,
+   "budgetPsychologyFit": 3.75
+  },
+  "evaluationNotes": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "criteriaFound": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
+  "nearbyRank": 1,
+  "nearbyHotelCount": 3,
+  "description": "Hospes Infante Sagres Porto: a stay in Porto that knows when to be useful and when to be invisible; a base with its shoes shined. For guests who want the trip to have a little posture.",
+  "searchKeywords": [
+   "Hospes Infante Sagres Porto Porto",
+   "Hospes Infante Sagres Porto luxury hotel",
+   "best luxury hotels in Porto",
+   "Porto 5 star hotel",
+   "Porto luxury hotel"
   ],
   "forbesRating": null,
   "forbesRatingYear": 2026,
@@ -45273,67 +45395,6 @@
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
   }
  },
- "h_00897": {
-  "bestFit": "Celebration / milestone",
-  "intentTags": [
-   "Celebration / milestone"
-  ],
-  "serviceStyle": "Program-backed luxury",
-  "confidence": "Low",
-  "overallFitScore": 67.9,
-  "matchScores": {
-   "honeymoon": 60,
-   "family": 76,
-   "celebration": 64.8,
-   "business": 79,
-   "active": 72.8,
-   "uhnw": 65,
-   "simpleVip": 79
-  },
-  "criteriaScores": {
-   "guestIntent": 3,
-   "serviceStyleFit": 3.2,
-   "locationQuality": 4,
-   "roomSuiteReality": 3.2,
-   "valueWithinLuxury": 4.5,
-   "partnerStrength": 3.8,
-   "foodAndBeverage": 3,
-   "wellnessRecovery": 3,
-   "privacyExclusivity": 2.8,
-   "sceneFit": 3.8,
-   "familyMultigen": 3.1,
-   "accessibilityEase": 4.2,
-   "seasonalityRiskFit": 4.15,
-   "operationalReliability": 3.25,
-   "designSenseOfPlace": 3,
-   "destinationSpecificFit": 4,
-   "guestPersonalityFit": 3,
-   "budgetPsychologyFit": 3.75
-  },
-  "evaluationNotes": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "criteriaFound": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
-  "nearbyRank": 1,
-  "nearbyHotelCount": 1,
-  "description": "Hotel Pitrizza: an address in Porto Cervo, Sardegna for travelers who like the day well-managed and the night within reach; the Costa Smeralda address and an address that keeps the day moving. Behind it: luxury's practical machinery.",
-  "searchKeywords": [
-   "Hotel Pitrizza Porto Cervo",
-   "Hotel Pitrizza luxury hotel",
-   "best luxury hotels in Porto Cervo",
-   "Porto Cervo 5 star hotel",
-   "Porto Cervo luxury hotel"
-  ],
-  "forbesRating": null,
-  "forbesRatingYear": 2026,
-  "aaaDiamondRating": null,
-  "aaaDiamondYear": 2026,
-  "aaaFirstDiamondYear": null,
-  "ratingBadges": [],
-  "ratingsSource": {
-   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
-   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
-  }
- },
  "h_00898": {
   "bestFit": "Celebration / milestone",
   "intentTags": [
@@ -47289,67 +47350,6 @@
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
   }
  },
- "h_00965": {
-  "bestFit": "Celebration / milestone",
-  "intentTags": [
-   "Celebration / milestone"
-  ],
-  "serviceStyle": "Program-backed luxury",
-  "confidence": "Low",
-  "overallFitScore": 68.3,
-  "matchScores": {
-   "honeymoon": 60.1,
-   "family": 76,
-   "celebration": 67.1,
-   "business": 79,
-   "active": 72.8,
-   "uhnw": 64.4,
-   "simpleVip": 79
-  },
-  "criteriaScores": {
-   "guestIntent": 3,
-   "serviceStyleFit": 3.2,
-   "locationQuality": 4,
-   "roomSuiteReality": 3.2,
-   "valueWithinLuxury": 4.5,
-   "partnerStrength": 3.8,
-   "foodAndBeverage": 3.18,
-   "wellnessRecovery": 3,
-   "privacyExclusivity": 2.65,
-   "sceneFit": 4.2,
-   "familyMultigen": 3.1,
-   "accessibilityEase": 4.2,
-   "seasonalityRiskFit": 4.15,
-   "operationalReliability": 3.25,
-   "designSenseOfPlace": 3,
-   "destinationSpecificFit": 4,
-   "guestPersonalityFit": 3.4,
-   "budgetPsychologyFit": 3.75
-  },
-  "evaluationNotes": "F&B:bar; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "criteriaFound": "F&B:bar; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
-  "nearbyRank": 1,
-  "nearbyHotelCount": 1,
-  "description": "Il Sereno: in Torno, Lake Como, Lombardia for the traveler who wants the outside world close and the room calm; lake-country calm and a base with its shoes shined. Behind it: preferred-program polish.",
-  "searchKeywords": [
-   "Il Sereno Torno",
-   "Lake Como",
-   "Il Sereno luxury hotel",
-   "best luxury hotels in Torno",
-   "Torno"
-  ],
-  "forbesRating": null,
-  "forbesRatingYear": 2026,
-  "aaaDiamondRating": null,
-  "aaaDiamondYear": 2026,
-  "aaaFirstDiamondYear": null,
-  "ratingBadges": [],
-  "ratingsSource": {
-   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
-   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
-  }
- },
  "h_00966": {
   "bestFit": "Celebration / milestone",
   "intentTags": [
@@ -47535,67 +47535,6 @@
     "year": 2026
    }
   ],
-  "ratingsSource": {
-   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
-   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
-  }
- },
- "h_00801": {
-  "bestFit": "Celebration / milestone",
-  "intentTags": [
-   "Celebration / milestone"
-  ],
-  "serviceStyle": "Program-backed luxury",
-  "confidence": "Low",
-  "overallFitScore": 67.9,
-  "matchScores": {
-   "honeymoon": 60,
-   "family": 76,
-   "celebration": 64.8,
-   "business": 79,
-   "active": 72.8,
-   "uhnw": 65,
-   "simpleVip": 79
-  },
-  "criteriaScores": {
-   "guestIntent": 3,
-   "serviceStyleFit": 3.2,
-   "locationQuality": 4,
-   "roomSuiteReality": 3.2,
-   "valueWithinLuxury": 4.5,
-   "partnerStrength": 3.8,
-   "foodAndBeverage": 3,
-   "wellnessRecovery": 3,
-   "privacyExclusivity": 2.8,
-   "sceneFit": 3.8,
-   "familyMultigen": 3.1,
-   "accessibilityEase": 4.2,
-   "seasonalityRiskFit": 4.15,
-   "operationalReliability": 3.25,
-   "designSenseOfPlace": 3,
-   "destinationSpecificFit": 4,
-   "guestPersonalityFit": 3,
-   "budgetPsychologyFit": 3.75
-  },
-  "evaluationNotes": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "criteriaFound": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
-  "nearbyRank": 2,
-  "nearbyHotelCount": 2,
-  "description": "Hospes Infante Sagres: a stay in Porto, Norte that knows when to be useful and when to be invisible; city access without the scramble. For travelers who want the place to remember why they came.",
-  "searchKeywords": [
-   "Hospes Infante Sagres Porto",
-   "Hospes Infante Sagres luxury hotel",
-   "best luxury hotels in Porto",
-   "Porto 5 star hotel",
-   "Porto luxury hotel"
-  ],
-  "forbesRating": null,
-  "forbesRatingYear": 2026,
-  "aaaDiamondRating": null,
-  "aaaDiamondYear": 2026,
-  "aaaFirstDiamondYear": null,
-  "ratingBadges": [],
   "ratingsSource": {
    "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
@@ -51475,6 +51414,67 @@
    "best luxury hotels in London",
    "London 5 star hotel",
    "London luxury hotel"
+  ],
+  "forbesRating": null,
+  "forbesRatingYear": 2026,
+  "aaaDiamondRating": null,
+  "aaaDiamondYear": 2026,
+  "aaaFirstDiamondYear": null,
+  "ratingBadges": [],
+  "ratingsSource": {
+   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
+   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
+  }
+ },
+ "h_00965": {
+  "bestFit": "Celebration / milestone",
+  "intentTags": [
+   "Celebration / milestone"
+  ],
+  "serviceStyle": "Program-backed luxury",
+  "confidence": "Low",
+  "overallFitScore": 68.3,
+  "matchScores": {
+   "honeymoon": 60.1,
+   "family": 76,
+   "celebration": 67.1,
+   "business": 79,
+   "active": 72.8,
+   "uhnw": 64.4,
+   "simpleVip": 79
+  },
+  "criteriaScores": {
+   "guestIntent": 3,
+   "serviceStyleFit": 3.2,
+   "locationQuality": 4,
+   "roomSuiteReality": 3.2,
+   "valueWithinLuxury": 4.5,
+   "partnerStrength": 3.8,
+   "foodAndBeverage": 3.18,
+   "wellnessRecovery": 3,
+   "privacyExclusivity": 2.65,
+   "sceneFit": 4.2,
+   "familyMultigen": 3.1,
+   "accessibilityEase": 4.2,
+   "seasonalityRiskFit": 4.15,
+   "operationalReliability": 3.25,
+   "designSenseOfPlace": 3,
+   "destinationSpecificFit": 4,
+   "guestPersonalityFit": 3.4,
+   "budgetPsychologyFit": 3.75
+  },
+  "evaluationNotes": "F&B:bar; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "criteriaFound": "F&B:bar; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
+  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
+  "nearbyRank": 1,
+  "nearbyHotelCount": 1,
+  "description": "Il Sereno: in Torno, Lake Como, Lombardia for the traveler who wants the outside world close and the room calm; lake-country calm and a base with its shoes shined. Behind it: preferred-program polish.",
+  "searchKeywords": [
+   "Il Sereno Torno",
+   "Lake Como",
+   "Il Sereno luxury hotel",
+   "best luxury hotels in Torno",
+   "Torno"
   ],
   "forbesRating": null,
   "forbesRatingYear": 2026,
@@ -120201,75 +120201,6 @@
   "aaaDiamondYear": 2026,
   "aaaFirstDiamondYear": null,
   "ratingBadges": [],
-  "ratingsSource": {
-   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
-   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
-  }
- },
- "h_02435": {
-  "bestFit": "Beach / island escape",
-  "intentTags": [
-   "Beach / island escape",
-   "Beach"
-  ],
-  "serviceStyle": "Program-backed luxury",
-  "confidence": "Low",
-  "overallFitScore": 71,
-  "matchScores": {
-   "honeymoon": 67.2,
-   "family": 81.4,
-   "celebration": 67.8,
-   "business": 76.3,
-   "active": 71.9,
-   "uhnw": 72.2,
-   "simpleVip": 76.3
-  },
-  "criteriaScores": {
-   "guestIntent": 3.39,
-   "serviceStyleFit": 3.2,
-   "locationQuality": 4.33,
-   "roomSuiteReality": 4,
-   "valueWithinLuxury": 4.5,
-   "partnerStrength": 3.8,
-   "foodAndBeverage": 3,
-   "wellnessRecovery": 3,
-   "privacyExclusivity": 3.8,
-   "sceneFit": 3.75,
-   "familyMultigen": 4.32,
-   "accessibilityEase": 3.2,
-   "seasonalityRiskFit": 2.9,
-   "operationalReliability": 3.25,
-   "designSenseOfPlace": 3,
-   "destinationSpecificFit": 4.44,
-   "guestPersonalityFit": 3.2,
-   "budgetPsychologyFit": 3.6
-  },
-  "evaluationNotes": "location:beach; family:beach; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "criteriaFound": "location:beach; family:beach; Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
-  "nearbyRank": 10,
-  "nearbyHotelCount": 10,
-  "description": "W South Beach: in Miami Beach, Florida reduced to the correct elements: water, shade, dinner, sleep. With a beach rhythm and a polished answer to the travel brief, plus a well-booked stay, it becomes more than a pretty beach.",
-  "searchKeywords": [
-   "W South Beach Miami Beach",
-   "W South Beach luxury hotel",
-   "luxury beach resort Miami Beach",
-   "Miami Beach beach resort",
-   "Miami Beach honeymoon resort"
-  ],
-  "forbesRating": null,
-  "forbesRatingYear": 2026,
-  "aaaDiamondRating": 4,
-  "aaaDiamondYear": 2026,
-  "aaaFirstDiamondYear": 2010,
-  "ratingBadges": [
-   {
-    "source": "AAA",
-    "rating": 4,
-    "label": "AAA 4 Diamond",
-    "year": 2026
-   }
-  ],
   "ratingsSource": {
    "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"

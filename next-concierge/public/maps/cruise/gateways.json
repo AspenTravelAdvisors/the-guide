@@ -5,92 +5,16 @@
   "atlas": "cruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 4558,
-  "journeysWithStays": 3849,
+  "journeysTotal": 4528,
+  "journeysWithStays": 3829,
   "journeysWithHouse": 0,
-  "gateways": 112,
-  "hotels": 298,
+  "gateways": 111,
+  "hotels": 296,
   "houses": []
  },
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
-  "h_00055": {
-   "n": "Alvear Palace Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5876,
-    -58.3889
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
-   "rooms": 207,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01455": {
-   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5883,
-    -58.3862
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16828211": {
-   "n": "Sofitel Buenos Aires Recoleta",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5896,
-    -58.3841
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
-   "rooms": 175,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00641": {
-   "n": "Four Seasons Hotel Buenos Aires",
-   "house": "Four Seasons Hotels and Resorts",
-   "aff": "Four Seasons",
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5899,
-    -58.3824
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
   "h_00141": {
    "n": "Arakur Ushuaia Resort & Spa",
    "house": null,
@@ -243,6 +167,44 @@
    ],
    "promo": 0
   },
+  "h_01583": {
+   "n": "REMOTA",
+   "house": null,
+   "aff": null,
+   "city": "Puerto Natales",
+   "country": "Chile",
+   "ll": [
+    -51.7088,
+    -72.5077
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4387_2_0.webp",
+   "rooms": 72,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_02239": {
+   "n": "The Singular Patagonia, Chile",
+   "house": null,
+   "aff": null,
+   "city": "Puerto Natales",
+   "country": "Chile",
+   "ll": [
+    -51.7003,
+    -72.5258
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/13102422_2_7.webp",
+   "rooms": 57,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_02434": {
    "n": "W Santiago",
    "house": "Luxury Group at Marriott International",
@@ -300,189 +262,18 @@
    ],
    "promo": 0
   },
-  "h_01583": {
-   "n": "REMOTA",
+  "h_00055": {
+   "n": "Alvear Palace Hotel",
    "house": null,
    "aff": null,
-   "city": "Puerto Natales",
-   "country": "Chile",
+   "city": "Buenos Aires",
+   "country": "Argentina",
    "ll": [
-    -51.7088,
-    -72.5077
+    -34.5876,
+    -58.3889
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4387_2_0.webp",
-   "rooms": 72,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_02239": {
-   "n": "The Singular Patagonia, Chile",
-   "house": null,
-   "aff": null,
-   "city": "Puerto Natales",
-   "country": "Chile",
-   "ll": [
-    -51.7003,
-    -72.5258
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/13102422_2_7.webp",
-   "rooms": 57,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01284": {
-   "n": "Mango House Seychelles, LXR Hotels & Resorts",
-   "house": "Hilton Luxury Brands",
-   "aff": null,
-   "city": "Victoria",
-   "country": "Seychelles",
-   "ll": [
-    -4.7402,
-    55.4686
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16201061_2_8.webp",
-   "rooms": 41,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00400": {
-   "n": "Cheval Blanc Seychelles",
-   "house": "Cheval Blanc by LVMH Hotel Management",
-   "aff": null,
-   "city": "Takamaka",
-   "country": "Seychelles",
-   "ll": [
-    -4.784,
-    55.4993
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18103339_2_0.webp",
-   "rooms": 52,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01398": {
-   "n": "North Island",
-   "house": null,
-   "aff": null,
-   "city": "North Island ",
-   "country": "Seychelles",
-   "ll": [
-    -4.39496,
-    55.2453
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3747_2_27.webp",
-   "rooms": 11,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_01912": {
-   "n": "The Brando",
-   "house": null,
-   "aff": null,
-   "city": "Arue",
-   "country": "French Polynesia",
-   "ll": [
-    -17.5332,
-    -149.512
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
-   "rooms": 36,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Early check-in"
-   ],
-   "promo": 1
-  },
-  "h_01811": {
-   "n": "Sofitel Kia Ora Moorea Beach Resort",
-   "house": "Accor",
-   "aff": null,
-   "city": "Moorea",
-   "country": "French Polynesia",
-   "ll": [
-    -17.4831,
-    -149.798
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
-   "rooms": 113,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_v16336359": {
-   "n": "Shangri-La The Marina Cairns",
-   "house": null,
-   "aff": null,
-   "city": "Cairns",
-   "country": "Australia",
-   "ll": [
-    -16.9209,
-    145.78
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16332828_2_0.webp",
-   "rooms": 255,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_v16298570": {
-   "n": "The Reef House Adults Retreat",
-   "house": null,
-   "aff": null,
-   "city": "Cairns",
-   "country": "Australia",
-   "ll": [
-    -16.745,
-    145.671
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16298565_2_0.webp",
-   "rooms": 67,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00877": {
-   "n": "Hotel Kamp",
-   "house": null,
-   "aff": null,
-   "city": "Helsinki",
-   "country": "Finland",
-   "ll": [
-    60.1679,
-    24.9472
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15422578_2_0.webp",
-   "rooms": 179,
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
+   "rooms": 207,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -490,24 +281,62 @@
    ],
    "promo": 0
   },
-  "h_v18535557": {
-   "n": "Waldorf Astoria Helsinki",
-   "house": "Hilton Luxury Brands",
+  "h_01455": {
+   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
+   "house": "Hyatt Hotels Corporation",
    "aff": null,
-   "city": "Helsinki",
-   "country": "Finland",
+   "city": "Buenos Aires",
+   "country": "Argentina",
    "ll": [
-    60.1738,
-    24.9567
+    -34.5883,
+    -58.3862
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18526570_2_0.webp",
-   "rooms": 116,
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
+   "rooms": 165,
    "perks": [
     "Daily breakfast",
-    "Property credit",
+    "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
+  },
+  "h_v16828211": {
+   "n": "Sofitel Buenos Aires Recoleta",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5896,
+    -58.3841
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
+   "rooms": 175,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00641": {
+   "n": "Four Seasons Hotel Buenos Aires",
+   "house": "Four Seasons Hotels and Resorts",
+   "aff": "Four Seasons",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5899,
+    -58.3824
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
   },
   "h_00532": {
    "n": "El Silencio Lodge & Spa -  Relais & Chateaux",
@@ -623,6 +452,139 @@
    ],
    "promo": 1
   },
+  "h_01912": {
+   "n": "The Brando",
+   "house": null,
+   "aff": null,
+   "city": "Arue",
+   "country": "French Polynesia",
+   "ll": [
+    -17.5332,
+    -149.512
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
+   "rooms": 36,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Early check-in"
+   ],
+   "promo": 1
+  },
+  "h_01811": {
+   "n": "Sofitel Kia Ora Moorea Beach Resort",
+   "house": "Accor",
+   "aff": null,
+   "city": "Moorea",
+   "country": "French Polynesia",
+   "ll": [
+    -17.4831,
+    -149.798
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
+   "rooms": 113,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01284": {
+   "n": "Mango House Seychelles, LXR Hotels & Resorts",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Victoria",
+   "country": "Seychelles",
+   "ll": [
+    -4.7402,
+    55.4686
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16201061_2_8.webp",
+   "rooms": 41,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_00400": {
+   "n": "Cheval Blanc Seychelles",
+   "house": "Cheval Blanc by LVMH Hotel Management",
+   "aff": null,
+   "city": "Takamaka",
+   "country": "Seychelles",
+   "ll": [
+    -4.784,
+    55.4993
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18103339_2_0.webp",
+   "rooms": 52,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01398": {
+   "n": "North Island",
+   "house": null,
+   "aff": null,
+   "city": "North Island ",
+   "country": "Seychelles",
+   "ll": [
+    -4.39496,
+    55.2453
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3747_2_27.webp",
+   "rooms": 11,
+   "perks": [
+    "Daily breakfast",
+    "$200 credit",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_00877": {
+   "n": "Hotel Kamp",
+   "house": null,
+   "aff": null,
+   "city": "Helsinki",
+   "country": "Finland",
+   "ll": [
+    60.1679,
+    24.9472
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15422578_2_0.webp",
+   "rooms": 210,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v18535557": {
+   "n": "Waldorf Astoria Helsinki",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Helsinki",
+   "country": "Finland",
+   "ll": [
+    60.1738,
+    24.9567
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18526570_2_0.webp",
+   "rooms": 116,
+   "perks": [
+    "Daily breakfast",
+    "Property credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_01553": {
    "n": "Pikaia Lodge",
    "house": null,
@@ -659,7 +621,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00937": {
    "n": "Hotel del Parque",
@@ -1759,7 +1721,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01415": {
    "n": "One&Only Cape Town",
@@ -2063,7 +2025,7 @@
     "$150 credit",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_02369": {
    "n": "Viceroy Los Cabos",
@@ -2234,7 +2196,7 @@
     "Room upgrade",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00724": {
    "n": "Gran Hotel Miramar",
@@ -3091,6 +3053,82 @@
    ],
    "promo": 0
   },
+  "h_01777": {
+   "n": "Singer Palace Hotel Roma",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.899,
+    12.4811
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16561895_2_0.webp",
+   "rooms": 29,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01800": {
+   "n": "Six Senses Rome",
+   "house": "IHG Hotels & Resorts",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.8986,
+    12.4814
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16648038_2_0.webp",
+   "rooms": 96,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_v18666267": {
+   "n": "Palazzo Talia",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9029,
+    12.4836
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18655340_2_0.webp",
+   "rooms": 26,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00463": {
+   "n": "Corinthia Rome",
+   "house": "Corinthia Hotels",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9024,
+    12.4789
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16635407_2_0.webp",
+   "rooms": 60,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_02498": {
    "n": "the DOUGLAS, an Autograph Collection Hotel",
    "house": "Luxury Group at Marriott International",
@@ -3280,82 +3318,6 @@
     "Room upgrade"
    ],
    "promo": 0
-  },
-  "h_01777": {
-   "n": "Singer Palace Hotel Roma",
-   "house": null,
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.899,
-    12.4811
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16561895_2_0.webp",
-   "rooms": 29,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01800": {
-   "n": "Six Senses Rome",
-   "house": "IHG Hotels & Resorts",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.8986,
-    12.4814
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16648038_2_0.webp",
-   "rooms": 96,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_v18666267": {
-   "n": "Palazzo Talia",
-   "house": null,
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9029,
-    12.4836
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18655340_2_0.webp",
-   "rooms": 26,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00463": {
-   "n": "Corinthia Rome",
-   "house": "Corinthia Hotels",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9024,
-    12.4789
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16635407_2_0.webp",
-   "rooms": 60,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
   },
   "h_00517": {
    "n": "Dylan Hotel, Dublin",
@@ -4627,7 +4589,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00996": {
    "n": "InterContinental Phuket Resort",
@@ -4640,7 +4602,7 @@
     98.2831
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16633734_2_0.webp",
-   "rooms": 264,
+   "rooms": 221,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -4857,8 +4819,8 @@
    ],
    "promo": 0
   },
-  "h_00801": {
-   "n": "Infante Sagres",
+  "h_00802": {
+   "n": "Experimental Porto, Infante Sagres",
    "house": null,
    "aff": null,
    "city": "Porto",
@@ -4988,7 +4950,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_02428": {
    "n": "W Edinburgh",
@@ -5330,7 +5292,7 @@
     "Property credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00703": {
    "n": "Galley Bay Resort & Spa, Antigua",
@@ -5676,31 +5638,6 @@
   }
  },
  "GATES": {
-  "Buenos Aires, Argentina": {
-   "n": "Buenos Aires, Argentina",
-   "ll": [
-    -34.5875,
-    -58.6725
-   ],
-   "h": [
-    [
-     "h_00055",
-     26
-    ],
-    [
-     "h_01455",
-     26.2
-    ],
-    [
-     "h_v16828211",
-     26.4
-    ],
-    [
-     "h_00641",
-     26.6
-    ]
-   ]
-  },
   "Ushuaia, Argentina": {
    "n": "Ushuaia, Argentina",
    "ll": [
@@ -5760,6 +5697,23 @@
     ]
    ]
   },
+  "Puerto Natales, Chile": {
+   "n": "Puerto Natales, Chile",
+   "ll": [
+    -51.7333,
+    -72.5167
+   ],
+   "h": [
+    [
+     "h_01583",
+     2.8
+    ],
+    [
+     "h_02239",
+     3.7
+    ]
+   ]
+  },
   "Santiago, Chile": {
    "n": "Santiago, Chile",
    "ll": [
@@ -5781,92 +5735,28 @@
     ]
    ]
   },
-  "Puerto Natales, Chile": {
-   "n": "Puerto Natales, Chile",
+  "Buenos Aires, Argentina": {
+   "n": "Buenos Aires, Argentina",
    "ll": [
-    -51.7333,
-    -72.5167
+    -34.5875,
+    -58.6725
    ],
    "h": [
     [
-     "h_01583",
-     2.8
+     "h_00055",
+     26
     ],
     [
-     "h_02239",
-     3.7
-    ]
-   ]
-  },
-  "L'Escale Marina, Mahé, Seychelles, Seychelles": {
-   "n": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "ll": [
-    -4.65,
-    55.475
-   ],
-   "h": [
-    [
-     "h_01284",
-     10.1
+     "h_01455",
+     26.2
     ],
     [
-     "h_00400",
-     15.1
+     "h_v16828211",
+     26.4
     ],
     [
-     "h_01398",
-     38.1
-    ]
-   ]
-  },
-  "Papeete, French Polynesia": {
-   "n": "Papeete, French Polynesia",
-   "ll": [
-    -17.5333,
-    -149.567
-   ],
-   "h": [
-    [
-     "h_01912",
-     5.8
-    ],
-    [
-     "h_01811",
-     25.1
-    ]
-   ]
-  },
-  "Cairns, Australia": {
-   "n": "Cairns, Australia",
-   "ll": [
-    -16.9167,
-    145.767
-   ],
-   "h": [
-    [
-     "h_v16336359",
-     1.5
-    ],
-    [
-     "h_v16298570",
-     21.7
-    ]
-   ]
-  },
-  "Helsinki, Finland": {
-   "n": "Helsinki, Finland",
-   "ll": [
-    60.1712,
-    24.9326
-   ],
-   "h": [
-    [
-     "h_00877",
-     0.9
-    ],
-    [
-     "h_v18535557",
-     1.4
+     "h_00641",
+     26.6
     ]
    ]
   },
@@ -5909,6 +5799,61 @@
     [
      "h_00878",
      19.9
+    ]
+   ]
+  },
+  "Papeete, French Polynesia": {
+   "n": "Papeete, French Polynesia",
+   "ll": [
+    -17.5333,
+    -149.567
+   ],
+   "h": [
+    [
+     "h_01912",
+     5.8
+    ],
+    [
+     "h_01811",
+     25.1
+    ]
+   ]
+  },
+  "L'Escale Marina, Mahé, Seychelles, Seychelles": {
+   "n": "L'Escale Marina, Mahé, Seychelles, Seychelles",
+   "ll": [
+    -4.65,
+    55.475
+   ],
+   "h": [
+    [
+     "h_01284",
+     10.1
+    ],
+    [
+     "h_00400",
+     15.1
+    ],
+    [
+     "h_01398",
+     38.1
+    ]
+   ]
+  },
+  "Helsinki, Finland": {
+   "n": "Helsinki, Finland",
+   "ll": [
+    60.1712,
+    24.9326
+   ],
+   "h": [
+    [
+     "h_00877",
+     0.9
+    ],
+    [
+     "h_v18535557",
+     1.4
     ]
    ]
   },
@@ -6891,6 +6836,31 @@
     ]
    ]
   },
+  "Rome, Italy": {
+   "n": "Rome, Italy",
+   "ll": [
+    41.9,
+    12.4833
+   ],
+   "h": [
+    [
+     "h_01777",
+     0.2
+    ],
+    [
+     "h_01800",
+     0.2
+    ],
+    [
+     "h_v18666267",
+     0.3
+    ],
+    [
+     "h_00463",
+     0.5
+    ]
+   ]
+  },
   "Vancouver, BC, Canada": {
    "n": "Vancouver, BC, Canada",
    "ll": [
@@ -6964,31 +6934,6 @@
     [
      "h_01106",
      31.1
-    ]
-   ]
-  },
-  "Rome, Italy": {
-   "n": "Rome, Italy",
-   "ll": [
-    41.9,
-    12.4833
-   ],
-   "h": [
-    [
-     "h_01777",
-     0.2
-    ],
-    [
-     "h_01800",
-     0.2
-    ],
-    [
-     "h_v18666267",
-     0.3
-    ],
-    [
-     "h_00463",
-     0.5
     ]
    ]
   },
@@ -7612,7 +7557,7 @@
      7.7
     ],
     [
-     "h_00801",
+     "h_00802",
      8.3
     ],
     [
@@ -7708,7 +7653,7 @@
    ],
    "h": [
     [
-     "h_00801",
+     "h_00802",
      0.4
     ],
     [
@@ -7970,14 +7915,6 @@
   }
  },
  "BYTRIP": {
-  "16845257": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845258": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16845286": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
@@ -8065,10 +8002,6 @@
   "16845410": {
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
-  },
-  "16845424": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "16845425": {
    "pre": "Quito, Ecuador",
@@ -8202,14 +8135,6 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "16847833": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
-  },
-  "16847834": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
-  },
   "16847835": {
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
@@ -8322,10 +8247,6 @@
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
   },
-  "16847959": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
-  },
   "16847960": {
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
@@ -8402,21 +8323,9 @@
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
   },
-  "16852211": {
-   "pre": "Puerto Natales, Chile",
-   "post": "Puerto Natales, Chile"
-  },
-  "16852237": {
-   "pre": "Santiago, Chile",
-   "post": "Santiago, Chile"
-  },
   "16852238": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
-  },
-  "16852269": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "16853403": {
    "pre": "Buenos Aires, Argentina",
@@ -8510,17 +8419,9 @@
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
-  "16855279": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
   "16855280": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
-  },
-  "16857873": {
-   "pre": "Lima, Peru",
-   "post": "Lima, Peru"
   },
   "16857892": {
    "pre": "Lima, Peru",
@@ -8565,14 +8466,6 @@
   "16876402": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
-  },
-  "16881245": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
-  "16895811": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
   },
   "16895812": {
    "pre": "Buenos Aires, Argentina",
@@ -8702,18 +8595,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Buenos Aires, Argentina"
   },
-  "16918984": {
-   "pre": "Cairns, Australia",
-   "post": null
-  },
-  "16918988": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
-  "16921080": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
   "16921083": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -8754,10 +8635,6 @@
    "pre": "Helsinki, Finland",
    "post": null
   },
-  "18047391": {
-   "pre": "Helsinki, Finland",
-   "post": null
-  },
   "18048757": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
@@ -8785,14 +8662,6 @@
   "18048978": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
-  },
-  "18049025": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
-  "18049041": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
   },
   "18049042": {
    "pre": "Ushuaia, Argentina",
@@ -9202,10 +9071,6 @@
    "pre": "Labuan Bajo, Flores, Indonesia",
    "post": null
   },
-  "18053222": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
   "18053223": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -9239,10 +9104,6 @@
    "post": "Ushuaia, Argentina"
   },
   "18053234": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
-  "18053235": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
@@ -12034,6 +11895,10 @@
    "pre": null,
    "post": "Lisbon, Portugal"
   },
+  "18216506": {
+   "pre": "Nice, France",
+   "post": "Rome, Italy"
+  },
   "18217419": {
    "pre": "Edinburgh, United Kingdom",
    "post": "Dublin, Ireland"
@@ -12665,10 +12530,6 @@
   "18301944": {
    "pre": "Lisbon, Portugal",
    "post": "Lisbon, Portugal"
-  },
-  "18335318": {
-   "pre": "Puerto Natales, Chile",
-   "post": "Ushuaia, Argentina"
   },
   "18335474": {
    "pre": "Puerto Natales, Chile",
@@ -13686,10 +13547,6 @@
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
   },
-  "18392668": {
-   "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
-  },
   "18392669": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
@@ -13814,10 +13671,6 @@
    "pre": null,
    "post": "Glasgow, United Kingdom"
   },
-  "18392755": {
-   "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
-  },
   "18392756": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
@@ -13855,10 +13708,6 @@
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
   },
   "18392765": {
-   "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
-  },
-  "18392768": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
   },
@@ -15086,10 +14935,6 @@
    "pre": "Papeete, French Polynesia",
    "post": "Papeete, French Polynesia"
   },
-  "18486232": {
-   "pre": "Papeete, French Polynesia",
-   "post": "Papeete, French Polynesia"
-  },
   "18486233": {
    "pre": "Papeete, French Polynesia",
    "post": "Papeete, French Polynesia"
@@ -15866,7 +15711,7 @@
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
   },
-  "18492317": {
+  "18492318": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
   },
@@ -20490,10 +20335,6 @@
    "pre": "Papeete, French Polynesia",
    "post": "Papeete, French Polynesia"
   },
-  "18620971": {
-   "pre": "Benoa (Bali), Indonesia",
-   "post": null
-  },
   "18620972": {
    "pre": null,
    "post": "Lautoka, Fiji"
@@ -22758,6 +22599,14 @@
    "pre": "Reykjavík, Iceland",
    "post": null
   },
+  "18666557": {
+   "pre": "Reykjavík, Iceland",
+   "post": "Reykjavík, Iceland"
+  },
+  "18666558": {
+   "pre": "Reykjavík, Iceland",
+   "post": "Reykjavík, Iceland"
+  },
   "18666559": {
    "pre": "Reykjavík, Iceland",
    "post": "Reykjavík, Iceland"
@@ -22892,6 +22741,10 @@
   },
   "18666595": {
    "pre": "Reykjavík, Iceland",
+   "post": "Reykjavík, Iceland"
+  },
+  "18666596": {
+   "pre": null,
    "post": "Reykjavík, Iceland"
   },
   "18666597": {
@@ -23365,6 +23218,18 @@
   "18753597": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
+  },
+  "18753762": {
+   "pre": "Belfast, Ireland",
+   "post": "Reykjavík, Iceland"
+  },
+  "18753771": {
+   "pre": "Lisbon, Portugal",
+   "post": null
+  },
+  "18753772": {
+   "pre": "Livorno, Italy",
+   "post": "Venice, Italy"
   }
  }
 }
