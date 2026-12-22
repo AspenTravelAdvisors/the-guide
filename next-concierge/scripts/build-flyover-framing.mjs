@@ -22,8 +22,9 @@
  * is done, and from then on re-surveys the oldest few each week.
  *
  *   node scripts/build-flyover-framing.mjs [--limit 300] [--ids h_1,h_2]
- *        [--stale-days 180] [--dry]
- *   OVERPASS_URL=… overrides the server (a mirror, or a fixture in testing).
+ *        [--stale-days 180] [--minutes 75] [--dry]
+ *   OVERPASS_URL=… overrides the servers, comma-separated (mirrors, or a
+ *   fixture in testing).
  *
  * The geometry is the app's own (lib/atlas/surroundings-core.ts and
  * lib/atlas/framing.ts), imported directly — Node strips their types, and the
@@ -68,7 +69,16 @@ const LIMIT = Number(arg("limit", 300));
 const STALE_DAYS = Number(arg("stale-days", 180));
 const ONLY = arg("ids", "") ? new Set(arg("ids", "").split(",").map((s) => s.trim())) : null;
 const DRY = args.includes("--dry");
-const OVERPASS_URL = process.env.OVERPASS_URL || core.OVERPASS_URL;
+/** Stop starting new hotels after this long, so the run ends by itself and its work is saved. */
+const MINUTES = Number(arg("minutes", 0));
+/**
+ * The main server and a public mirror of the same data. The main one is often
+ * overloaded for days (504s, 502s, or no answer at all); whichever answered
+ * last is asked first.
+ */
+const OVERPASS_URLS = process.env.OVERPASS_URL
+  ? process.env.OVERPASS_URL.split(",")
+  : [core.OVERPASS_URL, "https://overpass.private.coffee/api/interpreter"];
 /** Overpass asks for no more than about one request a second from one client. */
 const OVERPASS_GAP_MS = Number(process.env.OVERPASS_GAP_MS ?? 1500);
 /** Give up on the run (not the hotel) after this many refusals in a row. */
@@ -170,7 +180,7 @@ async function footprints(lat, lng) {
     if (wait > 0) await sleep(wait);
     lastOverpass = Date.now();
     try {
-      const res = await fetch(OVERPASS_URL, {
+      const res = await fetch(OVERPASS_URLS[0], {
         method: "POST",
         headers: {
           "Content-Type": "application/x-www-form-urlencoded",
@@ -179,12 +189,19 @@ async function footprints(lat, lng) {
         body: new URLSearchParams({ data: core.overpassQuery(lat, lng) }),
         signal: AbortSignal.timeout(40000),
       });
-      if (res.ok) return (await res.json()).elements ?? [];
-      // 429 / 504: the server is busy, not the query wrong — back off and retry.
-      if (res.status !== 429 && res.status < 500) return null;
+      if (res.ok) {
+        const json = await res.json();
+        // A query that ran out of time answers 200 with a remark and part of
+        // the buildings, or none. Stored, that would read as open ground.
+        if (!json.remark) return json.elements ?? [];
+      }
+      // 400 is our query, which no other server will like better.
+      if (res.status === 400) return null;
     } catch {
-      /* network or timeout: retried */
+      /* network, timeout, or an error page sent as 200: retried */
     }
+    // Busy or broken: the next attempt goes to the other server.
+    OVERPASS_URLS.push(OVERPASS_URLS.shift());
   }
   return null;
 }
@@ -249,8 +266,13 @@ console.log(
 );
 
 const today = new Date().toISOString().slice(0, 10);
+const started = Date.now();
 let done = 0, failed = 0, strikes = 0, steep = 0;
 for (const h of due) {
+  if (MINUTES && Date.now() - started > MINUTES * 60000) {
+    console.log(`  ${MINUTES} minutes are up; stopping here. The next run carries on.`);
+    break;
+  }
   const s = await survey(h);
   if (!s) {
     failed++;
