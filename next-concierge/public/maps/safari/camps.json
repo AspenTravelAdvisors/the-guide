@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 243,
-  "journeysTotal": 490,
+  "journeysWithCamps": 242,
+  "journeysTotal": 489,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -1535,20 +1535,6 @@
     "stop": "San Pedro de Atacama",
     "day": 1,
     "km": 9.4
-   }
-  ],
-  "18092022": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 4,
-    "km": 18.1
-   },
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 10,
-    "km": 19.6
    }
   ],
   "18100045": [

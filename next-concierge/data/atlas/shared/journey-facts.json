@@ -4,8 +4,8 @@
   "unit": "One row per ITINERARY, not per departure — the same grouping lib/seo/journeys.js serves pages from (lib/seo/journey-key.mjs).",
   "generator": "scripts/build-journey-facts.mjs",
   "note": "Generated and committed, not fetched. A supplier change lands as a reviewable diff, the same discipline the feeds themselves follow.",
-  "itineraries": 2410,
-  "departures": 6192
+  "itineraries": 2409,
+  "departures": 6191
  },
  "rows": [
  {"c":"cruise","s":"aqua-expeditions-north-raja-ampat","t":"North Raja Ampat","o":"Aqua Expeditions","co":[],"r":["Asia & Mekong"],"v":["Aqua Blu"],"d":7,"n":20,"w":false,"od":false,"p":true},
@@ -2093,7 +2093,6 @@
  {"c":"safari","s":"andbeyond-full-day-v-and-a-waterfront-sea-kayaking-and-table-mountain-adventure","t":"Full Day V&A  Waterfront Sea kayaking and Table Mountain adventure","o":"andBeyond","co":[],"r":["SOUTHERN"],"v":[],"d":8,"n":1,"w":false,"od":true,"p":true},
  {"c":"safari","s":"andbeyond-rhino-conservation-experience-at-phinda","t":"Rhino conservation experience at Phinda","o":"andBeyond","co":["South Africa"],"r":["SOUTHERN"],"v":[],"d":4,"n":1,"w":false,"od":true,"p":true},
  {"c":"safari","s":"andbeyond-grand-south-africa-safari","t":"Grand South Africa Safari","o":"andBeyond","co":["South Africa"],"r":["SOUTHERN"],"v":[],"d":9,"n":1,"w":false,"od":true,"p":true},
- {"c":"safari","s":"african-travel-the-great-migration-an-ultimate-safari","t":"The Great Migration - An Ultimate Safari","o":"African Travel","co":["Kenya"],"r":["EASTAFRICA"],"v":[],"d":11,"n":1,"w":false,"od":true,"p":true},
  {"c":"safari","s":"ker-and-downey-thailand-romance","t":"Thailand Romance","o":"Ker & Downey","co":["Thailand"],"r":[],"v":[],"d":12,"n":1,"w":false,"od":true,"p":false},
  {"c":"safari","s":"ker-and-downey-cambodian-chic","t":"Cambodian Chic","o":"Ker & Downey","co":["Cambodia"],"r":[],"v":[],"d":11,"n":1,"w":false,"od":true,"p":false},
  {"c":"safari","s":"ker-and-downey-indonesia-island-hopping","t":"Indonesia Island Hopping","o":"Ker & Downey","co":["Indonesia"],"r":["BORNEO"],"v":[],"d":11,"n":1,"w":false,"od":true,"p":false},

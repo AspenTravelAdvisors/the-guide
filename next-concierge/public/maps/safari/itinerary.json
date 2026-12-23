@@ -4835,40 +4835,6 @@
     ]
    }
   ],
-  "18092022": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   }
-  ],
   "18099832": [
    {
     "n": "Bangkok Noi",
@@ -44733,64 +44699,6 @@
     }
    ],
    "route": "18479807"
-  },
-  {
-   "id": "18092022",
-   "n": "The Great Migration - An Ultimate Safari",
-   "b": "africantravel",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18092022/thegreatmigrationanultimatesafari",
-   "days": 11,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_17.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Ngorongoro, Tanzania",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures: 09 Jan 2027 - 19 Nov 2027",
-   "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
-   "included": [],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 4,
-     "n": "Masai Mara National Reserve"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    },
-    {
-     "d": 10,
-     "n": "Ngorongoro"
-    }
-   ],
-   "route": "18092022"
   },
   {
    "id": "18649295",
