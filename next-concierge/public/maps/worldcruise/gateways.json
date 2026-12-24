@@ -5,8 +5,8 @@
   "atlas": "worldcruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 360,
-  "journeysWithStays": 356,
+  "journeysTotal": 365,
+  "journeysWithStays": 361,
   "journeysWithHouse": 0,
   "gateways": 57,
   "hotels": 187,
@@ -481,7 +481,7 @@
     25.8988,
     -80.1233
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_0.webp",
    "rooms": 113,
    "perks": [
     "Daily breakfast",
@@ -2576,7 +2576,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01477": {
    "n": "Palazzo Venart Luxury Hotel",
@@ -2899,7 +2899,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00738": {
    "n": "Grand Hotel Miramare",
@@ -3003,8 +3003,8 @@
    "city": "Amsterdam",
    "country": "Netherlands",
    "ll": [
-    52.373,
-    4.88338
+    52.3727,
+    4.88388
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15409263_2_0.webp",
    "rooms": 223,
@@ -4859,10 +4859,6 @@
    "pre": "Los Angeles, CA, United States",
    "post": "Copenhagen, Denmark"
   },
-  "16895828": {
-   "pre": "New York City, NY, United States",
-   "post": "Southampton, United Kingdom"
-  },
   "16895882": {
    "pre": "Hamburg, Germany",
    "post": "Hamburg, Germany"
@@ -4906,6 +4902,14 @@
   "16922513": {
    "pre": "Sydney, Australia",
    "post": "Tokyo, Japan"
+  },
+  "16931844": {
+   "pre": "Sydney, Australia",
+   "post": "Vancouver, BC, Canada"
+  },
+  "16931845": {
+   "pre": "Sydney, Australia",
+   "post": "Vancouver, BC, Canada"
   },
   "17900073": {
    "pre": "Los Angeles, CA, United States",
@@ -5134,6 +5138,18 @@
   "18144462": {
    "pre": "Buenos Aires, Argentina",
    "post": null
+  },
+  "18150581": {
+   "pre": "Vancouver, BC, Canada",
+   "post": "Sydney, Australia"
+  },
+  "18150582": {
+   "pre": "Vancouver, BC, Canada",
+   "post": "Sydney, Australia"
+  },
+  "18150583": {
+   "pre": "Sydney, Australia",
+   "post": "Vancouver, BC, Canada"
   },
   "18150772": {
    "pre": "Fort Lauderdale, FL, United States",
@@ -6270,6 +6286,10 @@
   "18753762": {
    "pre": "Belfast, Ireland",
    "post": "Reykjavík, Iceland"
+  },
+  "18755888": {
+   "pre": "San Diego, CA, United States",
+   "post": "Sydney, Australia"
   }
  }
 }

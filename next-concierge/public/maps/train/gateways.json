@@ -5,11 +5,11 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 96,
-  "journeysWithStays": 93,
-  "journeysWithHouse": 35,
-  "gateways": 42,
-  "hotels": 145,
+  "journeysTotal": 93,
+  "journeysWithStays": 90,
+  "journeysWithHouse": 34,
+  "gateways": 41,
+  "hotels": 142,
   "houses": [
    "Belmond",
    "Orient Express"
@@ -797,63 +797,6 @@
    ],
    "promo": 1
   },
-  "h_00211": {
-   "n": "Bellevue Palace",
-   "house": "Michel Reybier Hospitality",
-   "aff": null,
-   "city": "Bern",
-   "country": "Switzerland",
-   "ll": [
-    46.9467,
-    7.44699
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4338_2_0.webp",
-   "rooms": 126,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00908": {
-   "n": "Hotel Schweizerhof Bern & Spa",
-   "house": "Burgenstock Collection",
-   "aff": null,
-   "city": "Bern",
-   "country": "Switzerland",
-   "ll": [
-    46.9488,
-    7.44093
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16122884_2_0.webp",
-   "rooms": 99,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_02353": {
-   "n": "VICTORIA-JUNGFRAU Grand Hotel & Spa",
-   "house": "Michel Reybier Hospitality",
-   "aff": null,
-   "city": "Interlaken",
-   "country": "Switzerland",
-   "ll": [
-    46.6867,
-    7.85714
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4440_2_0.webp",
-   "rooms": 216,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_02451": {
    "n": "Waldorf Astoria London – Admiralty Arch- A Virtuoso Preview Property",
    "house": "Hilton Luxury Brands",
@@ -1139,8 +1082,8 @@
    ],
    "promo": 0
   },
-  "h_01725": {
-   "n": "Sensei Lana'i, A Four Seasons Resort",
+  "h_v6164183": {
+   "n": "Four Seasons Resort Lanaʻi at Ko’ele",
    "house": "Four Seasons Hotels and Resorts",
    "aff": "Four Seasons",
    "city": "Lanai City",
@@ -1156,7 +1099,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00679": {
    "n": "Four Seasons Resort Lana'i",
@@ -3056,27 +2999,6 @@
     ]
    ]
   },
-  "Berne": {
-   "n": "Berne",
-   "ll": [
-    46.9167,
-    7.4667
-   ],
-   "h": [
-    [
-     "h_00211",
-     3.7
-    ],
-    [
-     "h_00908",
-     4.1
-    ],
-    [
-     "h_02353",
-     39.2
-    ]
-   ]
-  },
   "London": {
    "n": "London",
    "ll": [
@@ -3181,7 +3103,7 @@
    ],
    "h": [
     [
-     "h_01725",
+     "h_v6164183",
      6.8
     ],
     [
@@ -3206,7 +3128,7 @@
      1.2
     ],
     [
-     "h_01725",
+     "h_v6164183",
      32
     ],
     [
@@ -3827,10 +3749,6 @@
    "pre": "Vancouver",
    "post": "Calgary"
   },
-  "16883754": {
-   "pre": "Berne",
-   "post": "Zurich"
-  },
   "16907895": {
    "pre": "Toronto",
    "post": "Quebec"
@@ -3936,10 +3854,6 @@
    "pre": "Cuzco",
    "post": null,
    "house": "Belmond"
-  },
-  "18403316": {
-   "pre": "Zurich",
-   "post": "Zurich"
   },
   "18479805": {
    "pre": "Zurich",
@@ -4072,11 +3986,6 @@
   "18536054": {
    "pre": "Edinburgh",
    "post": "Edinburgh",
-   "house": "Belmond"
-  },
-  "18536079": {
-   "pre": "Singapore",
-   "post": "Singapore",
    "house": "Belmond"
   },
   "18536082": {

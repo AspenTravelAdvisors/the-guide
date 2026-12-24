@@ -5,8 +5,8 @@
   "atlas": "jet",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 132,
-  "journeysWithStays": 129,
+  "journeysTotal": 131,
+  "journeysWithStays": 128,
   "journeysWithHouse": 22,
   "gateways": 94,
   "hotels": 314,
@@ -800,7 +800,7 @@
     16.3697
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16568516_2_0.webp",
-   "rooms": 100,
+   "rooms": 101,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -2205,7 +2205,7 @@
     25.8988,
     -80.1233
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_0.webp",
    "rooms": 113,
    "perks": [
     "Daily breakfast",
@@ -2376,7 +2376,7 @@
     38.8834,
     -77.0304
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4095_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4095_2_3.webp",
    "rooms": 373,
    "perks": [
     "Daily breakfast",
@@ -5551,7 +5551,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01376": {
    "n": "Nekajui, a Ritz-Carlton Reserve",
@@ -8623,10 +8623,6 @@
   "18630979": {
    "pre": "Edinburgh, Scotland",
    "post": "Monte-Carlo"
-  },
-  "18631009": {
-   "pre": null,
-   "post": "Nairobi"
   },
   "18633469": {
    "pre": "Miami",

@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-22T20:32:05.640Z",
+  "generated": "2026-12-24T09:03:54.317Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2108,
@@ -7855,18 +7855,6 @@
    "localName": "Selman Marrakech",
    "virtuosoName": "Selman Marrakech"
   },
-  "h_01725": {
-   "vid": "6164183",
-   "how": "name+country",
-   "localName": "Sensei Lana'i, A Four Seasons Resort",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort"
-  },
-  "h_01726": {
-   "vid": "6164183",
-   "how": "name+country",
-   "localName": "Sensei Lana'i, a Four Seasons Resort",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort"
-  },
   "h_01727": {
    "vid": "16320121",
    "how": "name+country",
@@ -8033,7 +8021,7 @@
    "vid": "6163817",
    "how": "name+country",
    "localName": "Sina Brufani",
-   "virtuosoName": "Sina Brufani"
+   "virtuosoName": "Sina Brufani, Autograph Collection"
   },
   "h_01775": {
    "vid": "16395462",
@@ -12451,6 +12439,18 @@
    "localName": "Saxon Hotel",
    "virtuosoName": "Saxon Hotel, Villas & Spa"
   },
+  "h_01725": {
+   "vid": "6164399",
+   "how": "duplicate-of:h_00679",
+   "localName": "Sensei Lana'i, A Four Seasons Resort",
+   "virtuosoName": "Four Seasons Resort Lana'i"
+  },
+  "h_01726": {
+   "vid": "6164399",
+   "how": "duplicate-of:h_00679",
+   "localName": "Sensei Lana'i, a Four Seasons Resort",
+   "virtuosoName": "Four Seasons Resort Lana'i"
+  },
   "h_01734": {
    "vid": "11155193",
    "how": "duplicate-of:h_01735",
@@ -15541,6 +15541,26 @@
    "confident": true
   },
   {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "localIds": [
+    "h_00679",
+    "h_01725",
+    "h_01726"
+   ],
+   "localNames": [
+    "Four Seasons Resort Lana'i",
+    "Sensei Lana'i, A Four Seasons Resort",
+    "Sensei Lana'i, a Four Seasons Resort"
+   ],
+   "how": [
+    "name+country",
+    "duplicate-of:h_00679",
+    "duplicate-of:h_00679"
+   ],
+   "confident": true
+  },
+  {
    "vid": "6164433",
    "virtuosoName": "Four Seasons Resort Peninsula Papagayo, Costa Rica",
    "localIds": [
@@ -18249,23 +18269,6 @@
     "name+country",
     "name+country",
     "duplicate-of:h_01722"
-   ],
-   "confident": true
-  },
-  {
-   "vid": "6164183",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort",
-   "localIds": [
-    "h_01725",
-    "h_01726"
-   ],
-   "localNames": [
-    "Sensei Lana'i, A Four Seasons Resort",
-    "Sensei Lana'i, a Four Seasons Resort"
-   ],
-   "how": [
-    "name+country",
-    "name+country"
    ],
    "confident": true
   },
@@ -22167,6 +22170,30 @@
    "ourMetresFromSupplier": 2.4377535635702783,
    "twinMetresFromSupplier": 2.4377535635702783,
    "note": "both our records carry the same coordinate"
+  },
+  {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "keep": "h_00679",
+   "drop": "h_01725",
+   "keepName": "Four Seasons Resort Lana'i",
+   "dropName": "Sensei Lana'i, A Four Seasons Resort",
+   "score": 0.86,
+   "ourMetresFromSupplier": 10653.270647511892,
+   "twinMetresFromSupplier": 120.81574044408195,
+   "note": "our coordinate for the dropped record was wrong"
+  },
+  {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "keep": "h_00679",
+   "drop": "h_01726",
+   "keepName": "Four Seasons Resort Lana'i",
+   "dropName": "Sensei Lana'i, a Four Seasons Resort",
+   "score": 0.86,
+   "ourMetresFromSupplier": 10653.270647511892,
+   "twinMetresFromSupplier": 120.81574044408195,
+   "note": "our coordinate for the dropped record was wrong"
   },
   {
    "vid": "11155193",
@@ -26502,6 +26529,12 @@
    "name": "FORESTIS",
    "city": "Brixen",
    "country": "Italy"
+  },
+  {
+   "vid": "6164183",
+   "name": "Four Seasons Resort Lanaʻi at Ko’ele",
+   "city": "Lanai City",
+   "country": "United States"
   },
   {
    "vid": "6164132",

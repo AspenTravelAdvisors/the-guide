@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 242,
-  "journeysTotal": 489,
+  "journeysWithCamps": 239,
+  "journeysTotal": 484,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -1575,20 +1575,6 @@
     "km": 18.1
    }
   ],
-  "18230568": [
-   {
-    "id": "h_02374",
-    "stop": "Victoria Falls",
-    "day": 9,
-    "km": 3.4
-   },
-   {
-    "id": "h_01349",
-    "stop": "Victoria Falls",
-    "day": 9,
-    "km": 22.4
-   }
-  ],
   "18230586": [
    {
     "id": "h_01207",
@@ -1616,26 +1602,6 @@
     "id": "h_01782",
     "stop": "Volcanoes National Park",
     "day": 6,
-    "km": 16.2
-   }
-  ],
-  "18291372": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 3,
-    "km": 19.6
-   },
-   {
-    "id": "h_01417",
-    "stop": "Volcanoes National Park",
-    "day": 11,
-    "km": 16.2
-   },
-   {
-    "id": "h_01782",
-    "stop": "Volcanoes National Park",
-    "day": 11,
     "km": 16.2
    }
   ],
@@ -1860,14 +1826,6 @@
     "id": "h_01778",
     "stop": "Serengeti National Park",
     "day": 8,
-    "km": 23.9
-   }
-  ],
-  "18360363": [
-   {
-    "id": "h_01778",
-    "stop": "Serengeti National Park",
-    "day": 7,
     "km": 23.9
    }
   ],
@@ -2559,26 +2517,6 @@
     "km": 19.9
    }
   ],
-  "18574257": [
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
-    "day": 6,
-    "km": 19.9
-   },
-   {
-    "id": "h_02374",
-    "stop": "Victoria Falls",
-    "day": 9,
-    "km": 3.4
-   },
-   {
-    "id": "h_01349",
-    "stop": "Victoria Falls",
-    "day": 9,
-    "km": 22.4
-   }
-  ],
   "18574380": [
    {
     "id": "h_01207",
@@ -2817,14 +2755,6 @@
     "stop": "Serengeti National Park",
     "day": 7,
     "km": 23.9
-   }
-  ],
-  "18587619": [
-   {
-    "id": "h_01729",
-    "stop": "Shamwari Private Reserve",
-    "day": 6,
-    "km": 0.2
    }
   ],
   "18587863": [
@@ -3505,14 +3435,6 @@
     "km": 19.9
    }
   ],
-  "18631143": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 5,
-    "km": 19.6
-   }
-  ],
   "18631144": [
    {
     "id": "h_01207",
@@ -3995,6 +3917,48 @@
     "stop": "Volcanoes National Park",
     "day": 9,
     "km": 16.2
+   }
+  ],
+  "18756481": [
+   {
+    "id": "h_02374",
+    "stop": "Victoria Falls",
+    "day": 8,
+    "km": 3.4
+   },
+   {
+    "id": "h_01349",
+    "stop": "Victoria Falls",
+    "day": 8,
+    "km": 22.4
+   }
+  ],
+  "18756558": [
+   {
+    "id": "h_01729",
+    "stop": "Shamwari Private Reserve",
+    "day": 6,
+    "km": 0.2
+   }
+  ],
+  "18756711": [
+   {
+    "id": "h_02484",
+    "stop": "Okavango Delta",
+    "day": 6,
+    "km": 19.9
+   },
+   {
+    "id": "h_02374",
+    "stop": "Victoria Falls",
+    "day": 9,
+    "km": 3.4
+   },
+   {
+    "id": "h_01349",
+    "stop": "Victoria Falls",
+    "day": 9,
+    "km": 22.4
    }
   ]
  }

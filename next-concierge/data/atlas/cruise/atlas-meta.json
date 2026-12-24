@@ -101,7 +101,7 @@
     66,
     12
    ],
-   "count": 92
+   "count": 93
   },
   "Amazon & South America": {
    "name": "Amazon & South America",
@@ -117,7 +117,7 @@
     9,
     -80
    ],
-   "count": 76
+   "count": 75
   },
   "Alaska & Yukon": {
    "name": "Alaska & Yukon",
@@ -133,7 +133,7 @@
     78.5,
     16
    ],
-   "count": 482
+   "count": 497
   },
   "Antarctica": {
    "name": "Antarctica",
@@ -149,7 +149,7 @@
     16,
     -66
    ],
-   "count": 67
+   "count": 66
   },
   "Galápagos": {
    "name": "Galápagos",
@@ -157,7 +157,7 @@
     -0.7,
     -90.5
    ],
-   "count": 1441
+   "count": 1535
   },
   "Mediterranean": {
    "name": "Mediterranean",
@@ -181,7 +181,7 @@
     58,
     -3
    ],
-   "count": 152
+   "count": 153
   },
   "Asia & Mekong": {
    "name": "Asia & Mekong",
@@ -189,7 +189,7 @@
     14,
     105
    ],
-   "count": 196
+   "count": 257
   },
   "Atlantic Islands": {
    "name": "Atlantic Islands",
@@ -205,7 +205,7 @@
     48,
     -65
    ],
-   "count": 29
+   "count": 30
   },
   "Baja California": {
    "name": "Baja California",
@@ -221,7 +221,7 @@
     -12,
     45
    ],
-   "count": 86
+   "count": 95
   },
   "US Rivers & Coast": {
    "name": "US Rivers & Coast",

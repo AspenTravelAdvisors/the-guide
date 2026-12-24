@@ -20,101 +20,6 @@
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
-  "h_02021": {
-   "n": "Mandarin Oriental The Landmark, Hong Kong",
-   "house": "Mandarin Oriental",
-   "aff": null,
-   "city": "Hong Kong",
-   "country": "China",
-   "ll": [
-    22.2805,
-    114.158
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3769_2_0.webp",
-   "rooms": 109,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01270": {
-   "n": "Mandarin Oriental, Hong Kong",
-   "house": "Mandarin Oriental",
-   "aff": null,
-   "city": "Hong Kong",
-   "country": "China",
-   "ll": [
-    22.2819,
-    114.159
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4470_2_0.webp",
-   "rooms": 419,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16249513": {
-   "n": "The Murray, Hong Kong, a Niccolo Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Hong Kong",
-   "country": "China",
-   "ll": [
-    22.2781,
-    114.16
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16249505_2_0.webp",
-   "rooms": 336,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01008": {
-   "n": "Island Shangri-La, Hong Kong",
-   "house": "Shangri-La Group",
-   "aff": null,
-   "city": "Hong Kong",
-   "country": "China",
-   "ll": [
-    22.2771,
-    114.164
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4339_2_0.webp",
-   "rooms": 544,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_02181": {
-   "n": "The Ritz-Carlton, Hong Kong",
-   "house": "Luxury Group at Marriott International",
-   "aff": "Ritz-Carlton",
-   "city": "Hong Kong",
-   "country": "China",
-   "ll": [
-    22.3028,
-    114.165
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/6769318_2_5.webp",
-   "rooms": 312,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_01117": {
    "n": "La Samanna, A Belmond Hotel, St Martin",
    "house": "Belmond",
@@ -296,7 +201,7 @@
     25.8988,
     -80.1233
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_0.webp",
    "rooms": 113,
    "perks": [
     "Daily breakfast",
@@ -525,6 +430,101 @@
    "perks": [
     "Daily breakfast",
     "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_02021": {
+   "n": "Mandarin Oriental The Landmark, Hong Kong",
+   "house": "Mandarin Oriental",
+   "aff": null,
+   "city": "Hong Kong",
+   "country": "China",
+   "ll": [
+    22.2805,
+    114.158
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3769_2_0.webp",
+   "rooms": 109,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01270": {
+   "n": "Mandarin Oriental, Hong Kong",
+   "house": "Mandarin Oriental",
+   "aff": null,
+   "city": "Hong Kong",
+   "country": "China",
+   "ll": [
+    22.2819,
+    114.159
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4470_2_0.webp",
+   "rooms": 419,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v16249513": {
+   "n": "The Murray, Hong Kong, a Niccolo Hotel",
+   "house": null,
+   "aff": null,
+   "city": "Hong Kong",
+   "country": "China",
+   "ll": [
+    22.2781,
+    114.16
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16249505_2_0.webp",
+   "rooms": 336,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01008": {
+   "n": "Island Shangri-La, Hong Kong",
+   "house": "Shangri-La Group",
+   "aff": null,
+   "city": "Hong Kong",
+   "country": "China",
+   "ll": [
+    22.2771,
+    114.164
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4339_2_0.webp",
+   "rooms": 544,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_02181": {
+   "n": "The Ritz-Carlton, Hong Kong",
+   "house": "Luxury Group at Marriott International",
+   "aff": "Ritz-Carlton",
+   "city": "Hong Kong",
+   "country": "China",
+   "ll": [
+    22.3028,
+    114.165
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/6769318_2_5.webp",
+   "rooms": 312,
+   "perks": [
+    "Daily breakfast",
+    "$200 credit",
     "Room upgrade"
    ],
    "promo": 1
@@ -2247,7 +2247,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01477": {
    "n": "Palazzo Venart Luxury Hotel",
@@ -3505,35 +3505,6 @@
   }
  },
  "GATES": {
-  "Hong Kong, China": {
-   "n": "Hong Kong, China",
-   "ll": [
-    22.284,
-    114.15
-   ],
-   "h": [
-    [
-     "h_02021",
-     0.9
-    ],
-    [
-     "h_01270",
-     1
-    ],
-    [
-     "h_v16249513",
-     1.2
-    ],
-    [
-     "h_01008",
-     1.6
-    ],
-    [
-     "h_02181",
-     2.6
-    ]
-   ]
-  },
   "Marigot, Saint Martin": {
    "n": "Marigot, Saint Martin",
    "ll": [
@@ -3689,6 +3660,35 @@
     [
      "h_01811",
      25.1
+    ]
+   ]
+  },
+  "Hong Kong, China": {
+   "n": "Hong Kong, China",
+   "ll": [
+    22.284,
+    114.15
+   ],
+   "h": [
+    [
+     "h_02021",
+     0.9
+    ],
+    [
+     "h_01270",
+     1
+    ],
+    [
+     "h_v16249513",
+     1.2
+    ],
+    [
+     "h_01008",
+     1.6
+    ],
+    [
+     "h_02181",
+     2.6
     ]
    ]
   },
@@ -4911,11 +4911,6 @@
   "18121008": {
    "pre": "Tokyo, Japan",
    "post": "Tokyo, Japan",
-   "house": "Ritz-Carlton"
-  },
-  "18121087": {
-   "pre": null,
-   "post": "Hong Kong, China",
    "house": "Ritz-Carlton"
   },
   "18121088": {
@@ -6392,6 +6387,11 @@
    "pre": "Nice, France",
    "post": "Civitavecchia, Italy",
    "house": "Ritz-Carlton"
+  },
+  "18550306": {
+   "pre": "Marseille, France",
+   "post": "Marseille, France",
+   "house": "Orient Express"
   },
   "18550307": {
    "pre": "Marigot, Saint Martin",

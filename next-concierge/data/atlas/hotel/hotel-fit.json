@@ -84568,67 +84568,6 @@
    "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
   }
  },
- "h_01725": {
-  "bestFit": "Celebration / milestone",
-  "intentTags": [
-   "Celebration / milestone"
-  ],
-  "serviceStyle": "Formal / discreet",
-  "confidence": "Low",
-  "overallFitScore": 65.4,
-  "matchScores": {
-   "honeymoon": 62.4,
-   "family": 70.8,
-   "celebration": 62.4,
-   "business": 72.6,
-   "active": 64,
-   "uhnw": 67.4,
-   "simpleVip": 72.6
-  },
-  "criteriaScores": {
-   "guestIntent": 3.25,
-   "serviceStyleFit": 3.2,
-   "locationQuality": 3.4,
-   "roomSuiteReality": 3.4,
-   "valueWithinLuxury": 4.5,
-   "partnerStrength": 3.8,
-   "foodAndBeverage": 3,
-   "wellnessRecovery": 3,
-   "privacyExclusivity": 3.2,
-   "sceneFit": 3,
-   "familyMultigen": 3.2,
-   "accessibilityEase": 3.2,
-   "seasonalityRiskFit": 3.2,
-   "operationalReliability": 3.25,
-   "designSenseOfPlace": 3,
-   "destinationSpecificFit": 3.4,
-   "guestPersonalityFit": 3,
-   "budgetPsychologyFit": 3.6
-  },
-  "evaluationNotes": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "criteriaFound": "Virtuoso:broad preferred benefits: breakfast, credit, upgrade when available",
-  "sourceFlags": "CSV partner benefits; web-calibrated program criteria",
-  "nearbyRank": 2,
-  "nearbyHotelCount": 2,
-  "description": "Sensei Lana'i, A Four Seasons Resort: a resort address in Lanai City, Hawaii for guests who want the setting to do some of the planning; a resort rhythm; enough polish for the first bottle.",
-  "searchKeywords": [
-   "Sensei Lana'i",
-   "A Four Seasons Resort",
-   "A Four Seasons Resort Lanai City",
-   "A Four Seasons Resort luxury hotel",
-   "best luxury hotels in Lanai City"
-  ],
-  "forbesRating": null,
-  "forbesRatingYear": 2026,
-  "aaaDiamondRating": null,
-  "aaaDiamondYear": 2026,
-  "aaaFirstDiamondYear": null,
-  "ratingBadges": [],
-  "ratingsSource": {
-   "forbes": "Forbes Travel Guide 2026 Star Award Winners page; row payload unavailable in local source extraction",
-   "aaa": "AAA Four/Five Diamond Hotels 2026 PDFs"
-  }
- },
  "h_01680": {
   "bestFit": "Expedition / active luxury",
   "intentTags": [

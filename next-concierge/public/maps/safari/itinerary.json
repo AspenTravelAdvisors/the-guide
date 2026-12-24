@@ -5295,32 +5295,6 @@
     ]
    }
   ],
-  "18230568": [
-   {
-    "n": "Cape Town",
-    "r": "SOUTHERN",
-    "ll": [
-     -33.9167,
-     18.4167
-    ]
-   },
-   {
-    "n": "Kruger National Park",
-    "r": "SOUTHERN",
-    "ll": [
-     -23.95,
-     31.175
-    ]
-   },
-   {
-    "n": "Victoria Falls",
-    "r": "ZAMBEZI",
-    "ll": [
-     -17.9244,
-     25.8566
-    ]
-   }
-  ],
   "18230586": [
    {
     "n": "Nairobi",
@@ -5460,56 +5434,6 @@
     "ll": [
      40.2,
      -8.4167
-    ]
-   }
-  ],
-  "18291372": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Kigali",
-    "r": "GREATAPES",
-    "ll": [
-     -1.9536,
-     30.0606
-    ]
-   },
-   {
-    "n": "Volcanoes National Park",
-    "r": "GREATAPES",
-    "ll": [
-     -1.5196,
-     29.4497
     ]
    }
   ],
@@ -7535,56 +7459,6 @@
     ]
    }
   ],
-  "18360363": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Amboseli National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.6414,
-     37.2481
-    ]
-   },
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Ngorongoro Crater",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.2089,
-     35.4628
-    ]
-   },
-   {
-    "n": "Serengeti National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3328,
-     34.5667
-    ]
-   },
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   }
-  ],
   "18360991": [
    {
     "n": "Johannesburg",
@@ -8032,24 +7906,6 @@
     "ll": [
      42.975,
      144.375
-    ]
-   }
-  ],
-  "18363904": [
-   {
-    "n": "Entebbe",
-    "r": "GREATAPES",
-    "ll": [
-     0.0644,
-     32.4469
-    ]
-   },
-   {
-    "n": "Bwindi Impenetrable National Park",
-    "r": "GREATAPES",
-    "ll": [
-     -1.05,
-     29.7167
     ]
    }
   ],
@@ -11083,32 +10939,6 @@
     ]
    }
   ],
-  "18561532": [
-   {
-    "n": "Johannesburg",
-    "r": "SOUTHERN",
-    "ll": [
-     -26.2,
-     28.0833
-    ]
-   },
-   {
-    "n": "Kruger National Park",
-    "r": "SOUTHERN",
-    "ll": [
-     -23.95,
-     31.175
-    ]
-   },
-   {
-    "n": "Cape Town",
-    "r": "SOUTHERN",
-    "ll": [
-     -33.9167,
-     18.4167
-    ]
-   }
-  ],
   "18565358": [
    {
     "n": "Linyanti",
@@ -11206,32 +11036,6 @@
    }
   ],
   "18572669": [
-   {
-    "n": "Windhoek",
-    "r": "OKAVANGO",
-    "ll": [
-     -22.57,
-     17.0836
-    ]
-   },
-   {
-    "n": "Sossusvlei",
-    "r": "OKAVANGO",
-    "ll": [
-     -24.7411,
-     15.2877
-    ]
-   },
-   {
-    "n": "Damaraland",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.5389,
-     13.4519
-    ]
-   }
-  ],
-  "18572719": [
    {
     "n": "Windhoek",
     "r": "OKAVANGO",
@@ -11408,24 +11212,6 @@
     "ll": [
      -19.25,
      22.75
-    ]
-   }
-  ],
-  "18574257": [
-   {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.25,
-     22.75
-    ]
-   },
-   {
-    "n": "Victoria Falls",
-    "r": "ZAMBEZI",
-    "ll": [
-     -17.9244,
-     25.8566
     ]
    }
   ],
@@ -12742,24 +12528,6 @@
     "ll": [
      -6.1667,
      39.1833
-    ]
-   }
-  ],
-  "18587619": [
-   {
-    "n": "Cape Town",
-    "r": "SOUTHERN",
-    "ll": [
-     -33.9167,
-     18.4167
-    ]
-   },
-   {
-    "n": "Shamwari Private Reserve",
-    "r": "SOUTHERN",
-    "ll": [
-     -33.4779,
-     26.034
     ]
    }
   ],
@@ -15358,40 +15126,6 @@
     "ll": [
      -33.9167,
      18.4167
-    ]
-   }
-  ],
-  "18631143": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
     ]
    }
   ],
@@ -18184,6 +17918,102 @@
      30.0606
     ]
    }
+  ],
+  "18756481": [
+   {
+    "n": "Cape Town",
+    "r": "SOUTHERN",
+    "ll": [
+     -33.9167,
+     18.4167
+    ]
+   },
+   {
+    "n": "Sabie",
+    "r": "SOUTHERN",
+    "ll": [
+     -25.1,
+     30.7833
+    ]
+   },
+   {
+    "n": "Victoria Falls",
+    "r": "ZAMBEZI",
+    "ll": [
+     -17.9244,
+     25.8566
+    ]
+   }
+  ],
+  "18756558": [
+   {
+    "n": "Cape Town",
+    "r": "SOUTHERN",
+    "ll": [
+     -33.9167,
+     18.4167
+    ]
+   },
+   {
+    "n": "Shamwari Private Reserve",
+    "r": "SOUTHERN",
+    "ll": [
+     -33.4779,
+     26.034
+    ]
+   },
+   {
+    "n": "Port Elizabeth",
+    "r": "SOUTHERN",
+    "ll": [
+     -33.9833,
+     25.6167
+    ]
+   }
+  ],
+  "18756588": [
+   {
+    "n": "Windhoek",
+    "r": "OKAVANGO",
+    "ll": [
+     -22.57,
+     17.0836
+    ]
+   },
+   {
+    "n": "Sossusvlei",
+    "r": "OKAVANGO",
+    "ll": [
+     -24.7411,
+     15.2877
+    ]
+   },
+   {
+    "n": "Damaraland",
+    "r": "OKAVANGO",
+    "ll": [
+     -19.5389,
+     13.4519
+    ]
+   }
+  ],
+  "18756711": [
+   {
+    "n": "Okavango Delta",
+    "r": "OKAVANGO",
+    "ll": [
+     -19.25,
+     22.75
+    ]
+   },
+   {
+    "n": "Victoria Falls",
+    "r": "ZAMBEZI",
+    "ll": [
+     -17.9244,
+     25.8566
+    ]
+   }
   ]
  },
  "TRIPS": [
@@ -20400,46 +20230,6 @@
    "route": "18521707"
   },
   {
-   "id": "18363904",
-   "n": "A&K Sanctuary Gorilla Trekking in Uganda",
-   "b": "ak",
-   "g": [
-    "GREATAPES"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18363904/aksanctuarygorillatrekkinginuganda",
-   "days": 5,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Entebbe, Uganda",
-   "to": "Bwindi Impenetrable National Park, Uganda",
-   "country": "Uganda",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 27 Dec 2026",
-   "description": "Uganda’s ancient Bwindi Impenetrable Forest is shrouded in mist and mystery: even the name casts the National Park in an enigmatic light. Led by A&K’s expert guides, this five-day itinerary reveals the park’s secrets for those short on time but longing for a mountain gorilla trekking experience they’ll never forget, getting up close with the gentle primates, and authentically experiencing local communities and A&K Philanthropy projects along the way.",
-   "included": [
-    "24/7 A&K On-Call Support",
-    "English-Speaking Local Guides",
-    "Airport Meet and Greet with Private Transfers",
-    "Entrance Fees and Taxes",
-    "Internal Air Included (Economy Class, AU$1,225 value) Entebbe/Bwindi/Entebbe"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Entebbe"
-    },
-    {
-     "d": 2,
-     "n": "Bwindi Impenetrable National Park"
-    }
-   ],
-   "route": "18363904"
-  },
-  {
    "id": "18521708",
    "n": "A&K Sanctuary Great Migration Safari",
    "b": "ak",
@@ -21608,14 +21398,7 @@
    "included": [
     "Looking for the ultimate romantic escape? Begin in dazzling Cape Town, where sunsets over Table Mountain set the mood. Then journey to a private reserve near Kruger for thrilling game drives and starlit dinners in the bush. End your adventure with barefoot luxury on the pristine beaches of Mozambique—just the two of you in your own tropical paradise. With intimate moments, luxurious stays, and unforgettable experiences, this is Africa at its most romantic and indulgent. Highlights: Explore the white sand beaches and turquoise waters of Mozambique's Bazaruto Archipelago. Indulge in an island hopping adventure, a low impact ocean safari, and four days of idyllic relaxation. Discover the secrets of South Africa on privately guided Cape Town tours. Indulge in the stunning seascapes of the Cape Peninsula, explore Table Mountain and the city sights and enjoy a special day in the Winelands. Experience the wildlife rich savanna plains on guided nature walks and day and night safari drives. Learn first-hand how the Tango K9 unit combats poaching at the reserve. Enjoy the flavors of Africa from culinary explorations in the Winelands to romantic dinners supplied by a special garden at your game lodge."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -23687,14 +23470,7 @@
    "included": [
     "Unleash your wild side on Zimbabwe’s adventure-packed journey. Feel the power of Victoria Falls and cruise the Zambezi River at sunset. Discover Hwange’s vast wilderness and abundant wildlife. In Mana Pools, explore on land and water, capture stunning shots from a photo hide, and sleep under the stars. Designed for those who crave raw beauty and rich wildlife encounters, this journey unfolds in lesser-traveled places—where every wild moment is matched by refined comfort and style. Highlights: Explore the misty trails of UNESCO’s Victoria Falls, the world’s largest falling curtain of water. Discover the adventure of boating and canoeing on the Zambezi River in UNESCO’s Mana Pools National Park. Experience the large herds of elephants in remote Hwange National Park. Enjoy unmatched stargazing and lively storytelling around your campfire."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -25621,14 +25397,7 @@
    "included": [
     "This adventure features the most sought-after highlights on the African continent including the sights of Cape Town, the grandeur of Victoria Falls and the mighty Zambezi River, the endless game viewing opportunities in Kenya’s Maasai Mara and the towering Great Pyramids of ancient Egypt. Highlights: Explore the Maasai Mara on an epic safari where you feel like you're in a movie. Discover the wonders of the Nile and delight in the ancient secrets shared by your Egyptologist. Experience the bucket list world wonders of Africa, including Victoria Falls, Table Mountains and the pyramids. Enjoy the highlights of Cape Town, one of Africa's most beautiful cities."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -25693,14 +25462,7 @@
    "included": [
     "Discover the contrasting landscapes of Southern Africa, from the coastal charm and cultural treasures of Cape Town to the pristine waterways and wildlife-rich wilderness of Botswana. Enjoy handpicked experiences, luxury accommodations, and expertly guided safaris as you explore the best of this remarkable region. Highlights: Explore the natural beauty and vibrant culture of Cape Town from your oceanside retreat. Discover the Okavango Delta’s pristine waterways, diverse wildlife, and remarkable natural beauty. Experience thrilling safari adventures in Khwai Private Reserve with expert guides and incredible wildlife encounters. Enjoy handpicked luxury accommodations and the perfect blend of adventure, relaxation, and discovery."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -25749,14 +25511,7 @@
    "win": "Valid for Departures: 17 Feb 2027 - 23 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -25864,14 +25619,7 @@
    "included": [
     "This exclusive adventure combines the Maasai Mara and Samburu, two of Kenya’s premier safari regions, offering exceptional wildlife viewing at private conservancies and the chance to engage in conservation efforts, all while enjoying the luxury of the finest safari camps. Highlights: Explore Kenya’s oldest national park in search of endangered black and white rhino. Discover the untamed beauty of the Mara and its incredible cycle of life. Experience a behind the scenes tour of Reteti Elephant Sanctuary, Kenya’s first community owned and managed elephant orphanage. Enjoy luxurious stays at Cottar’s 1920s Camp and Sarara, some of Kenya’s most renowned camps."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -27621,14 +27369,7 @@
    "included": [
     "This is a journey of striking contrasts and uncommon beauty. Begin among Botswana’s extraordinary wildlife and the serene channels of the Okavango Delta before witnessing the awe-inspiring power of Victoria Falls. The adventure culminates in the untamed landscapes of Lower Zambezi National Park, where the mighty Zambezi River sets the stage for unforgettable wildlife encounters. Along the way, luxurious accommodations and immersive experiences enrich every moment. Highlights: Explore thrilling game drives and river safaris in the wildlife-rich Lower Zambezi National Park, home to leopards, elephants, and diverse birdlife. Discover the breathtaking majesty of Victoria Falls, with private river cruises and cultural excursions in Livingstone. Experience the vast, pristine landscapes of the Okavango Delta with game drives, mokoro rides, and guided safari walks. Enjoy luxurious lodges offering serene riverfront views, solar-powered comfort, private plunge pools, and exclusive, nature-immersive experiences."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -27725,14 +27466,7 @@
    "included": [
     "Discover Namibia's extraordinary contrasts on this nine-day luxury journey, from the towering red dunes of Sossusvlei and the ancient landscapes of Damaraland to the wild, windswept Skeleton Coast. Traveling by scenic light aircraft between destinations, you'll stay in some of the country's most exceptional lodges while experiencing unforgettable wildlife, dramatic scenery, and the raw beauty of one of Africa's last great wildernesses. Highlights: Explore the iconic dunes of Sossusvlei and the breathtaking landscapes of the Namib Desert. Discover the ancient valleys and desert-adapted wildlife of rugged Damaraland. Experience the remote Skeleton Coast where towering dunes meet the Atlantic Ocean from one of the most unique lodges on the continent. Enjoy scenic flights between destinations, luxury accommodations, and immersive safari experiences."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -27784,14 +27518,7 @@
    "included": [
     "Discover Rwanda’s enchanting land of a thousand hills with a luxury safari featuring exceptional camps, seamless VIP airport service, and unforgettable wildlife encounters. Explore the diverse landscapes of Akagera National Park before trekking through Volcanoes National Park in search of the magnificent mountain gorillas. Highlights: Explore the land of a thousand hills and its magnificent mountains. Discover how planting a tree leaves a lasting legacy in Rwanda. Experience a fascinating walk through a tea plantation and learn what makes the perfect cup of tea. Enjoy epic panoramic views from a scenic helicopter flight."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -27956,14 +27683,7 @@
    "included": [
     "Discover the iconic landscapes of Northern Tanzania on this luxury flying safari. Encounter Tarangire's renowned elephant herds, explore the wildlife-rich Ngorongoro Crater, and experience the endless plains of the Serengeti while staying in exceptional camps and lodges. Highlights: Explore Tarangire National Park, a picturesque landscape filled with ancient baobab trees and ambling elephants. Discover the Ngorongoro Crater, hailed as one of the Natural Wonders of the World, and home to both predator and prey. Experience the remarkable wildlife of the Serengeti, where the rhythm of the bush continues around the clock—from predators on the hunt to herds grazing across the plains, every moment offers something new to witness. Enjoy vistas as far as the eye can see, from a balloon safari above the Serengeti."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -28989,14 +28709,7 @@
    "included": [
     "Discover the essence of Botswana on a flying safari through Chobe and the Okavango Delta, where vast elephant herds, pristine waterways, and extraordinary wildlife encounters unfold in iconic luxury camps. Highlights: Explore the Okavango Delta’s shimmering channels, lagoons, and floodplains by mokoro, boat, and safari vehicle. Discover Chobe’s legendary elephant herds gathering along the river on game drives and scenic cruises. Experience exceptional wildlife encounters in private concessions known for predators, plains game, and prolific birdlife. Enjoy beautifully designed camps, warm hospitality, and unforgettable moments in the heart of the bush."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -31576,57 +31289,6 @@
    "route": "13725345"
   },
   {
-   "id": "18631143",
-   "n": "Highlights Of Tanzania",
-   "b": "africantravel",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18631143/highlightsoftanzania",
-   "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_17.webp",
-   "from": "Arusha, Tanzania",
-   "to": "Serengeti, Tanzania",
-   "country": "Tanzania",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2026",
-   "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
-   "included": [
-    "This safari showcases Tanzania’s iconic national parks and extraordinary wildlife. Explore Tarangire’s baobab-studded landscapes and elephant herds. Descend into the Ngorongoro Crater for Big Five encounters, and end on the sweeping plains of the Serengeti, home to the great migration and Africa’s top predators. Highlights: Explore the famed Serengeti plains, the greatest wildlife region of East Africa, in search of migratory herds of zebras and wildebeest and their territorial predators: lion, leopard and cheetah. Discover Ngorongoro Crater, hailed as one of the Natural Wonders of the World. Experience Tarangire National Park, home to gigantic baobab trees and one of the greatest concentrations of elephants. Enjoy enchanting safari lodges and luxurious tented camps, offering sweeping views of the breathtaking landscapes."
-   ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 3,
-     "n": "Tarangire National Park"
-    },
-    {
-     "d": 5,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    }
-   ],
-   "route": "18631143"
-  },
-  {
    "id": "11972624",
    "n": "Highlights of Tanzania - Private Luxury Tanzania Tours & Safari",
    "b": "artisans",
@@ -32372,53 +32034,6 @@
    "route": "15224889"
   },
   {
-   "id": "18561532",
-   "n": "In The Footsteps Of Mandela",
-   "b": "africantravel",
-   "g": [
-    "SOUTHERN"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18561532/inthefootstepsofmandela",
-   "days": 9,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_62.webp",
-   "from": "Johannesburg, South Africa",
-   "to": "Cape Town, South Africa",
-   "country": "South Africa",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2026",
-   "description": "Explore the surrounding Cape Town townships, meet the people and be inspired by their amazing stories.Discover the heritage and history of South Africa on a full schedule of excursions including a ferry ride to Robben Island, where Nelson Mandela was incarcerated for 18 of his 27 years in prison, now a historical landmark.Experience the thrill and excitement of viewing wildlife in their natural habitat as a guest of a private game lodge.Enjoy vibrant music and a delicious African meal at Gold, a unique African restaurant.",
-   "included": [
-    "Journey through South Africa’s vibrant “Rainbow Nation,” following in the footsteps of Nelson Mandela on a poignant and profound exploration of the historical landmarks that shaped a nation. Experience Soweto and the Apartheid Museum in Johannesburg, then head into the wilderness for luxurious safaris that reveal the country’s extraordinary wildlife. Conclude in Cape Town, discovering its natural wonders and visiting Robben Island, where Mandela was imprisoned. This thoughtfully curated itinerary blends cultural heritage, stunning scenery, and unforgettable safari adventures. Highlights: Explore Soweto’s powerful history through guided visits to iconic landmarks of South Africa’s freedom struggle. Discover the heritage and history of South Africa on a full schedule of excursions including a ferry ride to Robben Island, where Nelson Mandela was incarcerated for 18 of his 27 years in prison, now a historical landmark. Experience the thrill and excitement of viewing wildlife in their natural habitat as a guest of a private game lodge. Enjoy a guided Uthando experience meeting local changemakers and learning Cape Town’s stories."
-   ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Johannesburg"
-    },
-    {
-     "d": 4,
-     "n": "Kruger National Park"
-    },
-    {
-     "d": 6,
-     "n": "Cape Town"
-    }
-   ],
-   "route": "18561532"
-  },
-  {
    "id": "18505877",
    "n": "Incomparable Cape Town And Safari",
    "b": "africantravel",
@@ -32454,14 +32069,7 @@
    "included": [
     "Seeking exclusivity? Embark on a luxury safari to discover a rich tapestry of cultures, landscapes, and wildlife. Start in Cape Town, venture to the prestigious Sabi Sand reserve bordering Kruger National Park, and conclude with a visit to the natural wonder of Victoria Falls. Highlights: Explore the spectacular sight and thunderous sound of the mighty Victoria Falls, one of the Seven Natural Wonders of the World. Discover the five-star Twelve Apostles Hotel and Spa, nestled between the majestic Twelve Apostles mountain range and perched above the Atlantic Ocean. Experience twice-daily game activities in Greater Kruger National Park in search of the \"Big Five\" - lion, leopard, buffalo, elephant and rhino. Enjoy a five-star serene sunset cruise on the Zambezi River highlighting the area's scenic beauty and offering a vantage point from which you may spot animals within the Zambezi National Park."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -33695,78 +33303,6 @@
    "route": "18617843"
   },
   {
-   "id": "18360363",
-   "n": "Kenya and Tanzania Safari Adventure",
-   "b": "ak",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18360363/kenyaandtanzaniasafariadventure",
-   "days": 12,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Nairobi, Kenya",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2026-12",
-    "2027-01",
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11",
-    "2027-12",
-    "2028-01"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 02 Jan 2028",
-   "description": "For a classic East African safari experience offering up-close encounters with wild game roaming vast, sun-drenched panoramas, as well as restful stays in spacious lodges with ideal locations in the region’s greatest parks and reserves, this journey checks all the boxes.",
-   "included": [
-    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
-    "Airport Meet and Greet with Private Transfers",
-    "Travelling Bell Boy® Luggage Handling",
-    "Traveller’s Valet® Laundry Service",
-    "Internet Access",
-    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$2,295 value) Serengeti/Tarime; Migori/Maasai Mara/Nairobi"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 2,
-     "n": "Amboseli National Park"
-    },
-    {
-     "d": 4,
-     "n": "Arusha"
-    },
-    {
-     "d": 5,
-     "n": "Ngorongoro Crater"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti National Park"
-    },
-    {
-     "d": 1,
-     "n": "Nairobi"
-    }
-   ],
-   "route": "18360363"
-  },
-  {
    "id": "18473632",
    "n": "Kenya and Tanzania: Epic Great Migration Safari",
    "b": "ak",
@@ -34515,14 +34051,7 @@
    "included": [
     "A romantic bush-to-beach journey through Kenya, from stylish Nairobi to private Lewa Conservancy, the iconic Masai Mara, and barefoot beach bliss along the Indian Ocean coast. A blend of romance, contrast, and effortless luxury. Highlights: Explore Nairobi’s vibrant creative scene and Kenya’s warm hospitality as your journey begins in style. Discover Lewa’s protected wilderness and the legendary plains of the Masai Mara on exceptional safari experiences. Experience intimate wildlife encounters, from rhinos and big cats to unforgettable moments beneath the stars. Enjoy Diani’s powder-soft sands, with turquoise waters and barefoot luxury at the coast."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -34706,14 +34235,7 @@
    "included": [
     "Your love affair with Kenya begins on this small group journey to Nairobi, Samburu, Lake Nakuru and the Maasai Mara. Explore some of the most prolific game viewing locations in all of Africa. See endangered animals and rare northern species up close as your expert guides take you on daily game viewing drives to all their favorite spots. Highlights: Explore the grand Maasai Mara, a UNESCO World Heritage Site and Kenya’s top wildlife destination. Discover the scenic splendor of Samburu National Reserve, known for its rare northern species such as the Grevy’s zebra, Somali ostrich, reticulated giraffe, gerenuk and the beisa oryx. Experience a day visiting our favorite sights in Nairobi including the Sheldrick Wildlife Trust, best known for its orphaned elephant project. Enjoy panoramic views of the lake and picturesque Lake Nakuru National Park right from your lodge."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -34764,14 +34286,7 @@
    "win": "Valid for Departures: 11 Jan 2027 - 21 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -36345,14 +35860,7 @@
    "included": [
     "This itinerary promises a captivating blend of wildlife encounters, cultural exploration, and coastal relaxation, ensuring a memorable discovery of Madagascar’s diverse landscapes and rich biodiversity. Highlights: Explore the Spiny Forest’s diverse ecosystem, where you’ll find inquisitive Ringtailed Lemurs, dancing Verreaux’s Sifakas, and the striking Octopus Trees. Discover the groundbreaking Giant Tortoise rewilding project at Anjajavy, reintroducing Madagascar’s megafauna and supporting their population growth. Experience the magic of the Baobab forest at sunset, enjoying the spectacular view and the warmth of a bonfire as night sets in. Enjoy Moramba Bay's natural wonders, including striking limestone formations, ancient baobabs, and opportunities to spot rare wildlife and snorkel in turquoise waters."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -37265,73 +36773,6 @@
    "route": "18651071"
   },
   {
-   "id": "18291372",
-   "n": "Mountain Gorilla Safari: Tanzania, Zanzibar & Rwanda",
-   "b": "tauck",
-   "g": [
-    "EASTAFRICA",
-    "GREATAPES"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18291372/mountaingorillasafaritanzaniazanzibarrwanda",
-   "days": 13,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2834_2_105.webp",
-   "from": "Arusha, Tanzania",
-   "to": "-",
-   "country": "Rwanda",
-   "world": false,
-   "d": "9/8/2027",
-   "r": "9/20/2027",
-   "mks": [
-    "2027-09"
-   ],
-   "win": "Dates: 08 Sep 2027 - 20 Sep 2027",
-   "description": "Once-in-a-lifetime opportunities abound on this small group safari. Intimate game drives in wildlife-rich national parks promise up-close animal encounters. A private ocean safari and spice tour in Zanzibar reveal cultural treasures. And a gorilla trek in Rwanda is a true bucket list experience!",
-   "included": [
-    "Intimate game drives in wildlife-rich national parks promise up-close animal encounters... a private ocean safari and spice tour in Zanzibar reveal cultural treasures... and a gorilla trek in Rwanda is a true bucket list experience! All small group departures, limited to just 24 guests for more intimate exploration; a private lecture at Oldupai Gorge where the remains of early man were found; a hot air balloon ride at dawn over the Serengeti followed by breakfast; ocean safari on a private dhow boat with lunch on a secluded beach; and a one-hour interactive visit with a silverback gorilla family in Rwanda's Volcanoes National Park accompanied by an expert guide and a personal porter in small groups of just 8 guests. Experience the following... in Tanzania, visits to a Maasai village and primary school, a picnic in a prehistoric crater, and a private lecture in Oldupai Gorge precede three nights in the heart of Serengeti National Park, with a hot air balloon ride and daily game drives... in Zanzibar, two nights at a beachfront hotel with ocean view rooms in Stone Town include a walking spice tour with a coconut harvester, a cruise aboard a traditional dhow with swimming and snorkeling, and free time for exploration; and in Rwanda, enjoy a Kigali tour, visits to the Dian Fossey Gorilla Fund Museum and Kigali Genocide Memorial, and a trek into Volcanoes National Park with expert guides to spend time with a gorilla family in the wild. Accommodations feature Serena Safari Lodges in Ngorongoro, with views of the crater, and in the Serengeti, where a Maasai-village inspired lodge overlooks the vast grasslands; Kirawira Tented Camp, combining colonial elegance with modern-day amenities - ideally located to overlook the great migration in the Western Serengeti; Park Hyatt Zanzibar, a beachfront setting in the heart of historic Stone Town; and three nights in boutique hotels in Rwanda."
-   ],
-   "promotions": [
-    {
-     "name": "Take Off With Tauck",
-     "endDate": "2027-08-31",
-     "exclusive": false,
-     "description": "Explore Europe with Tauck in 2027 and enjoy flat-rate round-trip airfare from select U.S. and Canadian gateways. Sail through the heart of Europe on a river cruise, discover coastal towns on a small ship cruise, or explore at your own pace on a Roam by Tauck journey. Eligible departures also include Tauck’s guided land journeys and Tauck Bridges family journeys. Round-trip airfare per person Coach: $990 USD or $1,375 CAD Premium Economy: $2,390 USD or $3,300 CAD Business Class: $5,390 USD or $7,490 CAD Rates include all taxes and fuel surcharges. Airfare is refundable until ticketed, and…"
-    },
-    {
-     "name": "Tauck Bridges: Save When You Travel As A Group",
-     "endDate": "2027-12-31",
-     "exclusive": false,
-     "description": "Tauck Bridges family adventures are designed to bring generations together through enriching experiences, shared discoveries and seamless planning. From grandparents and parents to children and grandchildren, families can explore the world together while Tauck takes care of the details. When 8 guests travel together on the same departure, the 9th guest travels free — and groups of exactly 8 receive 50% off one guest’s fare. It’s an unforgettable way to celebrate life’s special moments while making the most of your time together."
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Arusha"
-    },
-    {
-     "d": 2,
-     "n": "Tarangire National Park"
-    },
-    {
-     "d": 3,
-     "n": "Ngorongoro"
-    },
-    {
-     "d": 5,
-     "n": "Serengeti"
-    },
-    {
-     "d": 10,
-     "n": "Kigali"
-    },
-    {
-     "d": 11,
-     "n": "Volcanoes National Park"
-    }
-   ],
-   "route": "18291372"
-  },
-  {
    "id": "18651072",
    "n": "Mountain Gorilla Safari: Tanzania, Zanzibar & Rwanda",
    "b": "tauck",
@@ -37488,13 +36929,13 @@
    "route": "18527789"
   },
   {
-   "id": "18572719",
+   "id": "18756588",
    "n": "Namibia Desert Escape",
    "b": "africantravel",
    "g": [
     "OKAVANGO"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18572719/namibiadesertescape",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18756588/namibiadesertescape",
    "days": 10,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_44.webp",
    "from": "Windhoek, Namibia",
@@ -37502,7 +36943,6 @@
    "country": "Namibia",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -37517,19 +36957,12 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "From the towering red dunes of Sossusvlei to the stark beauty of Damaraland and the remote wilds of the Skeleton Coast, this journey reveals Namibia at its most dramatic. Along the way, encounter desert-adapted wildlife, take part in groundbreaking conservation, and spend nights under some of the clearest star-strewn skies on earth. Highlights: Explore the surreal landscapes of Sossusvlei and climb Big Daddy, one of the tallest sand dunes in the world. Discover the rugged beauty of the Skeleton Coast, where shipwrecks, dunes, and desert wildlife meet the Atlantic. Experience the thrill of tracking free-ranging black rhinos in Damaraland alongside expert conservationists. Enjoy a sleep-out beneath millions of stars or a sunrise hot air balloon flight over the Namib Desert."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -37544,7 +36977,7 @@
      "n": "Damaraland"
     }
    ],
-   "route": "18572719"
+   "route": "18756588"
   },
   {
    "id": "15673937",
@@ -37796,14 +37229,7 @@
    "included": [
     "Journey through Namibia’s extraordinary contrasts, from the towering dunes of Sossusvlei and the Atlantic coast of Swakopmund to the ancient landscapes of Damaraland and wildlife-rich Etosha National Park. Scenic flights connect each region, creating a seamless adventure through some of the country’s most spectacular and remote landscapes. Highlights: Explore Swakopmund's coastal charm with an exhilarating 4x4 dune drive, marveling at the breathtaking views of the desert meeting the sea. Discover Twyfelfontein's ancient secrets amidst its 6,000-year-old rock engravings. Experience the thrill of tracking black rhino with your expert rangers in Etosha National Park. Enjoy the majestic sunrise over Sossusvlei's towering red dunes, embracing the tranquility of the Namib Desert's timeless beauty."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -39267,14 +38693,14 @@
    "route": "18361272"
   },
   {
-   "id": "18574257",
+   "id": "18756711",
    "n": "Platinum Botswana And Victoria Falls",
    "b": "africantravel",
    "g": [
     "OKAVANGO",
     "ZAMBEZI"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18574257/platinumbotswanaandvictoriafalls",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18756711/platinumbotswanaandvictoriafalls",
    "days": 10,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_5.webp",
    "from": "",
@@ -39282,7 +38708,6 @@
    "country": "Botswana",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -39297,19 +38722,12 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
-    "Experience an extraordinary luxury safari through Botswana, culminating at the magnificent Victoria Falls. Travel seamlessly by scenic light aircraft between some of the region's most exclusive camps and lodges, where exceptional hospitality, gourmet dining, and personalized service complement unforgettable wildlife encounters, immersive cultural experiences, and remarkably diverse landscapes—from the vast Makgadikgadi Pans and the wildlife-rich Linyanti to the pristine Okavango Delta and the mighty Zambezi River. Highlights: Explore the ancient Makgadikgadi Pans on game drives, unforgettable meerkat encounters, and immersive walks with the Zu/'hoasi Bushmen. Discover the wildlife-rich Linyanti and the pristine Okavango Delta on expertly guided game drives, mokoro excursions, walking safaris, and boat cruises. Experience the awe-inspiring beauty of Victoria Falls and the Zambezi River with guided sightseeing and unforgettable sunset cruises. Enjoy seamless light aircraft transfers, exceptional hospitality, gourmet dining, and stays at some of Botswana's most exclusive luxury camps and lodges."
+    "Experience an extraordinary luxury safari through Botswana, culminating at magnificent Victoria Falls. Travel by scenic light aircraft between exclusive camps and lodges, combining exceptional hospitality and personalized service with unforgettable wildlife, cultural experiences, and diverse landscapes—from the vast Makgadikgadi Pans and wildlife-rich Linyanti to the pristine Okavango Delta and mighty Zambezi River. Highlights: Explore the ancient Makgadikgadi Pans on game drives, unforgettable meerkat encounters, and immersive walks with the Zu/'hoasi Bushmen. Discover the wildlife-rich Linyanti and the pristine Okavango Delta on expertly guided game drives, mokoro excursions, walking safaris, and boat cruises. Experience the awe-inspiring beauty of Victoria Falls and the Zambezi River with guided sightseeing and unforgettable sunset cruises. Enjoy seamless light aircraft transfers, exceptional hospitality, gourmet dining, and stays at some of Botswana's most exclusive luxury camps and lodges."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 6,
@@ -39320,7 +38738,7 @@
      "n": "Victoria Falls"
     }
    ],
-   "route": "18574257"
+   "route": "18756711"
   },
   {
    "id": "18407050",
@@ -41282,14 +40700,7 @@
    "included": [
     "The allure of Kenya is legendary, and this 10-day safari captures its true essence. Marvel at Amboseli’s famed elephants; lose yourself in the sweeping views of the Laikipia Plateau and Mt. Kenya, and be awed by the finest wildlife viewing in the world in the Maasai Mara. Travel in style on board an executive-class Grand Cessna Caravan and enjoy the perfect mix of indulgence and convenience, with personalized service, luxurious accommodations and authentic African safari experiences. Highlights: Explore iconic parks and remote wildlife rich conservancies on this luxury winged safari, through magical Kenya. Discover the beauty of Amboseli with its famous large tusked elephants and views of snow-capped Mount Kilimanjaro. Experience the drama and sheer magnetism of the Maasai Mara, known for its big cats and astounding numbers of wildlife. Enjoy sundowners in the bush as you drink in the breathtaking views of the beautiful and rugged Loisaba Conservancy."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -41344,14 +40755,7 @@
    "included": [
     "Experience the ultimate luxury safari adventure with Skysafari Tanzania! This 8-day safari takes you through the breathtaking landscapes of Tarangire, Ngorongoro, and the Serengeti, where you'll see towering baobab trees, majestic elephants, and a diverse range of wildlife with a chance to witness the Big Five in the Ngorongoro Crater, giraffes and elephants in Tarangire, and the wildebeest migration in the Serengeti. Travel in luxury and comfort on an executive-class Grand Cessna Caravan, with personalized service and luxurious accommodations throughout your journey. Highlights: Explore iconic parks and wildlife rich conservancies on this luxury winged safari, through magical Tanzania. Discover the beauty of Ngorongoro Crater, one of the most unique caldera’s in the world, and enjoy lunch on the crater floor. Experience the thrill of tracking Africa’s big cats; lion, leopard and cheetah on the famed Serengeti plains, East Africa’s greatest wildlife region. Enjoy sunset cocktails in the spectacular Tarangire National Park, known for its gigantic baobabs silhouetted against the African sky."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -41786,21 +41190,20 @@
    "route": "18338588"
   },
   {
-   "id": "18587619",
+   "id": "18756558",
    "n": "South Africa's Natural Wonders",
    "b": "africantravel",
    "g": [
     "SOUTHERN"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18587619/southafricasnaturalwonders",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18756558/southafricasnaturalwonders",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_60.webp",
    "from": "Cape Town, South Africa",
-   "to": "Shamwari Private Reserve, South Africa",
+   "to": "Port Elizabeth, South Africa",
    "country": "South Africa",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -41815,19 +41218,12 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "Explore the wildlife rich Shamwari Game Reserve, one of the largest private conservation initiatives in Southern Africa, and home to the coveted Big Five.Discover the breathtaking scenery of the Cape of Good Hope and see the amusing antics of the African penguin colony at Boulders Beach.Experience an eco boat cruise, in search of South Africa's Marine Big Five, southern right whales, great white sharks, bottlenose dolphins, Cape fur seals and African penguins.Enjoy a variety of nature-based guided adventures, 4x4 flower safaris, horse riding and quad biking through forests and valleys.",
    "included": [
     "Experience the full spectrum of South Africa’s natural beauty and adventure. Begin in Cape Town, where coastal hikes and city explorations meet dramatic mountains and vibrant culture. Continue to the botanical and marine paradise of Grootbos Private Nature Reserve, and end with thrilling Big Five encounters at Shamwari Game Reserve. This journey blends luxury and sustainability, offering active experiences in some of the country’s most spectacular settings. Highlights: Explore the wildlife rich Shamwari Game Reserve, one of the largest private conservation initiatives in Southern Africa, and home to the coveted Big Five. Discover the breathtaking scenery of the Cape of Good Hope and see the amusing antics of the African penguin colony at Boulders Beach. Experience an eco boat cruise, in search of South Africa's Marine Big Five: southern right whales, great white sharks, bottlenose dolphins, Cape fur seals and African penguins. Enjoy a variety of nature-based guided adventures, 4x4 flower safaris, horse riding and quad biking through forests and valleys."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -41836,9 +41232,13 @@
     {
      "d": 6,
      "n": "Shamwari Private Reserve"
+    },
+    {
+     "d": 9,
+     "n": "Port Elizabeth"
     }
    ],
-   "route": "18587619"
+   "route": "18756558"
   },
   {
    "id": "18755647",
@@ -41874,14 +41274,7 @@
    "included": [
     "South Africa comes alive in a journey that blends culture and nature at every step. Trace history and artistry in KwaZulu-Natal, encounter wildlife on Phinda’s safaris, take in Cape Town’s sweeping views, and raise a glass in the vineyard valleys of Franschhoek and Stellenbosch. Highlights: Explore KwaZulu-Natal’s heritage, from Mandela’s legacy to Ardmore artistry. Discover Phinda’s safaris and join groundbreaking wildlife conservation experiences. Experience Cape Town’s Table Mountain, Cape Peninsula, and penguin colony sightings. Enjoy the Cape Winelands with private tastings of world-class wines."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -42600,14 +41993,14 @@
    "route": "18614575"
   },
   {
-   "id": "18230568",
+   "id": "18756481",
    "n": "Southern Explorer",
    "b": "africantravel",
    "g": [
     "SOUTHERN",
     "ZAMBEZI"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18230568/southernexplorer",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18756481/southernexplorer",
    "days": 10,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_10.webp",
    "from": "Cape Town, South Africa",
@@ -42615,7 +42008,6 @@
    "country": "South Africa",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -42630,34 +42022,27 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 19 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 19 Dec 2027",
    "description": "Explore the breathtaking scenery of the Cape of Good Hope and the surrounding winelands on privately guided sightseeing tours.Discover the rainforests surrounding the thundering Victoria Falls, then take a helicopter flight, and be awed by the sheer size and grandeur from above.Experience the golden glow of an African sunset as you meander along the Zambezi River on a sundowner dinner cruise.Enjoy twice daily game drives in search of Africa's \"Big Five\" the leopard, rhino, elephant, buffalo and the mighty lion.",
    "included": [
     "Discover why this is our most popular safari, combining Southern Africa’s top highlights in one unforgettable journey. Explore Cape Town’s rich culture, coastal beauty, and nearby winelands. Delve into inspiring township visits, then journey to a private Kruger reserve for thrilling Big Five safaris. Conclude at the awe-inspiring Victoria Falls, where you can witness its full majesty from above on a helicopter flight. This experience perfectly blends comfort, culture, and natural wonder. Stay an extra night at Sabi Sabi Bush Lodge complimentary (travel by Feb 28, 2028 excluding December 20, 2026 – January 5, 2027, and December 20, 2027 – January 5, 2028.) Highlights: Explore the breathtaking scenery of the Cape of Good Hope and the surrounding winelands on privately guided sightseeing tours. Discover the rainforests surrounding the thundering Victoria Falls, then take a helicopter flight, and be awed by the sheer size and grandeur from above. Experience the golden glow of an African sunset as you meander along the Zambezi River on a sundowner dinner cruise. Enjoy twice daily game drives in search of Africa’s “Big Five” the leopard, rhino, elephant, buffalo and the mighty lion."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
      "n": "Cape Town"
     },
     {
-     "d": 6,
-     "n": "Kruger National Park"
+     "d": 7,
+     "n": "Sabie"
     },
     {
-     "d": 9,
+     "d": 8,
      "n": "Victoria Falls"
     }
    ],
-   "route": "18230568"
+   "route": "18756481"
   },
   {
    "id": "18587275",
@@ -42870,14 +42255,7 @@
    "included": [
     "Discover the best of Southern Africa in style on a fully escorted small-group journey limited to 14 guests. Begin in Cape Town, where breathtaking landscapes and rich culture set the stage. Savor world-class wines, explore dramatic coastlines, and experience vibrant local life. Continue to a private Kruger reserve for thrilling Big Five game drives, staying at a luxury lodge with stunning wilderness views. Finally, witness the majesty of Victoria Falls, from misty rainforest trails to a spectacular helicopter flight. With a dedicated travel director, seamless logistics, and generous inclusions, enjoy a stress-free, elevated adventure of a lifetime. Highlights: Explore Victoria Falls with a scenic helicopter flight, walking tour, and Zambezi River cruise. Discover Cape Town’s top sights on private tours with local guides. Experience unparalleled luxury at Cape Grace Hotel, the brand-new Sandringham Lodge, and Victoria Falls River Lodge. Enjoy an extended 5-day safari with twice-daily game drives in the private Kruger reserve."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -43186,14 +42564,7 @@
    "included": [
     "Experience Tanzania at its finest as you venture into the rugged beauty of Tarangire National Park, immerse in the Serengeti's captivating wilderness, and find solace and relaxation at your exclusive private villa in Zanzibar. This luxury safari showcases the very essence of Tanzania's diverse landscapes and cultures. Highlights: Explore East Africa's greatest wildlife haven, the legendary Serengeti plains, in pursuit of migratory herds of zebras and wildebeest, and their formidable predators – lion, leopard, and cheetah. Discover the awe-inspiring scenery, where colossal baobabs create striking silhouettes against the African sky, painting an unforgettable landscape. Experience the unique blend of culture, history, and architecture in Zanzibar's Stone Town, reflecting a tapestry woven with Arabic, Indian, African, Persian, and European influences. Enjoy an ice-cold G&T as you watch the sun set over the plains of the Serengeti after a successful day of game viewing."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -44911,14 +44282,7 @@
    "included": [
     "Experience Botswana's remarkable wilderness on this nine-day luxury safari through three extraordinary safari regions. From the elephant-rich Linyanti Reserve to the pristine waterways of the Okavango Delta, enjoy exceptional wildlife encounters, scenic bush flights, and stays at three intimate luxury camps. With expertly guided safari activities and exclusive access to private concessions, every day offers a new perspective on Botswana's incredible landscapes and abundant wildlife. Highlights: Explore the wildlife-rich Linyanti Reserve, home to large elephant herds, predators, and exceptional year-round game viewing. Discover the breathtaking landscapes of the Okavango Delta with scenic bush flights connecting three exclusive safari camps. Experience the Okavango Delta with game drives, mokoro excursions, boating, walking safaris, and night drives. Enjoy Enjoy intimate accommodations, warm Botswana hospitality, dining under the stars, and traditional sundowners surrounded by pristine wilderness."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 4,
@@ -45779,14 +45143,7 @@
    "win": "Valid for Departures: 09 Jan 2027 - 20 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -46062,14 +45419,7 @@
    "included": [
     "Journey through Uganda's most iconic landscapes, from the thundering waters of Murchison Falls and the wildlife-rich Nile River to the rainforests of Kibale and Bwindi. Along the way, encounter chimpanzees, mountain gorillas, and an abundance of wildlife while experiencing the remarkable diversity that has earned Uganda its reputation as the Pearl of Africa. Highlights: Explore Kibale Forest National Park, one of Africa's premier destinations for chimpanzee tracking. Discover Discover the power of Murchison Falls, where the Nile surges through a narrow gorge before plunging into the river below. Experience Uganda's remarkable wildlife on game drives and a Nile River safari, with opportunities to spot elephants, giraffes, lions, hippos, and abundant birdlife. Enjoy an unforgettable gorilla trekking adventure in Bwindi Impenetrable Forest, home to nearly half of the world's mountain gorillas."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -46117,14 +45467,7 @@
    "included": [
     "Experience Uganda’s remarkable contrast of rainforest, savannah, and misty mountain forest on an adventurous safari centered on its most captivating primates. From the lush landscapes of Kibale Forest to Queen Elizabeth National Park and Bwindi Impenetrable Forest, track chimpanzees and endangered mountain gorillas, observing habituated families in their natural habitat. Highlights: Explore Queen Elizabeth National Park on game drives and a scenic Kazinga Channel cruise. Discover chimpanzees in Kibale’s rainforest, home to one of Africa’s highest concentrations of primates. Experience the thrill of encountering mountain gorillas in Bwindi on a once-in-a-lifetime guided trek. Enjoy intimate, character-rich lodges, seamless guiding, warm hospitality, and immersive nature throughout."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -47150,14 +46493,7 @@
    "included": [
     "An ultimate journey through South Africa, blending the refined charm of the Cape Winelands, the energy of Cape Town, and exceptional Big Five safari experiences in two of the country’s most exclusive private reserves. Highlights: Explore the charm of the Cape Winelands, where vineyard-lined valleys, historic estates, and acclaimed cuisine create a relaxed, scenic escape. Discover Cape Town and the Cape Peninsula, from dramatic coastal drives to seaside villages and the penguins of Boulders Beach. Experience exceptional Big Five safaris in two renowned private reserves, each offering a distinct bush perspective with expert guides and off-road viewing. Enjoy stylish boutique hotels and intimate lodges, where personalized service and memorable moments define each day."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 2,
@@ -47221,14 +46557,7 @@
    "included": [
     "Journey through East Africa's most iconic wildlife regions, from the Ngorongoro Highlands and Serengeti plains to the volcanic forests of Rwanda, culminating in an unforgettable encounter with mountain gorillas. Along the way, stay in a collection of distinctive lodges that reflect the character and landscapes of each destination.. Highlights: Explore the Ngorongoro Crater, one of the Natural Wonders of the World and a unique sanctuary for both predator and prey. Discover the Serengeti plains in search of migratory herds of zebra and wildebeest, alongside the predators that follow their movement across the ecosystem. Experience a journey of contrasts through diverse landscapes, rich wildlife regions, and distinctive lodges set in exceptional natural environments. Enjoy that magical hour when you observe the magnificent mountain gorillas as they interact and forage in the forest."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -47440,14 +46769,7 @@
    "included": [
     "Live out your \"Out of Africa\" fantasy with a luxurious adventure, featuring exclusive accommodations, romantic settings, and exceptional wildlife encounters in some of the world's prime safari locations. Stay at a woman-owned and run hotel with a huge social conscience, a groundbreaking wildlife reserve with East Africa's first female ranger team and an iconic lodge that celebrates Africa's past and future. Highlights: Explore the stunningly scenic landscapes of Laikipia with East Africa’s first female ranger team and visit the critically endangered northern white rhino. Discover the art of conservation by joining Segera’s anti-poaching team, gaining insight into their daily operations and vital work protecting wildlife. Experience a guided walk with a Maasai naturalist to the crest of the Out of Africa kopje where an intimate picnic awaits. Enjoy an afternoon at a village. Get a glimpse into unique way of life and meet the inspiring women from the SATUBO beading collective."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -48117,14 +47439,7 @@
    "included": [
     "This wildlife odyssey showcases some of the best destinations in Southern Africa. Witness the parade of wildlife in Hwange, the out-of-this-world spectacle of Victoria Falls and round out your adventure with the legendary Chobe National Park. Highlights: Explore the “smoke that thunders,” Victoria Falls and learn about the green steps your lodge is taking to help the falls and conserve wildlife. Discover wildlife galore on early morning walking safaris, night game drives in search of the nocturnal species and on boating excursions on the river. Experience a silent safari as you board your electric boat and quietly float along the Chobe River. Enjoy authentic bush camps which blend African charm and elegance with knowledgeable guiding for an excellent game viewing experience."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -48180,14 +47495,7 @@
    "included": [
     "Fly between Madagascar's top attractions on a chartered flight and marvel at the island's diverse landscapes and leaping lemurs. Experience its exotic beauty, from the iconic Avenue of the Baobabs with its ancient trees to the surreal Tsingy de Bemaraha, a UNESCO World Heritage site famous for its dramatic limestone spires and unique rock formations. Explore Isalo National Park, one of Madagascar’s most beloved parks, and immerse yourself in its breathtaking natural wonders. Highlights: Explore the Grand Tsingy’s towering limestone formations and spot rare lemurs in this UNESCO World Heritage Site. Discover the iconic Avenue of the Baobabs, where centuries-old trees create a striking landscape at dusk. Experience Isalo National Park, with its stunning scenery and sacred significance to the Bara tribe. Enjoy a sunset visit to Giorgio’s Window, offering panoramic views of Madagascar’s dramatic landscapes."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -48233,14 +47541,7 @@
    "included": [
     "Discover Zambia, one of Africa’s last true wildernesses, where untamed landscapes and abundant wildlife create an unparalleled safari experience. From predator-rich South Luangwa and the rugged remoteness of Lower Zambezi—home to hippos, elephants, and thrilling river adventures—to the majestic power of Victoria Falls, this itinerary offers a rich tapestry of wildlife, landscapes, and experiences—all enhanced by exceptional lodges and thoughtful touches. This is Wild Zambia, where diversity and discovery come together in unforgettable style. Highlights: Explore Zambia's wild, untouched landscapes with your \"Walking Team\" while seeing endemic wildlife like the Thornicroft's giraffe. Discover three iconic Zambia destinations while enjoying a wide range of day and night game drives. Experience Victoria Falls and enjoy a walking safari in Mosi-oa-Tunya National Park, home to closely guarded white rhino. Enjoy a myriad of adventures including canoeing, boating safaris, birding, tiger fishing, yoga and sunset cruises."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -49589,14 +48890,7 @@
    "included": [
     "Designed to witness the Great Migration in the Maasai Mara (best from August to October), this fly-in safari also explores East Africa’s other wildlife regions. Stay at luxury lodges while observing elephants beneath Mt. Kilimanjaro in Amboseli, tracking rhinos at Lewa Conservancy, and descending into the game-rich Ngorongoro Crater. Highlights: Explore Ngorongoro Crater, hailed as one of the Natural Wonders of the World, and home to both predator and prey. Discover the beauty of Amboseli with its famous large tusked elephants and views of snow-capped Mount Kilimanjaro. Experience the thrill of tracking Africa's Big Five and watching millions of wildebeest and zebras during their annual migration crossing the Mara River. Enjoy aerial game viewing as you fly between locations maximizing your safari time each step of the way."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
@@ -49655,14 +48949,7 @@
    "included": [
     "Timed for the Great Migration in Tanzania’s Serengeti (best from November to July), this fly-in safari combines iconic landscapes with exceptional wildlife. Enjoy luxury stays while exploring elephant-rich Amboseli, tracking big cats and rhinos at Lewa Conservancy, and descending into the dramatic Ngorongoro Crater. Highlights: Explore Ngorongoro Crater, hailed as one of the Natural Wonders of the World, and home to both predator and prey. Discover the beauty of Amboseli with its famous large tusked elephants and views of snow-capped Mount Kilimanjaro. Experience the thrill of tracking Africa's Big Five and watching millions of wildebeest and zebras during their annual migration crossing the Mara River. Enjoy aerial game viewing as you fly between locations maximizing your safari time each step of the way."
    ],
-   "promotions": [
-    {
-     "name": "The Best of South Africa – with an Extra Night Free in Private Reserves",
-     "endDate": "2027-02-28",
-     "exclusive": false,
-     "description": "Experience the Best of South Africa – Now with an Extra Night Free in Luxury Private Reserves Cape Town & Shamwari: City, Coast & Safari This tailor-made journey pairs the vibrant energy of Cape Town with the wild beauty of Shamwari Private Game Reserve, offering a seamless blend of culture, cuisine, and classic Big Five safari. Stay at the iconic Belmond Mount Nelson, exploring Cape Town at your own pace—from the Cape Peninsula and Boulders Beach penguins to the Winelands and the city’s culinary delights. From the coast, fly to the Eastern Cape for an immersive safari at Shamwari Eagles…"
-    }
-   ],
+   "promotions": [],
    "itin": [
     {
      "d": 1,
