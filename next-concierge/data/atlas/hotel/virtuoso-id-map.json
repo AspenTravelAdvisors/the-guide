@@ -1,7 +1,7 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-24T09:03:54.317Z",
+  "generated": "2026-12-25T09:03:19.495Z",
   "feedSynced": null,
   "localCount": 2475,
   "feedCount": 2108,
@@ -27090,7 +27090,7 @@
   },
   {
    "vid": "18615276",
-   "name": "St. Clement London",
+   "name": "St. Clement",
    "city": "London",
    "country": "United Kingdom"
   },

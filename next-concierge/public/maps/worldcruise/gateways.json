@@ -5,8 +5,8 @@
   "atlas": "worldcruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 365,
-  "journeysWithStays": 361,
+  "journeysTotal": 366,
+  "journeysWithStays": 362,
   "journeysWithHouse": 0,
   "gateways": 57,
   "hotels": 187,
@@ -1061,7 +1061,7 @@
    "promo": 1
   },
   "h_v18615276": {
-   "n": "St. Clement London",
+   "n": "St. Clement",
    "house": null,
    "aff": null,
    "city": "London",
@@ -6290,6 +6290,10 @@
   "18755888": {
    "pre": "San Diego, CA, United States",
    "post": "Sydney, Australia"
+  },
+  "18757116": {
+   "pre": "Sydney, Australia",
+   "post": "Singapore, Singapore"
   }
  }
 }

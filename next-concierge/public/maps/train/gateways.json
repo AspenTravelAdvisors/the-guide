@@ -5,9 +5,9 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 93,
-  "journeysWithStays": 90,
-  "journeysWithHouse": 34,
+  "journeysTotal": 94,
+  "journeysWithStays": 91,
+  "journeysWithHouse": 35,
   "gateways": 41,
   "hotels": 142,
   "houses": [
@@ -3986,6 +3986,11 @@
   "18536054": {
    "pre": "Edinburgh",
    "post": "Edinburgh",
+   "house": "Belmond"
+  },
+  "18536079": {
+   "pre": "Singapore",
+   "post": "Singapore",
    "house": "Belmond"
   },
   "18536082": {

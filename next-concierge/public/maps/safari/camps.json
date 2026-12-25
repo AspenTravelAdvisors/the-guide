@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 239,
-  "journeysTotal": 484,
+  "journeysWithCamps": 240,
+  "journeysTotal": 483,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -1583,28 +1583,6 @@
     "km": 18.1
    }
   ],
-  "18230663": [
-   {
-    "id": "h_00537",
-    "stop": "Ngorongoro",
-    "day": 5,
-    "km": 19.6
-   }
-  ],
-  "18230725": [
-   {
-    "id": "h_01417",
-    "stop": "Volcanoes National Park",
-    "day": 6,
-    "km": 16.2
-   },
-   {
-    "id": "h_01782",
-    "stop": "Volcanoes National Park",
-    "day": 6,
-    "km": 16.2
-   }
-  ],
   "18295007": [
    {
     "id": "h_00537",
@@ -1826,6 +1804,14 @@
     "id": "h_01778",
     "stop": "Serengeti National Park",
     "day": 8,
+    "km": 23.9
+   }
+  ],
+  "18360363": [
+   {
+    "id": "h_01778",
+    "stop": "Serengeti National Park",
+    "day": 7,
     "km": 23.9
    }
   ],
@@ -2477,14 +2463,6 @@
     "km": 19.9
    }
   ],
-  "18572609": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 7,
-    "km": 18.1
-   }
-  ],
   "18572614": [
    {
     "id": "h_01207",
@@ -2506,14 +2484,6 @@
     "id": "h_02484",
     "stop": "Okavango Delta",
     "day": 1,
-    "km": 19.9
-   }
-  ],
-  "18574019": [
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
-    "day": 6,
     "km": 19.9
    }
   ],
@@ -2885,14 +2855,6 @@
     "stop": "Livingstone",
     "day": 9,
     "km": 19.8
-   }
-  ],
-  "18597755": [
-   {
-    "id": "h_02484",
-    "stop": "Okavango Delta",
-    "day": 4,
-    "km": 19.9
    }
   ],
   "18597936": [
@@ -3959,6 +3921,52 @@
     "stop": "Victoria Falls",
     "day": 9,
     "km": 22.4
+   }
+  ],
+  "18757124": [
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 7,
+    "km": 18.1
+   }
+  ],
+  "18757126": [
+   {
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 5,
+    "km": 19.6
+   }
+  ],
+  "18757169": [
+   {
+    "id": "h_01417",
+    "stop": "Volcanoes National Park",
+    "day": 6,
+    "km": 16.2
+   },
+   {
+    "id": "h_01782",
+    "stop": "Volcanoes National Park",
+    "day": 6,
+    "km": 16.2
+   }
+  ],
+  "18757194": [
+   {
+    "id": "h_02484",
+    "stop": "Okavango Delta",
+    "day": 4,
+    "km": 19.9
+   }
+  ],
+  "18757274": [
+   {
+    "id": "h_02484",
+    "stop": "Okavango Delta",
+    "day": 6,
+    "km": 19.9
    }
   ]
  }

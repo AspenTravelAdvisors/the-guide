@@ -5033,24 +5033,6 @@
     ]
    }
   ],
-  "18107394": [
-   {
-    "n": "Kathmandu",
-    "r": "SUBCONTINENT",
-    "ll": [
-     27.7167,
-     85.3167
-    ]
-   },
-   {
-    "n": "Chitwan National Park",
-    "r": "SUBCONTINENT",
-    "ll": [
-     27.5873,
-     84.5261
-    ]
-   }
-  ],
   "18112646": [
    {
     "n": "Masai Mara National Reserve",
@@ -5318,66 +5300,6 @@
     "ll": [
      -1.4999,
      35.1527
-    ]
-   }
-  ],
-  "18230663": [
-   {
-    "n": "Arusha",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.3678,
-     36.6333
-    ]
-   },
-   {
-    "n": "Tarangire National Park",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.8333,
-     36
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   }
-  ],
-  "18230725": [
-   {
-    "n": "Kigali",
-    "r": "GREATAPES",
-    "ll": [
-     -1.9536,
-     30.0606
-    ]
-   },
-   {
-    "n": "Volcanoes National Park",
-    "r": "GREATAPES",
-    "ll": [
-     -1.5196,
-     29.4497
-    ]
-   },
-   {
-    "n": "Kigali",
-    "r": "GREATAPES",
-    "ll": [
-     -1.9536,
-     30.0606
     ]
    }
   ],
@@ -7459,6 +7381,56 @@
     ]
    }
   ],
+  "18360363": [
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   },
+   {
+    "n": "Amboseli National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.6414,
+     37.2481
+    ]
+   },
+   {
+    "n": "Arusha",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.3678,
+     36.6333
+    ]
+   },
+   {
+    "n": "Ngorongoro Crater",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.2089,
+     35.4628
+    ]
+   },
+   {
+    "n": "Serengeti National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3328,
+     34.5667
+    ]
+   },
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   }
+  ],
   "18360991": [
    {
     "n": "Johannesburg",
@@ -7590,64 +7562,6 @@
     "ll": [
      -26.1986,
      28.0429
-    ]
-   }
-  ],
-  "18361158": [
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
-    ]
-   },
-   {
-    "n": "Luxor",
-    "r": null,
-    "ll": [
-     25.6833,
-     32.7
-    ]
-   },
-   {
-    "n": "Valley of the Kings",
-    "r": null,
-    "ll": [
-     25.75,
-     32.6
-    ]
-   },
-   {
-    "n": "Edfu",
-    "r": null,
-    "ll": [
-     24.9724,
-     32.8742
-    ]
-   },
-   {
-    "n": "Aswan",
-    "r": null,
-    "ll": [
-     24.0875,
-     32.8989
-    ]
-   },
-   {
-    "n": "Abu Simbel",
-    "r": null,
-    "ll": [
-     22.3667,
-     31.6167
-    ]
-   },
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
     ]
    }
   ],
@@ -10975,32 +10889,6 @@
     ]
    }
   ],
-  "18572609": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Samburu National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     0.6181,
-     37.53
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   }
-  ],
   "18572614": [
    {
     "n": "Nairobi",
@@ -11032,32 +10920,6 @@
     "ll": [
      -4.2971,
      39.5808
-    ]
-   }
-  ],
-  "18572669": [
-   {
-    "n": "Windhoek",
-    "r": "OKAVANGO",
-    "ll": [
-     -22.57,
-     17.0836
-    ]
-   },
-   {
-    "n": "Sossusvlei",
-    "r": "OKAVANGO",
-    "ll": [
-     -24.7411,
-     15.2877
-    ]
-   },
-   {
-    "n": "Damaraland",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.5389,
-     13.4519
     ]
    }
   ],
@@ -11188,24 +11050,6 @@
    }
   ],
   "18573955": [
-   {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.25,
-     22.75
-    ]
-   }
-  ],
-  "18574019": [
-   {
-    "n": "Chobe National Park",
-    "r": "ZAMBEZI",
-    "ll": [
-     -18.6666,
-     24.5
-    ]
-   },
    {
     "n": "Okavango Delta",
     "r": "OKAVANGO",
@@ -13224,16 +13068,6 @@
     "ll": [
      -17.85,
      25.8667
-    ]
-   }
-  ],
-  "18597755": [
-   {
-    "n": "Okavango Delta",
-    "r": "OKAVANGO",
-    "ll": [
-     -19.25,
-     22.75
     ]
    }
   ],
@@ -18014,6 +17848,146 @@
      25.8566
     ]
    }
+  ],
+  "18757124": [
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   },
+   {
+    "n": "Samburu National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     0.6181,
+     37.53
+    ]
+   },
+   {
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.4999,
+     35.1527
+    ]
+   }
+  ],
+  "18757126": [
+   {
+    "n": "Arusha",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.3678,
+     36.6333
+    ]
+   },
+   {
+    "n": "Tarangire National Park",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.8333,
+     36
+    ]
+   },
+   {
+    "n": "Ngorongoro",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.15,
+     35.475
+    ]
+   },
+   {
+    "n": "Serengeti",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3308,
+     34.8333
+    ]
+   }
+  ],
+  "18757169": [
+   {
+    "n": "Kigali",
+    "r": "GREATAPES",
+    "ll": [
+     -1.9536,
+     30.0606
+    ]
+   },
+   {
+    "n": "Volcanoes National Park",
+    "r": "GREATAPES",
+    "ll": [
+     -1.5196,
+     29.4497
+    ]
+   },
+   {
+    "n": "Kigali",
+    "r": "GREATAPES",
+    "ll": [
+     -1.9536,
+     30.0606
+    ]
+   }
+  ],
+  "18757193": [
+   {
+    "n": "Windhoek",
+    "r": "OKAVANGO",
+    "ll": [
+     -22.57,
+     17.0836
+    ]
+   },
+   {
+    "n": "Sossusvlei",
+    "r": "OKAVANGO",
+    "ll": [
+     -24.7411,
+     15.2877
+    ]
+   },
+   {
+    "n": "Damaraland",
+    "r": "OKAVANGO",
+    "ll": [
+     -19.5389,
+     13.4519
+    ]
+   }
+  ],
+  "18757194": [
+   {
+    "n": "Okavango Delta",
+    "r": "OKAVANGO",
+    "ll": [
+     -19.25,
+     22.75
+    ]
+   }
+  ],
+  "18757274": [
+   {
+    "n": "Chobe National Park",
+    "r": "ZAMBEZI",
+    "ll": [
+     -18.6666,
+     24.5
+    ]
+   },
+   {
+    "n": "Okavango Delta",
+    "r": "OKAVANGO",
+    "ll": [
+     -19.25,
+     22.75
+    ]
+   }
   ]
  },
  "TRIPS": [
@@ -21489,7 +21463,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18589279/africanwondersafourseasonsprivatejetexperience",
    "days": 14,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_6.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7_0821.webp",
    "from": "Athens, Greece",
    "to": "Johannesburg, South Africa",
    "country": "Egypt",
@@ -22028,7 +22002,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18633802/aroundtheworldbyprivatejetthesignatureexpedition",
    "days": 27,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_8.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_24.webp",
    "from": "Washington, DC, United States",
    "to": "Washington, DC, United States",
    "country": "Australia",
@@ -22356,7 +22330,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18580348/asiaunveilediafourseasonsprivatejetexperience",
    "days": 17,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_112.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_97.webp",
    "from": "Tokyo, Japan",
    "to": "Bangkok Noi, Thailand",
    "country": "Bhutan",
@@ -23519,16 +23493,16 @@
    ],
    "promotions": [
     {
-     "name": "Punakha Honeymoon",
-     "endDate": "2026-12-31",
-     "exclusive": false,
-     "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
-    },
-    {
      "name": "Milestone Celebrations Offer",
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
+    },
+    {
+     "name": "Punakha Honeymoon",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
     },
     {
      "name": "Stay 3, SDF Free at Punakha",
@@ -25585,13 +25559,13 @@
    "route": "18631028"
   },
   {
-   "id": "18572609",
+   "id": "18757124",
    "n": "Captivating Kenya",
    "b": "africantravel",
    "g": [
     "EASTAFRICA"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18572609/captivatingkenya",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757124/captivatingkenya",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_22.webp",
    "from": "Nairobi, Kenya",
@@ -25599,7 +25573,6 @@
    "country": "Kenya",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -25614,7 +25587,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 19 Dec 2027",
+   "win": "Valid for Departures: 05 Jan 2027 - 19 Dec 2027",
    "description": "Explore Kenya's oldest national park in search of endangered black and white rhino.Discover the untamed beauty of the Mara and the pristine wilderness of the northern frontier.Experience a behind the scenes tour of Reteti Elephant Sanctuary, Kenya's first community owned and managed elephant orphanage.Enjoy incredible views of the Matthews Range from your beautifully appointed treehouse nestled in a forest glade.",
    "included": [
     "This exclusive adventure combines the Maasai Mara and Samburu, two of Kenya’s premier safari regions, offering exceptional wildlife viewing at private conservancies and the chance to engage in conservation efforts, all while enjoying the luxury of the finest safari camps. Highlights: Explore Kenya’s oldest national park in search of endangered black and white rhino. Discover the untamed beauty of the Mara and its incredible cycle of life. Experience a behind the scenes tour of Reteti Elephant Sanctuary, Kenya’s first community owned and managed elephant orphanage. Enjoy luxurious stays at Cottar’s 1920s Camp and Sarara, some of Kenya’s most renowned camps."
@@ -25634,7 +25607,7 @@
      "n": "Masai Mara National Reserve"
     }
    ],
-   "route": "18572609"
+   "route": "18757124"
   },
   {
    "id": "16628899",
@@ -26671,7 +26644,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18654711/coastlinescultureifourseasonsprivatejetexperience",
    "days": 23,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_112.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_97.webp",
    "from": "San Francisco, CA, United States",
    "to": "Hook, United Kingdom",
    "country": "China",
@@ -27432,21 +27405,20 @@
    "route": "18600963"
   },
   {
-   "id": "18572669",
+   "id": "18757193",
    "n": "Deserts And Dunes Of Namibia",
    "b": "africantravel",
    "g": [
     "OKAVANGO"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18572669/desertsanddunesofnamibia",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757193/desertsanddunesofnamibia",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_44.webp",
    "from": "Windhoek, Namibia",
-   "to": "Skeleton Coast / Depart",
+   "to": "",
    "country": "Namibia",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -27461,7 +27433,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Discover Namibia's extraordinary contrasts on this nine-day luxury journey, from the towering red dunes of Sossusvlei and the ancient landscapes of Damaraland to the wild, windswept Skeleton Coast. Traveling by scenic light aircraft between destinations, you'll stay in some of the country's most exceptional lodges while experiencing unforgettable wildlife, dramatic scenery, and the raw beauty of one of Africa's last great wildernesses. Highlights: Explore the iconic dunes of Sossusvlei and the breathtaking landscapes of the Namib Desert. Discover the ancient valleys and desert-adapted wildlife of rugged Damaraland. Experience the remote Skeleton Coast where towering dunes meet the Atlantic Ocean from one of the most unique lodges on the continent. Enjoy scenic flights between destinations, luxury accommodations, and immersive safari experiences."
@@ -27481,16 +27453,16 @@
      "n": "Damaraland"
     }
    ],
-   "route": "18572669"
+   "route": "18757193"
   },
   {
-   "id": "18230725",
+   "id": "18757169",
    "n": "Discover Rwanda",
    "b": "africantravel",
    "g": [
     "GREATAPES"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18230725/discoverrwanda",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757169/discoverrwanda",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_4.webp",
    "from": "Kigali, Rwanda",
@@ -27498,7 +27470,6 @@
    "country": "Rwanda",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -27513,7 +27484,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 15 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 15 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Discover Rwanda’s enchanting land of a thousand hills with a luxury safari featuring exceptional camps, seamless VIP airport service, and unforgettable wildlife encounters. Explore the diverse landscapes of Akagera National Park before trekking through Volcanoes National Park in search of the magnificent mountain gorillas. Highlights: Explore the land of a thousand hills and its magnificent mountains. Discover how planting a tree leaves a lasting legacy in Rwanda. Experience a fascinating walk through a tea plantation and learn what makes the perfect cup of tea. Enjoy epic panoramic views from a scenic helicopter flight."
@@ -27533,7 +27504,7 @@
      "n": "Kigali"
     }
    ],
-   "route": "18230725"
+   "route": "18757169"
   },
   {
    "id": "18301680",
@@ -27649,13 +27620,13 @@
    "route": "18301921"
   },
   {
-   "id": "18230663",
+   "id": "18757126",
    "n": "Discover the Wonders of Tanzania",
    "b": "africantravel",
    "g": [
     "EASTAFRICA"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18230663/discoverthewondersoftanzania",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757126/discoverthewondersoftanzania",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_17.webp",
    "from": "Arusha, Tanzania",
@@ -27663,7 +27634,6 @@
    "country": "Tanzania",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -27678,7 +27648,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 15 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 15 Dec 2027",
    "description": "Explore Tarangire National Park, a picturesque landscape filled with ancient baobab trees and ambling elephants.Discover the Ngorongoro Crater, hailed as one of the Natural Wonders of the World, and home to both predator and prey.Experience a visit to the Maasai of Ololosokwan. This is a wonderful opportunity to interact with this unique tribe, who are always enthusiastic to share their cultural beliefs.Enjoy exclusive wildlife viewing at Taasa Private Reserve. Explore the reserve on day and night game drives, and incredible walking safaris.",
    "included": [
     "Discover the iconic landscapes of Northern Tanzania on this luxury flying safari. Encounter Tarangire's renowned elephant herds, explore the wildlife-rich Ngorongoro Crater, and experience the endless plains of the Serengeti while staying in exceptional camps and lodges. Highlights: Explore Tarangire National Park, a picturesque landscape filled with ancient baobab trees and ambling elephants. Discover the Ngorongoro Crater, hailed as one of the Natural Wonders of the World, and home to both predator and prey. Experience the remarkable wildlife of the Serengeti, where the rhythm of the bush continues around the clock—from predators on the hunt to herds grazing across the plains, every moment offers something new to witness. Enjoy vistas as far as the eye can see, from a balloon safari above the Serengeti."
@@ -27702,7 +27672,7 @@
      "n": "Serengeti"
     }
    ],
-   "route": "18230663"
+   "route": "18757126"
   },
   {
    "id": "16723514",
@@ -28510,7 +28480,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18368504/edgesofthelivingworldasiaandoceaniabyprivatejet",
    "days": 22,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_2.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_20.webp",
    "from": "Anchorage, AK, United States",
    "to": "Singapore  , Singapore",
    "country": "Australia",
@@ -28568,80 +28538,6 @@
    "route": "18368504"
   },
   {
-   "id": "18361158",
-   "n": "Egypt and the Nile",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361158/egyptandthenile",
-   "days": 10,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Cairo, Egypt",
-   "to": "Cairo, Egypt",
-   "country": "Egypt",
-   "world": false,
-   "mks": [
-    "2026-12",
-    "2027-01",
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11",
-    "2027-12",
-    "2028-01"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 06 Jan 2028",
-   "description": "The mysteries of Egypt have captivated travellers for centuries. Now it’s your turn to explore the Land of the Pharaohs with an expert A&K Egyptologist at your side as you discover its quintessential archaeological treasures and cruise for four nights along the Nile aboard Sun Boat IV, an A&K Sanctuary.",
-   "included": [
-    "Travelling Bell Boy® Luggage Handling",
-    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
-    "Airport Meet and Greet with Private Transfers",
-    "Traveller’s Valet® Laundry Service",
-    "Internet Access",
-    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$1,225 value) Cairo/Luxor; Aswan/Abu Simbel/Aswan/Cairo"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Cairo"
-    },
-    {
-     "d": 4,
-     "n": "Luxor"
-    },
-    {
-     "d": 5,
-     "n": "Valley of the Kings"
-    },
-    {
-     "d": 6,
-     "n": "Edfu"
-    },
-    {
-     "d": 7,
-     "n": "Aswan"
-    },
-    {
-     "d": 8,
-     "n": "Abu Simbel"
-    },
-    {
-     "d": 1,
-     "n": "Cairo"
-    }
-   ],
-   "route": "18361158"
-  },
-  {
    "id": "16164986",
    "n": "Elephant Healthcare, Private Luang Prabang Experience, Laos",
    "b": "ak",
@@ -28674,14 +28570,14 @@
    "route": "16164986"
   },
   {
-   "id": "18574019",
+   "id": "18757274",
    "n": "Essential Botswana",
    "b": "africantravel",
    "g": [
     "OKAVANGO",
     "ZAMBEZI"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18574019/essentialbotswana",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757274/essentialbotswana",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_5.webp",
    "from": "Chobe National Park, Botswana",
@@ -28689,7 +28585,6 @@
    "country": "Botswana",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -28704,7 +28599,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Discover the essence of Botswana on a flying safari through Chobe and the Okavango Delta, where vast elephant herds, pristine waterways, and extraordinary wildlife encounters unfold in iconic luxury camps. Highlights: Explore the Okavango Delta’s shimmering channels, lagoons, and floodplains by mokoro, boat, and safari vehicle. Discover Chobe’s legendary elephant herds gathering along the river on game drives and scenic cruises. Experience exceptional wildlife encounters in private concessions known for predators, plains game, and prolific birdlife. Enjoy beautifully designed camps, warm hospitality, and unforgettable moments in the heart of the bush."
@@ -28720,7 +28615,7 @@
      "n": "Okavango Delta"
     }
    ],
-   "route": "18574019"
+   "route": "18757274"
   },
   {
    "id": "15135782",
@@ -30614,7 +30509,7 @@
    "g": [],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18589287/grandhorizonsafourseasonsprivatejetexperience",
    "days": 23,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_8_0821.webp",
    "from": "Napa, CA, United States",
    "to": "Milano, Italy",
    "country": "Italy",
@@ -32244,7 +32139,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18580338/internationalintrigueifourseasonsprivatejetexperience",
    "days": 21,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_6.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7_0821.webp",
    "from": "Seattle, WA, United States",
    "to": "Paris, France",
    "country": "France",
@@ -32326,7 +32221,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18341861/internationalintrigueafourseasonsprivatejetexperience",
    "days": 21,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_6.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7_0821.webp",
    "from": "Seattle, WA, United States",
    "to": "Paris, France",
    "country": "France",
@@ -33301,6 +33196,77 @@
     }
    ],
    "route": "18617843"
+  },
+  {
+   "id": "18360363",
+   "n": "Kenya and Tanzania Safari Adventure",
+   "b": "ak",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18360363/kenyaandtanzaniasafariadventure",
+   "days": 12,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Nairobi, Kenya",
+   "to": "Nairobi, Kenya",
+   "country": "Kenya",
+   "world": false,
+   "mks": [
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 02 Jan 2028",
+   "description": "For a classic East African safari experience offering up-close encounters with wild game roaming vast, sun-drenched panoramas, as well as restful stays in spacious lodges with ideal locations in the region’s greatest parks and reserves, this journey checks all the boxes.",
+   "included": [
+    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
+    "Airport Meet and Greet with Private Transfers",
+    "Travelling Bell Boy® Luggage Handling",
+    "Traveller’s Valet® Laundry Service",
+    "Internet Access",
+    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
+    "24/7 A&K On-Call Support",
+    "Internal Air Included (Economy Class, AU$2,295 value) Serengeti/Tarime; Migori/Maasai Mara/Nairobi"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Nairobi"
+    },
+    {
+     "d": 2,
+     "n": "Amboseli National Park"
+    },
+    {
+     "d": 4,
+     "n": "Arusha"
+    },
+    {
+     "d": 5,
+     "n": "Ngorongoro Crater"
+    },
+    {
+     "d": 7,
+     "n": "Serengeti National Park"
+    },
+    {
+     "d": 1,
+     "n": "Nairobi"
+    }
+   ],
+   "route": "18360363"
   },
   {
    "id": "18473632",
@@ -37502,50 +37468,6 @@
     }
    ],
    "route": "15265067"
-  },
-  {
-   "id": "18107394",
-   "n": "Nepalese Mountain Tour and Jungle Safari",
-   "b": "andbeyond",
-   "g": [
-    "SUBCONTINENT"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18107394/nepalesemountaintourandjunglesafari",
-   "days": 7,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/18100729_2_15.webp",
-   "from": "Kathmandu, Nepal",
-   "to": "Chitwan National Park, Nepal",
-   "country": "Nepal",
-   "world": false,
-   "mks": [
-    "2026-12"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2026",
-   "description": "Your journey at a glance Explore the exceptional attractions of Kathmandu and the beautiful Chitwan National Park on this interpretive 7-day Nepal tour. With its truly awe-inspiring snow-capped giants and delightfully charming people, exquisite Nepal is home to monasteries, yaks and eight of the world’s highest mountain peaks (including the world-renowned Mount Everest). Your adventure kicks-off in Nepal’s capital city. Kathmandu offers a wealth of cultural attractions. Begin your adventure with a once-in-a-lifetime flight towards the Everest region and the breathtaking landscapes surrounding this giant. Afterwards, you will have the opportunity to embark on a full-day sightseeing tour of…",
-   "included": [
-    "Kathmandu Accommodation All transfers and sightseeing tours Entrance fees at all monuments Flights Travel Journal Bottled water All current taxes as on date Airport departure taxes Wi-Fi",
-    "Meghauli Serai, Chitwan Accommodation Non-bar hot beverages Activities All entrance fees, still camera charge and government taxes Transportation Laundry Services of English-speaking naturalist Wi-Fi"
-   ],
-   "promotions": [
-    {
-     "name": "Timeless Tibet",
-     "endDate": "2027-02-20",
-     "exclusive": false,
-     "description": "Timeless Tibet 7 Days from USD 2,852 per person Sanctuaries of the Roof of the World. What draws you higher — the altitude, or the insight? Over seven considered days, this journey moves through the spiritual and architectural heart of Tibet with quiet intention. In Lhasa, the so-called Place of the Gods, you will stand before the vast Potala Palace, join pilgrims at the Jokhang Temple, and wander the great monastic universities of Drepung and Sera. Time slows in the gardens of Norbulingka, once the Dalai Lama’s summer residence. From here, the road climbs to Ganden Monastery and over…"
-    }
-   ],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Kathmandu"
-    },
-    {
-     "d": 5,
-     "n": "Chitwan National Park"
-    }
-   ],
-   "route": "18107394"
   },
   {
    "id": "18338582",
@@ -44248,13 +44170,13 @@
    "route": "16163849"
   },
   {
-   "id": "18597755",
+   "id": "18757194",
    "n": "The Last Refuge",
    "b": "africantravel",
    "g": [
     "OKAVANGO"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18597755/thelastrefuge",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757194/thelastrefuge",
    "days": 9,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_5.webp",
    "from": "",
@@ -44262,7 +44184,6 @@
    "country": "Botswana",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -44277,7 +44198,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Experience Botswana's remarkable wilderness on this nine-day luxury safari through three extraordinary safari regions. From the elephant-rich Linyanti Reserve to the pristine waterways of the Okavango Delta, enjoy exceptional wildlife encounters, scenic bush flights, and stays at three intimate luxury camps. With expertly guided safari activities and exclusive access to private concessions, every day offers a new perspective on Botswana's incredible landscapes and abundant wildlife. Highlights: Explore the wildlife-rich Linyanti Reserve, home to large elephant herds, predators, and exceptional year-round game viewing. Discover the breathtaking landscapes of the Okavango Delta with scenic bush flights connecting three exclusive safari camps. Experience the Okavango Delta with game drives, mokoro excursions, boating, walking safaris, and night drives. Enjoy Enjoy intimate accommodations, warm Botswana hospitality, dining under the stars, and traditional sundowners surrounded by pristine wilderness."
@@ -44289,7 +44210,7 @@
      "n": "Okavango Delta"
     }
    ],
-   "route": "18597755"
+   "route": "18757194"
   },
   {
    "id": "18325791",
@@ -46657,7 +46578,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18375302/uncharteddiscoveryifourseasonsprivatejetexperience",
    "days": 21,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_8_0821.webp",
    "from": "Los Angeles, CA, United States",
    "to": "Papagayo Peninsula, Costa Rica, Costa Rica",
    "country": "Antarctica",
@@ -47572,7 +47493,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18460819/wildlifenaturalwonderstheamericasbyprivatejet",
    "days": 16,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_2.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_20.webp",
    "from": "Big Sky, MT, United States",
    "to": "Sea of Cortez, Mexico",
    "country": "Brazil",
@@ -48780,7 +48701,7 @@
    ],
    "u": "https://www.virtuoso.com/advisor/brianharris/tours/18545233/worldofadventureifourseasonsprivatejetexperience",
    "days": 24,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_7.webp",
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/16810276_2_8_0821.webp",
    "from": "Seattle, WA, United States",
    "to": "Los Angeles, CA, United States",
    "country": "Colombia",

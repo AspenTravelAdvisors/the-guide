@@ -507,7 +507,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00400": {
    "n": "Cheval Blanc Seychelles",
@@ -3605,7 +3605,7 @@
    "promo": 1
   },
   "h_v18615276": {
-   "n": "St. Clement London",
+   "n": "St. Clement",
    "house": null,
    "aff": null,
    "city": "London",
