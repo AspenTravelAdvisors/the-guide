@@ -7279,12 +7279,6 @@
    "lon": -7.989826,
    "label": "Selman Marrakech, Marrakech, Morocco"
   },
-  "h_01725": {
-   "hotelId": "100159234",
-   "lat": 20.83553,
-   "lon": -156.91753,
-   "label": "Sensei Lanai A Four Seasons, Lanai city, HI, USA"
-  },
   "h_01727": {
    "hotelId": "102283351",
    "lat": -34.987224,
@@ -10218,12 +10212,6 @@
    "lat": -33.41401,
    "lon": -70.59846,
    "label": "W Santiago, Santiago, Chile"
-  },
-  "h_02435": {
-   "hotelId": "100002524",
-   "lat": 25.797548,
-   "lon": -80.128332,
-   "label": "W South Beach, Miami beach, FL, USA"
   },
   "h_02440": {
    "hotelId": "100045654",

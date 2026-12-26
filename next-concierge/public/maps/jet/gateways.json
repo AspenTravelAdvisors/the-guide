@@ -5,8 +5,8 @@
   "atlas": "jet",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 132,
-  "journeysWithStays": 129,
+  "journeysTotal": 131,
+  "journeysWithStays": 128,
   "journeysWithHouse": 22,
   "gateways": 94,
   "hotels": 314,
@@ -255,7 +255,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00111": {
    "n": "Anantara Palazzo Naiadi Rome",
@@ -800,7 +800,7 @@
     16.3697
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16568516_2_0.webp",
-   "rooms": 100,
+   "rooms": 101,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -1664,7 +1664,7 @@
    "promo": 1
   },
   "h_v18615276": {
-   "n": "St. Clement London",
+   "n": "St. Clement",
    "house": null,
    "aff": null,
    "city": "London",
@@ -1997,7 +1997,7 @@
     -110.763
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16320081_2_0.webp",
-   "rooms": 55,
+   "rooms": 65,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -2205,7 +2205,7 @@
     25.8988,
     -80.1233
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14388867_2_0.webp",
    "rooms": 113,
    "perks": [
     "Daily breakfast",
@@ -2364,7 +2364,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_v6163952": {
    "n": "The Potomac Hotel, Autograph Collection",
@@ -2376,7 +2376,7 @@
     38.8834,
     -77.0304
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4095_2_1.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4095_2_3.webp",
    "rooms": 373,
    "perks": [
     "Daily breakfast",
@@ -2440,7 +2440,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01103": {
    "n": "La Mamounia",
@@ -2991,7 +2991,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00046": {
    "n": "Alila Shanghai",
@@ -5346,7 +5346,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00996": {
    "n": "InterContinental Phuket Resort",
@@ -5359,7 +5359,7 @@
     98.2831
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16633734_2_0.webp",
-   "rooms": 264,
+   "rooms": 221,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -5475,7 +5475,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01080": {
    "n": "Kona Village, A Rosewood Resort",
@@ -5551,7 +5551,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01376": {
    "n": "Nekajui, a Ritz-Carlton Reserve",
@@ -5808,7 +5808,7 @@
     26.2041,
     -80.1604
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4262_2_11.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4262_2_13.webp",
    "rooms": 2500,
    "perks": [
     "Daily breakfast",
@@ -8623,10 +8623,6 @@
   "18630979": {
    "pre": "Edinburgh, Scotland",
    "post": "Monte-Carlo"
-  },
-  "18631009": {
-   "pre": null,
-   "post": "Nairobi"
   },
   "18633469": {
    "pre": "Miami",

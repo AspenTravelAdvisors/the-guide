@@ -220,7 +220,8 @@
       "place": "Miami Beach, Florida",
       "kind": "hotel",
       "source": "W Southbeach",
-      "listings": [{ "collection": "hotel", "id": "h_02435" }]
+      "confidence": "likely",
+      "reviewNote": "W South Beach left the Virtuoso feed on 2026-12-22, so it is named and not badged. It was h_02435."
     },
     {
       "name": "Kimpton Hotel Palomar",
@@ -951,10 +952,11 @@
       "listings": [{ "collection": "hotel", "id": "h_02047" }]
     },
     {
-      "name": "Il Sereno",
+      "name": "Jumeirah Lake Como",
       "place": "Lake Como, Italy",
       "kind": "hotel",
       "source": "il Sereno",
+      "aliases": ["Il Sereno"],
       "listings": [{ "collection": "hotel", "id": "h_00965" }]
     },
     {

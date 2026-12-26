@@ -616,7 +616,35 @@ const feed = feedDoc.hotels;
 const existing = fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, 'utf8')) : {};
 const overrides = existing.overrides ?? {};
 
-const result = buildMap(local, feed, loadLedger());
+const ledger = loadLedger();
+const result = buildMap(local, feed, ledger);
+
+/*
+ * A renamed hotel is still the same hotel.
+ *
+ * Matching starts from names every night, so the night Virtuoso renamed Il
+ * Sereno to "Jumeirah Lake Como" our record matched nothing: it was delisted,
+ * the same property came back as a new record under a new id, and the answer
+ * page naming it failed the sync for days. The product id had not changed. So
+ * a record the names lost keeps the product it was matched to last time, as
+ * long as the feed still carries it, no other record has claimed it, and
+ * nobody has ruled the pair apart.
+ */
+{
+  const byVid = new Map(feed.map(f => [f.vid, f]));
+  const claimed = new Set(Object.values(result.matched).map(m => m.vid));
+  const settled = new Set([...result.duplicates.map(d => d.drop), ...Object.keys(result.matched)]);
+  for (const h of local) {
+    const vid = existing.matched?.[h.id]?.vid;
+    const hit = vid && byVid.get(vid);
+    if (!hit || settled.has(h.id) || claimed.has(vid) || ledger.veto.get(h.id)?.has(String(vid))) continue;
+    result.matched[h.id] = { vid, how: 'renamed', localName: h.name, virtuosoName: hit.name };
+    claimed.add(vid);
+    result.unmatchedLocal = result.unmatchedLocal.filter(u => u.id !== h.id);
+    result.unmatchedApi = result.unmatchedApi.filter(u => u.vid !== vid);
+    console.log(`renamed by Virtuoso: ${h.id} ${h.name} -> ${hit.name}`);
+  }
+}
 
 // Hand-corrections win over anything the matcher decided.
 for (const [localId, vid] of Object.entries(overrides)) {

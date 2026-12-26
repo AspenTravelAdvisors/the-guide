@@ -1,11 +1,11 @@
 {
  "_meta": {
   "purpose": "Maps local hotel ids to Virtuoso product ids. Regenerate with scripts/match-virtuoso-hotels.mjs.",
-  "generated": "2026-12-18T15:43:37.621Z",
+  "generated": "2026-12-25T09:03:19.495Z",
   "feedSynced": null,
   "localCount": 2475,
-  "feedCount": 2107,
-  "matchedCount": 2326
+  "feedCount": 2108,
+  "matchedCount": 2325
  },
  "overrides": {
   "h_00408": "6176935",
@@ -4075,12 +4075,6 @@
    "localName": "Hotel New Otani Tokyo EXECUTIVE HOUSE ZEN",
    "virtuosoName": "Hotel New Otani Tokyo EXECUTIVE HOUSE ZEN"
   },
-  "h_00897": {
-   "vid": "6164156",
-   "how": "name+country",
-   "localName": "Hotel Pitrizza",
-   "virtuosoName": "Hotel Pitrizza"
-  },
   "h_00898": {
    "vid": "16143181",
    "how": "name+country",
@@ -4356,12 +4350,6 @@
    "how": "name+country",
    "localName": "Il San Pietro di Positano",
    "virtuosoName": "Il San Pietro di Positano"
-  },
-  "h_00965": {
-   "vid": "14816473",
-   "how": "name+country",
-   "localName": "Il Sereno",
-   "virtuosoName": "Il Sereno"
   },
   "h_00966": {
    "vid": "6616369",
@@ -4752,12 +4740,6 @@
    "how": "name+country",
    "localName": "Jumeirah Mallorca",
    "virtuosoName": "Jumeirah Mallorca"
-  },
-  "h_01038": {
-   "vid": "16590905",
-   "how": "name+country",
-   "localName": "Jumeirah Marsa Al Arab Resort & Residences",
-   "virtuosoName": "Jumeirah Marsa Al Arab Resort & Residences"
   },
   "h_01039": {
    "vid": "16329207",
@@ -7873,18 +7855,6 @@
    "localName": "Selman Marrakech",
    "virtuosoName": "Selman Marrakech"
   },
-  "h_01725": {
-   "vid": "6164183",
-   "how": "name+country",
-   "localName": "Sensei Lana'i, A Four Seasons Resort",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort"
-  },
-  "h_01726": {
-   "vid": "6164183",
-   "how": "name+country",
-   "localName": "Sensei Lana'i, a Four Seasons Resort",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort"
-  },
   "h_01727": {
    "vid": "16320121",
    "how": "name+country",
@@ -8051,7 +8021,7 @@
    "vid": "6163817",
    "how": "name+country",
    "localName": "Sina Brufani",
-   "virtuosoName": "Sina Brufani"
+   "virtuosoName": "Sina Brufani, Autograph Collection"
   },
   "h_01775": {
    "vid": "16395462",
@@ -11077,12 +11047,6 @@
    "localName": "W Santiago",
    "virtuosoName": "W Santiago"
   },
-  "h_02435": {
-   "vid": "6606570",
-   "how": "name+country",
-   "localName": "W South Beach",
-   "virtuosoName": "W South Beach"
-  },
   "h_02436": {
    "vid": "6164363",
    "how": "name+country",
@@ -11911,17 +11875,11 @@
    "localName": "Hamilton Princess & Beach Club",
    "virtuosoName": "Hamilton Princess & Beach Club, A Fairmont Managed Hotel"
   },
-  "h_00801": {
-   "vid": "18075196",
-   "how": "fuzzy:0.80",
-   "localName": "Hospes Infante Sagres",
-   "virtuosoName": "Infante Sagres"
-  },
   "h_00802": {
    "vid": "18075196",
-   "how": "fuzzy:0.67",
+   "how": "fuzzy:0.75",
    "localName": "Hospes Infante Sagres Porto",
-   "virtuosoName": "Infante Sagres"
+   "virtuosoName": "Experimental Porto, Infante Sagres"
   },
   "h_00810": {
    "vid": "11170313",
@@ -12066,6 +12024,12 @@
    "how": "duplicate-of:h_01028",
    "localName": "Jing An Shangri-La",
    "virtuosoName": "Jing An Shangri-La, Shanghai"
+  },
+  "h_01038": {
+   "vid": "16590905",
+   "how": "fuzzy:0.89",
+   "localName": "Jumeirah Marsa Al Arab Resort & Residences",
+   "virtuosoName": "Jumeirah Marsa Al Arab"
   },
   "h_01055": {
    "vid": "6164527",
@@ -12474,6 +12438,18 @@
    "how": "duplicate-of:h_01719",
    "localName": "Saxon Hotel",
    "virtuosoName": "Saxon Hotel, Villas & Spa"
+  },
+  "h_01725": {
+   "vid": "6164399",
+   "how": "duplicate-of:h_00679",
+   "localName": "Sensei Lana'i, A Four Seasons Resort",
+   "virtuosoName": "Four Seasons Resort Lana'i"
+  },
+  "h_01726": {
+   "vid": "6164399",
+   "how": "duplicate-of:h_00679",
+   "localName": "Sensei Lana'i, a Four Seasons Resort",
+   "virtuosoName": "Four Seasons Resort Lana'i"
   },
   "h_01734": {
    "vid": "11155193",
@@ -12961,6 +12937,12 @@
    "localName": "Vomo Island Resort",
    "virtuosoName": "Vomo Island Resort, Fiji"
   },
+  "h_02435": {
+   "vid": "15617578",
+   "how": "duplicate-of:h_00007",
+   "localName": "W South Beach",
+   "virtuosoName": "1 Hotel South Beach"
+  },
   "h_02456": {
    "vid": "16791601",
    "how": "duplicate-of:h_02455",
@@ -13410,6 +13392,12 @@
    "how": "ledger-of:h_00876",
    "localName": "Hotel Jerome",
    "virtuosoName": "Hotel Jerome, Auberge Collection"
+  },
+  "h_00897": {
+   "vid": "6164156",
+   "how": "stub-of:6164156",
+   "localName": "Hotel Pitrizza",
+   "virtuosoName": "Cheval Blanc Pitrizza - Costa Smeralda"
   },
   "h_00906": {
    "vid": "6164302",
@@ -13951,6 +13939,12 @@
    "localName": "the DOUGLAS",
    "virtuosoName": "the DOUGLAS, an Autograph Collection Hotel"
   },
+  "h_00965": {
+   "vid": "14816473",
+   "how": "renamed",
+   "localName": "Il Sereno",
+   "virtuosoName": "Jumeirah Lake Como"
+  },
   "h_00408": {
    "vid": "6176935",
    "how": "override",
@@ -13972,6 +13966,23 @@
  },
  "ambiguous": [],
  "collisions": [
+  {
+   "vid": "15617578",
+   "virtuosoName": "1 Hotel South Beach",
+   "localIds": [
+    "h_00007",
+    "h_02435"
+   ],
+   "localNames": [
+    "1 Hotel South Beach",
+    "W South Beach"
+   ],
+   "how": [
+    "name+country",
+    "duplicate-of:h_00007"
+   ],
+   "confident": true
+  },
   {
    "vid": "16257303",
    "virtuosoName": "1 Hotel West Hollywood",
@@ -15526,6 +15537,26 @@
    "how": [
     "name+country",
     "duplicate-of:h_00666"
+   ],
+   "confident": true
+  },
+  {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "localIds": [
+    "h_00679",
+    "h_01725",
+    "h_01726"
+   ],
+   "localNames": [
+    "Four Seasons Resort Lana'i",
+    "Sensei Lana'i, A Four Seasons Resort",
+    "Sensei Lana'i, a Four Seasons Resort"
+   ],
+   "how": [
+    "name+country",
+    "duplicate-of:h_00679",
+    "duplicate-of:h_00679"
    ],
    "confident": true
   },
@@ -18242,23 +18273,6 @@
    "confident": true
   },
   {
-   "vid": "6164183",
-   "virtuosoName": "Sensei Lana'i, A Four Seasons Resort",
-   "localIds": [
-    "h_01725",
-    "h_01726"
-   ],
-   "localNames": [
-    "Sensei Lana'i, A Four Seasons Resort",
-    "Sensei Lana'i, a Four Seasons Resort"
-   ],
-   "how": [
-    "name+country",
-    "name+country"
-   ],
-   "confident": true
-  },
-  {
    "vid": "15767952",
    "virtuosoName": "Shangri-La Boracay, Philippines",
    "localIds": [
@@ -20397,23 +20411,6 @@
    "confident": false
   },
   {
-   "vid": "18075196",
-   "virtuosoName": "Infante Sagres",
-   "localIds": [
-    "h_00801",
-    "h_00802"
-   ],
-   "localNames": [
-    "Hospes Infante Sagres",
-    "Hospes Infante Sagres Porto"
-   ],
-   "how": [
-    "fuzzy:0.80",
-    "fuzzy:0.67"
-   ],
-   "confident": false
-  },
-  {
    "vid": "6164187",
    "virtuosoName": "Mykonos Blu, A Resort to Live®",
    "localIds": [
@@ -22175,6 +22172,30 @@
    "note": "both our records carry the same coordinate"
   },
   {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "keep": "h_00679",
+   "drop": "h_01725",
+   "keepName": "Four Seasons Resort Lana'i",
+   "dropName": "Sensei Lana'i, A Four Seasons Resort",
+   "score": 0.86,
+   "ourMetresFromSupplier": 10653.270647511892,
+   "twinMetresFromSupplier": 120.81574044408195,
+   "note": "our coordinate for the dropped record was wrong"
+  },
+  {
+   "vid": "6164399",
+   "virtuosoName": "Four Seasons Resort Lana'i",
+   "keep": "h_00679",
+   "drop": "h_01726",
+   "keepName": "Four Seasons Resort Lana'i",
+   "dropName": "Sensei Lana'i, a Four Seasons Resort",
+   "score": 0.86,
+   "ourMetresFromSupplier": 10653.270647511892,
+   "twinMetresFromSupplier": 120.81574044408195,
+   "note": "our coordinate for the dropped record was wrong"
+  },
+  {
    "vid": "11155193",
    "virtuosoName": "Shangri-La Bosphorus, Istanbul",
    "keep": "h_01735",
@@ -22887,6 +22908,17 @@
    "ourMetresFromSupplier": 7302.998325632936,
    "twinMetresFromSupplier": 7302.998325632936,
    "note": "both our records carry the same coordinate"
+  },
+  {
+   "vid": "15617578",
+   "virtuosoName": "1 Hotel South Beach",
+   "keep": "h_00007",
+   "drop": "h_02435",
+   "keepName": "1 Hotel South Beach",
+   "dropName": "W South Beach",
+   "score": 0.92,
+   "ourMetresFromSupplier": 213.6670399804598,
+   "twinMetresFromSupplier": 11.509447254767991
   },
   {
    "vid": "16791601",
@@ -25094,6 +25126,24 @@
    "reason": "same location, unrelated names — confirm before merging"
   },
   {
+   "id": "h_00897",
+   "name": "Hotel Pitrizza",
+   "vid": "6164156",
+   "virtuosoName": "Cheval Blanc Pitrizza - Costa Smeralda",
+   "metresApart": 2,
+   "nameScore": 0.33,
+   "reason": "same location, unrelated names — confirm before merging"
+  },
+  {
+   "id": "h_00965",
+   "name": "Il Sereno",
+   "vid": "14816473",
+   "virtuosoName": "Jumeirah Lake Como",
+   "metresApart": 169,
+   "nameScore": 0,
+   "reason": "same location, unrelated names — confirm before merging"
+  },
+  {
    "id": "h_00969",
    "name": "Iniala Harbour House & Residences",
    "vid": "16564609",
@@ -25439,6 +25489,13 @@
    "name": "Halcyon House",
    "city": "Cabarita Beach",
    "country": "Australia",
+   "program": "Virtuoso"
+  },
+  {
+   "id": "h_00801",
+   "name": "Hospes Infante Sagres",
+   "city": "Porto",
+   "country": "Portugal",
    "program": "Virtuoso"
   },
   {
@@ -26384,6 +26441,12 @@
    "country": "Thailand"
   },
   {
+   "vid": "18666687",
+   "name": "Domaine de Fontenille, Fontenille Collection",
+   "city": "Lauris",
+   "country": "France"
+  },
+  {
    "vid": "18635230",
    "name": "Domaine De Locguenole & Spa",
    "city": "Kervignac",
@@ -26466,6 +26529,12 @@
    "name": "FORESTIS",
    "city": "Brixen",
    "country": "Italy"
+  },
+  {
+   "vid": "6164183",
+   "name": "Four Seasons Resort Lanaʻi at Ko’ele",
+   "city": "Lanai City",
+   "country": "United States"
   },
   {
    "vid": "6164132",
@@ -26724,6 +26793,12 @@
    "name": "Monastero di Cortona Hotel & Spa",
    "city": "Cortona",
    "country": "Italy"
+  },
+  {
+   "vid": "18751348",
+   "name": "Monument Hotel",
+   "city": "Barcelona",
+   "country": "Spain"
   },
   {
    "vid": "16593417",
@@ -27015,7 +27090,7 @@
   },
   {
    "vid": "18615276",
-   "name": "St. Clement London",
+   "name": "St. Clement",
    "city": "London",
    "country": "United Kingdom"
   },

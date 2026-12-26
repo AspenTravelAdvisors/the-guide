@@ -1,14 +1,12 @@
 # Surveys hotels for their photoreal framing and commits the result.
 #
-# scripts/build-flyover-framing.mjs asks OpenStreetMap what stands round each
-# hotel and stores how the 3D views should frame it (open side, angle, range)
-# in data/atlas/hotel/flyover-framing.json. It cannot run inside a deploy: one
-# Overpass query per hotel, spaced as its usage policy asks, is the better part
-# of an hour for the whole catalogue. So it runs here, in batches, and each run
-# carries on where the last stopped — daily until every hotel has a framing,
-# and after that it re-surveys the few that have aged past six months.
+# scripts/build-flyover-framing.mjs looks up what stands round each hotel in the
+# Overture Maps buildings dataset and stores how the 3D views should frame it
+# (open side, angle, range) in data/atlas/hotel/flyover-framing.json. It reads
+# gigabytes to do the whole catalogue, so it runs here and not inside a deploy:
+# daily, for hotels that are new and the few framings older than six months.
 #
-# No secrets: Overpass and the AWS terrain tiles are both public.
+# No secrets: Overture and the AWS terrain tiles are both public.
 name: Flyover framing
 
 on:
@@ -18,7 +16,7 @@ on:
     inputs:
       limit:
         description: 'Most hotels to survey this run'
-        default: '600'
+        default: '3000'
 
 concurrency:
   group: flyover-framing
@@ -35,18 +33,29 @@ jobs:
       - uses: actions/checkout@v5
 
       # The script imports the app's TypeScript directly; Node 22 strips the
-      # types itself, so there is nothing to install.
+      # types itself.
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: next-concierge/package-lock.json
+
+      - name: Install
+        working-directory: next-concierge
+        run: npm ci --ignore-scripts
 
       - name: Survey hotels
         working-directory: next-concierge
         env:
-          LIMIT: ${{ inputs.limit || '600' }}
-        run: npm run build:flyover-framing -- --limit "$LIMIT"
+          LIMIT: ${{ inputs.limit || '3000' }}
+        # --minutes ends the run well inside timeout-minutes. A run that hits the
+        # job timeout is cancelled before the commit below, and loses everything.
+        run: npm run build:flyover-framing -- --limit "$LIMIT" --minutes 75
 
+      # Also after a failed or cancelled survey: the script saves after every
+      # hotel, so whatever it finished is good.
       - name: Commit the framings
+        if: ${{ always() }}
         run: |
           FILE="next-concierge/data/atlas/hotel/flyover-framing.json"
           if git diff --quiet -- "$FILE"; then

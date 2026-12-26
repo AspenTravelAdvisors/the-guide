@@ -5,11 +5,11 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 97,
-  "journeysWithStays": 94,
-  "journeysWithHouse": 36,
-  "gateways": 42,
-  "hotels": 144,
+  "journeysTotal": 94,
+  "journeysWithStays": 91,
+  "journeysWithHouse": 35,
+  "gateways": 41,
+  "hotels": 142,
   "houses": [
    "Belmond",
    "Orient Express"
@@ -54,7 +54,7 @@
     "Room upgrade",
     "Early check-in"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_00010": {
    "n": "100 Princes Street",
@@ -206,7 +206,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_v18047592": {
    "n": "The Shilla Seoul",
@@ -225,7 +225,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_v16143195": {
    "n": "THE GRAND LOTTE SEOUL - Executive Tower.",
@@ -797,63 +797,6 @@
    ],
    "promo": 1
   },
-  "h_00211": {
-   "n": "Bellevue Palace",
-   "house": "Michel Reybier Hospitality",
-   "aff": null,
-   "city": "Bern",
-   "country": "Switzerland",
-   "ll": [
-    46.9467,
-    7.44699
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4338_2_0.webp",
-   "rooms": 126,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00908": {
-   "n": "Hotel Schweizerhof Bern & Spa",
-   "house": "Burgenstock Collection",
-   "aff": null,
-   "city": "Bern",
-   "country": "Switzerland",
-   "ll": [
-    46.9488,
-    7.44093
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16122884_2_0.webp",
-   "rooms": 99,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_02353": {
-   "n": "VICTORIA-JUNGFRAU Grand Hotel & Spa",
-   "house": "Michel Reybier Hospitality",
-   "aff": null,
-   "city": "Interlaken",
-   "country": "Switzerland",
-   "ll": [
-    46.6867,
-    7.85714
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4440_2_0.webp",
-   "rooms": 216,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_02451": {
    "n": "Waldorf Astoria London – Admiralty Arch- A Virtuoso Preview Property",
    "house": "Hilton Luxury Brands",
@@ -1080,7 +1023,7 @@
     "Room upgrade",
     "Spa treatment"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01463": {
    "n": "Palacio del Inka, a Luxury Collection Hotel, Cusco",
@@ -1139,8 +1082,8 @@
    ],
    "promo": 0
   },
-  "h_01725": {
-   "n": "Sensei Lana'i, A Four Seasons Resort",
+  "h_v6164183": {
+   "n": "Four Seasons Resort Lanaʻi at Ko’ele",
    "house": "Four Seasons Hotels and Resorts",
    "aff": "Four Seasons",
    "city": "Lanai City",
@@ -1156,7 +1099,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00679": {
    "n": "Four Seasons Resort Lana'i",
@@ -1455,196 +1398,6 @@
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15590471_2_0.webp",
    "rooms": 59,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00063": {
-   "n": "Aman Venice",
-   "house": "Aman",
-   "aff": "Aman",
-   "city": "Venice",
-   "country": "Italy",
-   "ll": [
-    45.437,
-    12.3315
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/12608627_2_0.webp",
-   "rooms": 24,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01477": {
-   "n": "Palazzo Venart Luxury Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Venice",
-   "country": "Italy",
-   "ll": [
-    45.4413,
-    12.3299
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16752131_2_0.webp",
-   "rooms": 17,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01436": {
-   "n": "Orient Express Venezia",
-   "house": "Accor",
-   "aff": "Orient Express",
-   "city": "Venice",
-   "country": "Italy",
-   "ll": [
-    45.4425,
-    12.3325
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16814940_2_0.webp",
-   "rooms": 47,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00280": {
-   "n": "Ca' Sagredo Hotel",
-   "house": null,
-   "aff": null,
-   "city": "Venice",
-   "country": "Italy",
-   "ll": [
-    45.4406,
-    12.3347
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3753_2_0.webp",
-   "rooms": 42,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_00843": {
-   "n": "Hotel Cipriani, A Belmond Hotel, Venice",
-   "house": "Belmond",
-   "aff": "Belmond",
-   "city": "Venice",
-   "country": "Italy",
-   "ll": [
-    45.427,
-    12.3412
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4513_2_0.webp",
-   "rooms": 79,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_02273": {
-   "n": "The St. Regis Rome",
-   "house": "Luxury Group at Marriott International",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9037,
-    12.4951
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3889_2_0.webp",
-   "rooms": 161,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_00111": {
-   "n": "Anantara Palazzo Naiadi Rome",
-   "house": "Minor Hotels",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.902,
-    12.4961
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16780959_2_0.webp",
-   "rooms": 232,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_02212": {
-   "n": "The Rome EDITION",
-   "house": "Luxury Group at Marriott International",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9054,
-    12.4908
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16879029_2_0.webp",
-   "rooms": 93,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00179": {
-   "n": "Baglioni Hotel Regina",
-   "house": "Baglioni Hotels Collection",
-   "aff": null,
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.9071,
-    12.49
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4372_2_0.webp",
-   "rooms": 116,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01434": {
-   "n": "Orient Express La Minerva",
-   "house": "Accor",
-   "aff": "Orient Express",
-   "city": "Rome",
-   "country": "Italy",
-   "ll": [
-    41.8977,
-    12.4776
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16814908_2_0.webp",
-   "rooms": 93,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -2184,6 +1937,44 @@
    ],
    "promo": 1
   },
+  "h_00843": {
+   "n": "Hotel Cipriani, A Belmond Hotel, Venice",
+   "house": "Belmond",
+   "aff": "Belmond",
+   "city": "Venice",
+   "country": "Italy",
+   "ll": [
+    45.427,
+    12.3412
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4513_2_0.webp",
+   "rooms": 79,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01436": {
+   "n": "Orient Express Venezia",
+   "house": "Accor",
+   "aff": "Orient Express",
+   "city": "Venice",
+   "country": "Italy",
+   "ll": [
+    45.4425,
+    12.3325
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16814940_2_0.webp",
+   "rooms": 47,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
   "h_01588": {
    "n": "Raffles Europejski Warsaw",
    "house": "Accor",
@@ -2526,6 +2317,82 @@
    ],
    "promo": 1
   },
+  "h_02374": {
+   "n": "Victoria Falls River Lodge",
+   "house": null,
+   "aff": null,
+   "city": "Victoria Falls",
+   "country": "Zimbabwe",
+   "ll": [
+    -17.9318,
+    25.8256
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15588570_2_0.webp",
+   "rooms": 19,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02218": {
+   "n": "The Royal Livingstone Victoria Falls Zambia Hotel by Anantara",
+   "house": "Minor Hotels",
+   "aff": null,
+   "city": "Livingstone",
+   "country": "Zambia",
+   "ll": [
+    -17.918671,
+    25.863776
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4668_2_0.webp",
+   "rooms": 173,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_00117": {
+   "n": "Anantara Stanley & Livingstone Victoria Falls Hotel",
+   "house": "Minor Hotels",
+   "aff": null,
+   "city": "Victoria Falls",
+   "country": "Zimbabwe",
+   "ll": [
+    -18.0044,
+    25.8111
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18241092_2_0.webp",
+   "rooms": 16,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01349": {
+   "n": "Mukwa River Lodge",
+   "house": null,
+   "aff": null,
+   "city": "Livingstone",
+   "country": "Zambia",
+   "ll": [
+    -17.805163,
+    25.685646
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18218779_2_0.webp",
+   "rooms": 8,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Spa treatment"
+   ],
+   "promo": 1
+  },
   "h_00744": {
    "n": "Grand Hotel Stockholm",
    "house": null,
@@ -2753,6 +2620,101 @@
     "Early check-in"
    ],
    "promo": 0
+  },
+  "h_01625": {
+   "n": "Rocco Forte House, Piazza di Spagna Roma",
+   "house": "Rocco Forte Hotels",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9067,
+    12.481
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16021160_2_14.webp",
+   "rooms": 5,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01559": {
+   "n": "Portrait Roma",
+   "house": "Lungarno Collection - Florence, Rome, and Milan",
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9054,
+    12.4804
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4174_2_13.webp",
+   "rooms": 14,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01978": {
+   "n": "The First Roma Dolce",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.9071,
+    12.4779
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18048745_2_0.webp",
+   "rooms": 23,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00868": {
+   "n": "Hotel Hassler",
+   "house": null,
+   "aff": null,
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.906,
+    12.484
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4140_2_0.webp",
+   "rooms": 82,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01434": {
+   "n": "Orient Express La Minerva",
+   "house": "Accor",
+   "aff": "Orient Express",
+   "city": "Rome",
+   "country": "Italy",
+   "ll": [
+    41.8977,
+    12.4776
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16814908_2_0.webp",
+   "rooms": 93,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
   }
  },
  "GATES": {
@@ -3037,27 +2999,6 @@
     ]
    ]
   },
-  "Berne": {
-   "n": "Berne",
-   "ll": [
-    46.9167,
-    7.4667
-   ],
-   "h": [
-    [
-     "h_00211",
-     3.7
-    ],
-    [
-     "h_00908",
-     4.1
-    ],
-    [
-     "h_02353",
-     39.2
-    ]
-   ]
-  },
   "London": {
    "n": "London",
    "ll": [
@@ -3162,7 +3103,7 @@
    ],
    "h": [
     [
-     "h_01725",
+     "h_v6164183",
      6.8
     ],
     [
@@ -3187,7 +3128,7 @@
      1.2
     ],
     [
-     "h_01725",
+     "h_v6164183",
      32
     ],
     [
@@ -3285,64 +3226,6 @@
     [
      "h_00753",
      0.5
-    ]
-   ]
-  },
-  "Venezia": {
-   "n": "Venezia",
-   "ll": [
-    45.4386,
-    12.3267
-   ],
-   "h": [
-    [
-     "h_00063",
-     0.4
-    ],
-    [
-     "h_01477",
-     0.4
-    ],
-    [
-     "h_01436",
-     0.6
-    ],
-    [
-     "h_00280",
-     0.7
-    ],
-    [
-     "h_00843",
-     1.7
-    ]
-   ]
-  },
-  "Rome": {
-   "n": "Rome",
-   "ll": [
-    41.9037,
-    12.4951
-   ],
-   "h": [
-    [
-     "h_02273",
-     0
-    ],
-    [
-     "h_00111",
-     0.2
-    ],
-    [
-     "h_02212",
-     0.4
-    ],
-    [
-     "h_00179",
-     0.6
-    ],
-    [
-     "h_01434",
-     1.6
     ]
    ]
   },
@@ -3646,6 +3529,31 @@
     ]
    ]
   },
+  "Victoria Falls": {
+   "n": "Victoria Falls",
+   "ll": [
+    -17.9333,
+    25.8333
+   ],
+   "h": [
+    [
+     "h_02374",
+     0.8
+    ],
+    [
+     "h_02218",
+     3.6
+    ],
+    [
+     "h_00117",
+     8.2
+    ],
+    [
+     "h_01349",
+     21.1
+    ]
+   ]
+  },
   "Stockholm": {
    "n": "Stockholm",
    "ll": [
@@ -3729,6 +3637,35 @@
      23.2
     ]
    ]
+  },
+  "Rome": {
+   "n": "Rome",
+   "ll": [
+    41.9072,
+    12.4804
+   ],
+   "h": [
+    [
+     "h_01625",
+     0.1
+    ],
+    [
+     "h_01559",
+     0.2
+    ],
+    [
+     "h_01978",
+     0.2
+    ],
+    [
+     "h_00868",
+     0.3
+    ],
+    [
+     "h_01434",
+     1.1
+    ]
+   ]
   }
  },
  "BYTRIP": {
@@ -3780,10 +3717,6 @@
    "pre": "Vancouver",
    "post": "Calgary"
   },
-  "16265804": {
-   "pre": "Vancouver",
-   "post": "Calgary"
-  },
   "16265809": {
    "pre": "Halifax",
    "post": "Vancouver"
@@ -3800,6 +3733,10 @@
    "pre": "Cape Town",
    "post": null
   },
+  "16517353": {
+   "pre": null,
+   "post": "Victoria Falls"
+  },
   "16530773": {
    "pre": "Oslo",
    "post": "Oslo"
@@ -3811,10 +3748,6 @@
   "16870329": {
    "pre": "Vancouver",
    "post": "Calgary"
-  },
-  "16883754": {
-   "pre": "Berne",
-   "post": "Zurich"
   },
   "16907895": {
    "pre": "Toronto",
@@ -3921,10 +3854,6 @@
    "pre": "Cuzco",
    "post": null,
    "house": "Belmond"
-  },
-  "18403316": {
-   "pre": "Zurich",
-   "post": "Zurich"
   },
   "18479805": {
    "pre": "Zurich",
@@ -4099,11 +4028,6 @@
   "18613385": {
    "pre": "Lima",
    "post": "Lima"
-  },
-  "18637744": {
-   "pre": "Venezia",
-   "post": "Rome",
-   "house": "Orient Express"
   },
   "18637745": {
    "pre": "Rome",
