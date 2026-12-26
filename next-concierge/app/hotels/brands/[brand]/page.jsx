@@ -256,7 +256,7 @@ export default async function BrandPage({ params }) {
       <aside className="answers-related">
         <h2>Book it, or ask about it</h2>
         <p className="answers-cta">
-          <Link href={askHref}>Ask The Guide about {b.name}</Link>, or see every property on the{" "}
+          <Link href={askHref} rel="nofollow">Ask The Guide about {b.name}</Link>, or see every property on the{" "}
           <Link href="/atlas/hotel">hotel atlas</Link>. Booked through Aspen Travel Advisors.
         </p>
       </aside>

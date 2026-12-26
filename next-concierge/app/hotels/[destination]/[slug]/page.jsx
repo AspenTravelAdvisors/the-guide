@@ -313,7 +313,7 @@ export default async function HotelPage({ params }) {
       <aside className="answers-related">
         <h2>Book it, or ask about it</h2>
         <p className="answers-cta">
-          <Link href={askHref}>Ask The Guide about {h.name}</Link> — our AI concierge —
+          <Link href={askHref} rel="nofollow">Ask The Guide about {h.name}</Link> — our AI concierge —
           or have our advisors price it with the benefits above included.
         </p>
       </aside>

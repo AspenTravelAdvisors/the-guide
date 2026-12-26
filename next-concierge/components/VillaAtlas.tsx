@@ -986,7 +986,7 @@ export default function VillaAtlas({ initial, initialParams, taxonomy }: Props) 
         {!loading && data.results.length === 0 && (
           <div className="villa-empty">
             Nothing matches that exact combination. Loosen a filter, or{" "}
-            <Link href="/?ask=Help me find the right private villa for my trip">
+            <Link href="/?ask=Help me find the right private villa for my trip" rel="nofollow">
               ask The Guide
             </Link>{" "}
             and an advisor can source options directly.
@@ -1140,10 +1140,10 @@ function VillaCard({ v }: { v: Villa }) {
               url: null,
             }}
           />
-          <Link className="ac-link" href={askGuideHref(v)}>
+          <Link className="ac-link" href={askGuideHref(v)} rel="nofollow">
             ✦ Ask The Guide about this villa
           </Link>
-          <Link className="ac-link ac-advisor" href={requestAdvisorHref(v)}>
+          <Link className="ac-link ac-advisor" href={requestAdvisorHref(v)} rel="nofollow">
             Request through your advisor →
           </Link>
         </div>

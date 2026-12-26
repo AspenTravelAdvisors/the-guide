@@ -10,10 +10,16 @@
 // decided from the `ai` split on booking_clicked and advisor_request_sent
 // (lib/arrival.ts) after a quarter of data, not guessed at.
 //
-// The /api routes are the only surface no crawler should spend budget on.
+// Two surfaces no crawler should spend budget on. The /api routes, and
+// `/?ask=…`: thousands of pages link to one, each is the home page again, and
+// opening it SENDS the question. In the 30 days to 22 December 2026 most of the
+// home page's 2,600 desktop "questions" looked like crawlers doing that. The
+// links also carry rel="nofollow"; the pages they sit on stay open.
 
 import { SITE_URL } from "@/lib/answers";
 import { NO_RETURN_CRAWLERS } from "@/lib/crawlers";
+
+const NO_CRAWL = ["/api/", "/*?ask="];
 
 const AI_CRAWLERS = [
   "GPTBot",
@@ -35,11 +41,11 @@ const AI_CRAWLERS = [
 export default function robots() {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: "/api/" },
+      { userAgent: "*", allow: "/", disallow: NO_CRAWL },
       ...AI_CRAWLERS.map((userAgent) => ({
         userAgent,
         allow: "/",
-        disallow: "/api/",
+        disallow: NO_CRAWL,
       })),
       ...NO_RETURN_CRAWLERS.map((userAgent) => ({ userAgent, disallow: "/" })),
     ],

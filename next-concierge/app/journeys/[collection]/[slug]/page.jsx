@@ -314,7 +314,7 @@ export default async function JourneyPage({ params }) {
       <aside className="answers-related">
         <h2>Book it, or ask about it</h2>
         <p className="answers-cta">
-          <Link href={askHref}>Ask The Guide about this {meta.noun}</Link> — our AI
+          <Link href={askHref} rel="nofollow">Ask The Guide about this {meta.noun}</Link> — our AI
           concierge — or have our advisors price a departure with VIP benefits
           included.
         </p>

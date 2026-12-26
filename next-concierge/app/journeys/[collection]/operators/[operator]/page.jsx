@@ -419,7 +419,7 @@ export default async function OperatorPage({ params }) {
       <aside className="answers-related">
         <h2>Book it, or ask about it</h2>
         <p className="answers-cta">
-          <Link href={askHref}>Ask The Guide about {op.name}</Link>, or see every {meta.noun} on the{" "}
+          <Link href={askHref} rel="nofollow">Ask The Guide about {op.name}</Link>, or see every {meta.noun} on the{" "}
           <Link href={`/atlas/${collection}`}>{meta.label.toLowerCase()} atlas</Link>. Booked through Aspen Travel Advisors.
         </p>
         <AnswerAdvisorCta lead={`Ready to choose a ${op.name} departure? An advisor will price it with the benefits Aspen adds.`} />

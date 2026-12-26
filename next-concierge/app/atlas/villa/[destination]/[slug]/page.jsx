@@ -199,10 +199,10 @@ export default async function VillaDetailPage({ params }) {
         )}
 
         <div className="villa-detail-ctas">
-          <Link className="villa-cta-primary" href={requestHref}>
+          <Link className="villa-cta-primary" href={requestHref} rel="nofollow">
             Request this villa through your advisor →
           </Link>
-          <Link className="villa-cta-secondary" href={askHref}>
+          <Link className="villa-cta-secondary" href={askHref} rel="nofollow">
             Ask the Guide about this villa
           </Link>
         </div>

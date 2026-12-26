@@ -245,7 +245,7 @@ export default async function AnswerPage({ params }) {
         </ul>
         <p className="answers-cta">
           Want this answered for your dates and budget?{" "}
-          <Link href={`/?ask=${encodeURIComponent(a.question)}`}>
+          <Link href={`/?ask=${encodeURIComponent(a.question)}`} rel="nofollow">
             Ask The Guide
           </Link>
           , our AI concierge, or have an advisor price it with VIP benefits
