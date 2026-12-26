@@ -80,6 +80,26 @@ export const GUIDE_CHIPS = [
 /** Pause before the second bot check, long enough for its signals to refresh. */
 const RECHECK_WAIT_MS = 1200;
 
+/** The browser's own fetch, from before BotID wrapped it (instrumentation-client.ts). */
+const nativeFetch = () => (window as Window & { __nativeFetch?: typeof fetch }).__nativeFetch;
+
+/**
+ * Remove BotID's script tags after one failed to load.
+ *
+ * BotID (1.5.14) leaves the failed tag in the page and takes its presence to
+ * mean "loaded", so the NEXT wrapped fetch waits for a challenge that never
+ * comes: a visitor with a blocker got one reply, and their second question sat
+ * on "Reaching The Guide..." for good. With the tag gone it really tries again.
+ * False when none was found (BotID moved its path): the caller then stops
+ * using the wrapped fetch on this page rather than risk that wait.
+ */
+function clearFailedBotIdScripts(): boolean {
+  const dead = document.querySelectorAll('script[src*="/149e9513-01fa-4fb0-aad4-566afd725d1b/"]');
+  dead.forEach((el) => el.remove());
+  return dead.length > 0;
+}
+let signingStuck = false;
+
 type Turn = GuideTurn;
 
 // What the product contains, read from the one canonical list so the promise
@@ -288,16 +308,16 @@ export default function GuideChat({
       };
       const request = async (): Promise<Response> => {
         try {
-          return await fetch("/api/guide", init);
+          if (!signingStuck) return await fetch("/api/guide", init);
         } catch (e) {
           // BotID wraps fetch; when its challenge script is blocked the wrapped
           // call rejects before anything is sent. Send the turn once with the
           // browser's own fetch (kept by instrumentation-client.ts): unsigned, so
           // the server answers with the advisor hand-off rather than nothing.
-          const native = (window as Window & { __nativeFetch?: typeof fetch }).__nativeFetch;
-          if (ctrl.signal.aborted || !native) throw e;
-          return await native("/api/guide", init);
+          if (ctrl.signal.aborted || !nativeFetch()) throw e;
+          signingStuck = !clearFailedBotIdScripts();
         }
+        return await (nativeFetch() ?? fetch)("/api/guide", init);
       };
       let res = await request();
       // The bot check is a score, not a fact, and it can come back differently
