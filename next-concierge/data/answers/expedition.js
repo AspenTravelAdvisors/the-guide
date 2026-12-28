@@ -479,7 +479,7 @@ export const expeditionAnswers = [
       { href: "/answers/ponant-vs-lindblad-vs-silversea-expeditions", label: "Ponant vs. Lindblad vs. Silversea overall" },
       { href: "/answers/which-expedition-ships-have-the-highest-guide-ratio", label: "Guide ratios across the expedition fleet" },
       { href: "/journeys/cruise/hx-expeditions-galapagos-islands-in-darwin-s-footsteps-plus-machu-picchu", label: "HX's Galápagos and Machu Picchu journey, day by day" },
-      { href: "/journeys/cruise/national-geographic-lindblad-expeditions-exploring-galapagos", label: "Lindblad's Exploring Galápagos, day by day" },
+      { href: "/journeys/cruise/national-geographic-lindblad-expeditions-exploring-galapagos-machu-picchu-and-peru-s-land-of-the-inca", label: "Lindblad's Exploring Galápagos with Machu Picchu, day by day" },
       { href: "/journeys/cruise/silversea-the-galapagos-exploring-the-outer-loop", label: "Silver Origin's Outer Loop, day by day" },
       { href: "/journeys/cruise/aqua-expeditions-east-galapagos", label: "Aqua Mare's East Galápagos, day by day" },
       { href: "/atlas/cruise?region=Gal%C3%A1pagos", label: "Every Galápagos sailing in the atlas" },

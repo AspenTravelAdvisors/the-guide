@@ -5,9 +5,9 @@
   "atlas": "train",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 94,
-  "journeysWithStays": 91,
-  "journeysWithHouse": 35,
+  "journeysTotal": 93,
+  "journeysWithStays": 90,
+  "journeysWithHouse": 34,
   "gateways": 41,
   "hotels": 142,
   "houses": [
@@ -3849,11 +3849,6 @@
   "18360265": {
    "pre": "Las Vegas",
    "post": "Denver"
-  },
-  "18391993": {
-   "pre": "Cuzco",
-   "post": null,
-   "house": "Belmond"
   },
   "18479805": {
    "pre": "Zurich",

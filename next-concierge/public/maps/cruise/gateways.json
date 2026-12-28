@@ -5,8 +5,8 @@
   "atlas": "cruise",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 4708,
-  "journeysWithStays": 3959,
+  "journeysTotal": 4409,
+  "journeysWithStays": 3668,
   "journeysWithHouse": 0,
   "gateways": 111,
   "hotels": 296,
@@ -15,6 +15,158 @@
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
+  "h_00141": {
+   "n": "Arakur Ushuaia Resort & Spa",
+   "house": null,
+   "aff": null,
+   "city": "Ushuaia",
+   "country": "Argentina",
+   "ll": [
+    -54.7864,
+    -68.2575
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14502947_2_1.webp",
+   "rooms": 129,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Airport transfer"
+   ],
+   "promo": 0
+  },
+  "h_01191": {
+   "n": "Los Cauquenes Resort + Spa + Experiences",
+   "house": null,
+   "aff": null,
+   "city": "Ushuaia",
+   "country": "Argentina",
+   "ll": [
+    -54.8364,
+    -68.3502
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/6879105_2_0.webp",
+   "rooms": 48,
+   "perks": [
+    "Daily breakfast",
+    "Room upgrade",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_00055": {
+   "n": "Alvear Palace Hotel",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5876,
+    -58.3889
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
+   "rooms": 207,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01455": {
+   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5883,
+    -58.3862
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v16828211": {
+   "n": "Sofitel Buenos Aires Recoleta",
+   "house": null,
+   "aff": null,
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5896,
+    -58.3841
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
+   "rooms": 175,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00641": {
+   "n": "Four Seasons Hotel Buenos Aires",
+   "house": "Four Seasons Hotels and Resorts",
+   "aff": "Four Seasons",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "ll": [
+    -34.5899,
+    -58.3824
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
+   "rooms": 165,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00877": {
+   "n": "Hotel Kamp",
+   "house": null,
+   "aff": null,
+   "city": "Helsinki",
+   "country": "Finland",
+   "ll": [
+    60.1679,
+    24.9472
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15422578_2_0.webp",
+   "rooms": 210,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_v18535557": {
+   "n": "Waldorf Astoria Helsinki",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Helsinki",
+   "country": "Finland",
+   "ll": [
+    60.1738,
+    24.9567
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18526570_2_0.webp",
+   "rooms": 116,
+   "perks": [
+    "Daily breakfast",
+    "Property credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
   "h_01293": {
    "n": "Mashpi Lodge",
    "house": null,
@@ -129,41 +281,22 @@
    ],
    "promo": 0
   },
-  "h_00141": {
-   "n": "Arakur Ushuaia Resort & Spa",
+  "h_01553": {
+   "n": "Pikaia Lodge",
    "house": null,
    "aff": null,
-   "city": "Ushuaia",
-   "country": "Argentina",
+   "city": "Galápagos",
+   "country": "Ecuador",
    "ll": [
-    -54.7864,
-    -68.2575
+    -0.639359,
+    -90.3372
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14502947_2_1.webp",
-   "rooms": 129,
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15221359_2_0.webp",
+   "rooms": 14,
    "perks": [
     "Daily breakfast",
     "Room upgrade",
-    "Airport transfer"
-   ],
-   "promo": 0
-  },
-  "h_01191": {
-   "n": "Los Cauquenes Resort + Spa + Experiences",
-   "house": null,
-   "aff": null,
-   "city": "Ushuaia",
-   "country": "Argentina",
-   "ll": [
-    -54.8364,
-    -68.3502
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/6879105_2_0.webp",
-   "rooms": 48,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Early check-in"
+    "Spa treatment"
    ],
    "promo": 0
   },
@@ -204,6 +337,120 @@
     "Room upgrade"
    ],
    "promo": 1
+  },
+  "h_01912": {
+   "n": "The Brando",
+   "house": null,
+   "aff": null,
+   "city": "Arue",
+   "country": "French Polynesia",
+   "ll": [
+    -17.5332,
+    -149.512
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
+   "rooms": 36,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Early check-in"
+   ],
+   "promo": 1
+  },
+  "h_01811": {
+   "n": "Sofitel Kia Ora Moorea Beach Resort",
+   "house": "Accor",
+   "aff": null,
+   "city": "Moorea",
+   "country": "French Polynesia",
+   "ll": [
+    -17.4831,
+    -149.798
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
+   "rooms": 113,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
+  },
+  "h_01284": {
+   "n": "Mango House Seychelles, LXR Hotels & Resorts",
+   "house": "Hilton Luxury Brands",
+   "aff": null,
+   "city": "Victoria",
+   "country": "Seychelles",
+   "ll": [
+    -4.7402,
+    55.4686
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16201061_2_8.webp",
+   "rooms": 41,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_00400": {
+   "n": "Cheval Blanc Seychelles",
+   "house": "Cheval Blanc by LVMH Hotel Management",
+   "aff": null,
+   "city": "Takamaka",
+   "country": "Seychelles",
+   "ll": [
+    -4.784,
+    55.4993
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18103339_2_0.webp",
+   "rooms": 52,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_01398": {
+   "n": "North Island",
+   "house": null,
+   "aff": null,
+   "city": "North Island ",
+   "country": "Seychelles",
+   "ll": [
+    -4.39496,
+    55.2453
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3747_2_27.webp",
+   "rooms": 11,
+   "perks": [
+    "Daily breakfast",
+    "$200 credit",
+    "Early check-in"
+   ],
+   "promo": 0
+  },
+  "h_01525": {
+   "n": "Park Hyatt Zanzibar",
+   "house": "Hyatt Hotels Corporation",
+   "aff": null,
+   "city": "Zanzibar",
+   "country": "Tanzania",
+   "ll": [
+    -6.16384,
+    39.1865
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18222608_2_0.webp",
+   "rooms": 67,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 0
   },
   "h_02434": {
    "n": "W Santiago",
@@ -262,79 +509,22 @@
    ],
    "promo": 0
   },
-  "h_00055": {
-   "n": "Alvear Palace Hotel",
+  "h_00937": {
+   "n": "Hotel del Parque",
    "house": null,
    "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
+   "city": "Guayaquil",
+   "country": "Ecuador",
    "ll": [
-    -34.5876,
-    -58.3889
+    -2.14516,
+    -79.8701
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4327_2_0.webp",
-   "rooms": 207,
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15802824_2_0.webp",
+   "rooms": 44,
    "perks": [
     "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01455": {
-   "n": "Palacio Duhau - Park Hyatt Buenos Aires",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5883,
-    -58.3862
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4119_2_0.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v16828211": {
-   "n": "Sofitel Buenos Aires Recoleta",
-   "house": null,
-   "aff": null,
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5896,
-    -58.3841
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16817821_2_0.webp",
-   "rooms": 175,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00641": {
-   "n": "Four Seasons Hotel Buenos Aires",
-   "house": "Four Seasons Hotels and Resorts",
-   "aff": "Four Seasons",
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "ll": [
-    -34.5899,
-    -58.3824
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/4588_2_94.webp",
-   "rooms": 165,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
+    "Room upgrade",
+    "Spa treatment"
    ],
    "promo": 0
   },
@@ -451,196 +641,6 @@
     "Room upgrade"
    ],
    "promo": 1
-  },
-  "h_01912": {
-   "n": "The Brando",
-   "house": null,
-   "aff": null,
-   "city": "Arue",
-   "country": "French Polynesia",
-   "ll": [
-    -17.5332,
-    -149.512
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
-   "rooms": 36,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Early check-in"
-   ],
-   "promo": 1
-  },
-  "h_01811": {
-   "n": "Sofitel Kia Ora Moorea Beach Resort",
-   "house": "Accor",
-   "aff": null,
-   "city": "Moorea",
-   "country": "French Polynesia",
-   "ll": [
-    -17.4831,
-    -149.798
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
-   "rooms": 113,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01284": {
-   "n": "Mango House Seychelles, LXR Hotels & Resorts",
-   "house": "Hilton Luxury Brands",
-   "aff": null,
-   "city": "Victoria",
-   "country": "Seychelles",
-   "ll": [
-    -4.7402,
-    55.4686
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16201061_2_8.webp",
-   "rooms": 41,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00400": {
-   "n": "Cheval Blanc Seychelles",
-   "house": "Cheval Blanc by LVMH Hotel Management",
-   "aff": null,
-   "city": "Takamaka",
-   "country": "Seychelles",
-   "ll": [
-    -4.784,
-    55.4993
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18103339_2_0.webp",
-   "rooms": 52,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_01398": {
-   "n": "North Island",
-   "house": null,
-   "aff": null,
-   "city": "North Island ",
-   "country": "Seychelles",
-   "ll": [
-    -4.39496,
-    55.2453
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3747_2_27.webp",
-   "rooms": 11,
-   "perks": [
-    "Daily breakfast",
-    "$200 credit",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
-  "h_00877": {
-   "n": "Hotel Kamp",
-   "house": null,
-   "aff": null,
-   "city": "Helsinki",
-   "country": "Finland",
-   "ll": [
-    60.1679,
-    24.9472
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15422578_2_0.webp",
-   "rooms": 210,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_v18535557": {
-   "n": "Waldorf Astoria Helsinki",
-   "house": "Hilton Luxury Brands",
-   "aff": null,
-   "city": "Helsinki",
-   "country": "Finland",
-   "ll": [
-    60.1738,
-    24.9567
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18526570_2_0.webp",
-   "rooms": 116,
-   "perks": [
-    "Daily breakfast",
-    "Property credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
-  "h_01553": {
-   "n": "Pikaia Lodge",
-   "house": null,
-   "aff": null,
-   "city": "Galápagos",
-   "country": "Ecuador",
-   "ll": [
-    -0.639359,
-    -90.3372
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15221359_2_0.webp",
-   "rooms": 14,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Spa treatment"
-   ],
-   "promo": 0
-  },
-  "h_01525": {
-   "n": "Park Hyatt Zanzibar",
-   "house": "Hyatt Hotels Corporation",
-   "aff": null,
-   "city": "Zanzibar",
-   "country": "Tanzania",
-   "ll": [
-    -6.16384,
-    39.1865
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/18222608_2_0.webp",
-   "rooms": 67,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 0
-  },
-  "h_00937": {
-   "n": "Hotel del Parque",
-   "house": null,
-   "aff": null,
-   "city": "Guayaquil",
-   "country": "Ecuador",
-   "ll": [
-    -2.14516,
-    -79.8701
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15802824_2_0.webp",
-   "rooms": 44,
-   "perks": [
-    "Daily breakfast",
-    "Room upgrade",
-    "Spa treatment"
-   ],
-   "promo": 0
   },
   "h_v16336357": {
    "n": "Sofitel Fiji Resort & Spa",
@@ -4513,7 +4513,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01866": {
    "n": "Sunset Tower Hotel",
@@ -5235,7 +5235,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_02241": {
    "n": "The St. Regis Aruba Resort",
@@ -5638,6 +5638,65 @@
   }
  },
  "GATES": {
+  "Ushuaia, Argentina": {
+   "n": "Ushuaia, Argentina",
+   "ll": [
+    -54.8,
+    -68.3
+   ],
+   "h": [
+    [
+     "h_00141",
+     3.1
+    ],
+    [
+     "h_01191",
+     5.2
+    ]
+   ]
+  },
+  "Buenos Aires, Argentina": {
+   "n": "Buenos Aires, Argentina",
+   "ll": [
+    -34.5875,
+    -58.6725
+   ],
+   "h": [
+    [
+     "h_00055",
+     26
+    ],
+    [
+     "h_01455",
+     26.2
+    ],
+    [
+     "h_v16828211",
+     26.4
+    ],
+    [
+     "h_00641",
+     26.6
+    ]
+   ]
+  },
+  "Helsinki, Finland": {
+   "n": "Helsinki, Finland",
+   "ll": [
+    60.1712,
+    24.9326
+   ],
+   "h": [
+    [
+     "h_00877",
+     0.9
+    ],
+    [
+     "h_v18535557",
+     1.4
+    ]
+   ]
+  },
   "Quito, Ecuador": {
    "n": "Quito, Ecuador",
    "ll": [
@@ -5680,20 +5739,16 @@
     ]
    ]
   },
-  "Ushuaia, Argentina": {
-   "n": "Ushuaia, Argentina",
+  "Baltra Island, Ecuador": {
+   "n": "Baltra Island, Ecuador",
    "ll": [
-    -54.8,
-    -68.3
+    -0.45,
+    -90.2667
    ],
    "h": [
     [
-     "h_00141",
-     3.1
-    ],
-    [
-     "h_01191",
-     5.2
+     "h_01553",
+     22.5
     ]
    ]
   },
@@ -5711,6 +5766,57 @@
     [
      "h_02239",
      3.7
+    ]
+   ]
+  },
+  "Papeete, French Polynesia": {
+   "n": "Papeete, French Polynesia",
+   "ll": [
+    -17.5333,
+    -149.567
+   ],
+   "h": [
+    [
+     "h_01912",
+     5.8
+    ],
+    [
+     "h_01811",
+     25.1
+    ]
+   ]
+  },
+  "L'Escale Marina, Mahé, Seychelles, Seychelles": {
+   "n": "L'Escale Marina, Mahé, Seychelles, Seychelles",
+   "ll": [
+    -4.65,
+    55.475
+   ],
+   "h": [
+    [
+     "h_01284",
+     10.1
+    ],
+    [
+     "h_00400",
+     15.1
+    ],
+    [
+     "h_01398",
+     38.1
+    ]
+   ]
+  },
+  "Zanzibar City, Tanzania": {
+   "n": "Zanzibar City, Tanzania",
+   "ll": [
+    -6.15,
+    39.2
+   ],
+   "h": [
+    [
+     "h_01525",
+     2.1
     ]
    ]
   },
@@ -5735,28 +5841,37 @@
     ]
    ]
   },
-  "Buenos Aires, Argentina": {
-   "n": "Buenos Aires, Argentina",
+  "Victoria, Seychelles": {
+   "n": "Victoria, Seychelles",
    "ll": [
-    -34.5875,
-    -58.6725
+    -4.6167,
+    55.45
    ],
    "h": [
     [
-     "h_00055",
-     26
+     "h_01284",
+     13.9
     ],
     [
-     "h_01455",
-     26.2
+     "h_00400",
+     19.4
     ],
     [
-     "h_v16828211",
-     26.4
-    ],
+     "h_01398",
+     33.5
+    ]
+   ]
+  },
+  "Guayaquil, Ecuador": {
+   "n": "Guayaquil, Ecuador",
+   "ll": [
+    -2.1667,
+    -79.9
+   ],
+   "h": [
     [
-     "h_00641",
-     26.6
+     "h_00937",
+     4.1
     ]
    ]
   },
@@ -5799,121 +5914,6 @@
     [
      "h_00878",
      19.9
-    ]
-   ]
-  },
-  "Papeete, French Polynesia": {
-   "n": "Papeete, French Polynesia",
-   "ll": [
-    -17.5333,
-    -149.567
-   ],
-   "h": [
-    [
-     "h_01912",
-     5.8
-    ],
-    [
-     "h_01811",
-     25.1
-    ]
-   ]
-  },
-  "L'Escale Marina, Mahé, Seychelles, Seychelles": {
-   "n": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "ll": [
-    -4.65,
-    55.475
-   ],
-   "h": [
-    [
-     "h_01284",
-     10.1
-    ],
-    [
-     "h_00400",
-     15.1
-    ],
-    [
-     "h_01398",
-     38.1
-    ]
-   ]
-  },
-  "Helsinki, Finland": {
-   "n": "Helsinki, Finland",
-   "ll": [
-    60.1712,
-    24.9326
-   ],
-   "h": [
-    [
-     "h_00877",
-     0.9
-    ],
-    [
-     "h_v18535557",
-     1.4
-    ]
-   ]
-  },
-  "Baltra Island, Ecuador": {
-   "n": "Baltra Island, Ecuador",
-   "ll": [
-    -0.45,
-    -90.2667
-   ],
-   "h": [
-    [
-     "h_01553",
-     22.5
-    ]
-   ]
-  },
-  "Zanzibar City, Tanzania": {
-   "n": "Zanzibar City, Tanzania",
-   "ll": [
-    -6.15,
-    39.2
-   ],
-   "h": [
-    [
-     "h_01525",
-     2.1
-    ]
-   ]
-  },
-  "Guayaquil, Ecuador": {
-   "n": "Guayaquil, Ecuador",
-   "ll": [
-    -2.1667,
-    -79.9
-   ],
-   "h": [
-    [
-     "h_00937",
-     4.1
-    ]
-   ]
-  },
-  "Victoria, Seychelles": {
-   "n": "Victoria, Seychelles",
-   "ll": [
-    -4.6167,
-    55.45
-   ],
-   "h": [
-    [
-     "h_01284",
-     13.9
-    ],
-    [
-     "h_00400",
-     19.4
-    ],
-    [
-     "h_01398",
-     33.5
     ]
    ]
   },
@@ -7923,123 +7923,19 @@
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
   },
-  "16845313": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845314": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845315": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845316": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845317": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845318": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845319": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16845329": {
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
-  },
-  "16845343": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845361": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845362": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "16845394": {
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
   },
-  "16845403": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845404": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845405": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845406": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845407": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845408": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845409": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16845410": {
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
   },
-  "16845425": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16845427": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845472": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845473": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845474": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845475": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845476": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845477": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845478": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "16845479": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
@@ -8075,10 +7971,6 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "16845522": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "16845523": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
@@ -8086,10 +7978,6 @@
   "16845524": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
-  },
-  "16845586": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Puerto Natales, Chile"
   },
   "16845590": {
    "pre": "Ushuaia, Argentina",
@@ -8111,10 +7999,6 @@
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
-  "16845708": {
-   "pre": "Santiago, Chile",
-   "post": "Buenos Aires, Argentina"
-  },
   "16845709": {
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
@@ -8123,10 +8007,6 @@
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
   },
-  "16845839": {
-   "pre": "San Jose, Costa Rica",
-   "post": "Panama City, Panama"
-  },
   "16845843": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
@@ -8134,14 +8014,6 @@
   "16845847": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
-  },
-  "16847835": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
-  },
-  "16847836": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
   },
   "16847837": {
    "pre": "Quito, Ecuador",
@@ -8247,10 +8119,6 @@
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
   },
-  "16847960": {
-   "pre": "Quito, Ecuador",
-   "post": "Lima, Peru"
-  },
   "16847962": {
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
@@ -8295,10 +8163,6 @@
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
   },
-  "16852194": {
-   "pre": "Puerto Natales, Chile",
-   "post": "Puerto Natales, Chile"
-  },
   "16852195": {
    "pre": "Puerto Natales, Chile",
    "post": "Puerto Natales, Chile"
@@ -8338,10 +8202,6 @@
   "16853409": {
    "pre": "San José del Cabo, Mexico",
    "post": null
-  },
-  "16853439": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "16853444": {
    "pre": "Quito, Ecuador",
@@ -8467,10 +8327,6 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "16895812": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
   "16897978": {
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
@@ -8519,10 +8375,6 @@
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
   },
-  "16917674": {
-   "pre": "Ushuaia, Argentina",
-   "post": null
-  },
   "16918136": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -8552,10 +8404,6 @@
    "post": "Ushuaia, Argentina"
   },
   "16918966": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
-  "16918969": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
@@ -8630,14 +8478,6 @@
   "18047390": {
    "pre": "Helsinki, Finland",
    "post": null
-  },
-  "18048757": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
-  "18048832": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
   },
   "18048841": {
    "pre": "Buenos Aires, Argentina",
@@ -9131,10 +8971,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Buenos Aires, Argentina"
   },
-  "18081405": {
-   "pre": "Ushuaia, Argentina",
-   "post": "Ushuaia, Argentina"
-  },
   "18081406": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -9250,10 +9086,6 @@
   "18091670": {
    "pre": "Vieux Fort, Saint Lucia",
    "post": "Vieux Fort, Saint Lucia"
-  },
-  "18092131": {
-   "pre": "Papeete, French Polynesia",
-   "post": "Papeete, French Polynesia"
   },
   "18092132": {
    "pre": "Papeete, French Polynesia",
@@ -9411,10 +9243,6 @@
    "pre": "Glasgow, United Kingdom",
    "post": null
   },
-  "18127757": {
-   "pre": null,
-   "post": "Reykjavík, Iceland"
-  },
   "18127775": {
    "pre": null,
    "post": "Glasgow, United Kingdom"
@@ -9539,158 +9367,6 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "18137395": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137396": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137397": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137398": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137400": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137402": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137403": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137404": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137405": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137407": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137408": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137409": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137420": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137421": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137422": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137423": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137434": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137435": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137436": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137437": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137439": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137440": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137441": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137442": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137443": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137444": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137445": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137447": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137448": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137449": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137450": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137451": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137452": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137453": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137464": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137465": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137466": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137467": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137473": {
    "pre": "Athens, Greece",
    "post": "Athens, Greece"
@@ -9702,50 +9378,6 @@
   "18137475": {
    "pre": "Ponta Delgada, Portugal",
    "post": "Ponta Delgada, Portugal"
-  },
-  "18137481": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137482": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137483": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137484": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137489": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137490": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137491": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137492": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137493": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137494": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137495": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18137503": {
    "pre": "Ponta Delgada, Portugal",
@@ -9775,101 +9407,13 @@
    "pre": null,
    "post": "Seattle, WA, United States"
   },
-  "18137526": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137527": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137528": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137529": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137530": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137531": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137532": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137541": {
    "pre": null,
    "post": "Reykjavík, Iceland"
   },
-  "18137550": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137551": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137552": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137553": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137554": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137555": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137556": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137574": {
    "pre": null,
    "post": "San José del Cabo, Mexico"
-  },
-  "18137577": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137578": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137580": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137581": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137582": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137583": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137584": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137585": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18137590": {
    "pre": "Los Angeles, CA, United States",
@@ -9887,41 +9431,9 @@
    "pre": "Osaka, Japan",
    "post": "Osaka, Japan"
   },
-  "18137595": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137596": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
-  },
-  "18137599": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137601": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137602": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137603": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137604": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137605": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137607": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18137618": {
    "pre": "Athens, Greece",
@@ -9983,10 +9495,6 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "18137644": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137645": {
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
@@ -10011,41 +9519,9 @@
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
   },
-  "18137652": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18137654": {
    "pre": "Athens, Greece",
    "post": "Athens, Greece"
-  },
-  "18137656": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137657": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137659": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137660": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137661": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137662": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137663": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18137665": {
    "pre": "San Jose, Costa Rica",
@@ -10058,22 +9534,6 @@
   "18137667": {
    "pre": "San Jose, Costa Rica",
    "post": "San Jose, Costa Rica"
-  },
-  "18137668": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137669": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137670": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18137671": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18137673": {
    "pre": "Athens, Greece",
@@ -10094,10 +9554,6 @@
   "18139345": {
    "pre": "Santiago, Chile",
    "post": "Papeete, French Polynesia"
-  },
-  "18139346": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18139506": {
    "pre": "Quito, Ecuador",
@@ -12815,14 +12271,6 @@
    "pre": "Lima, Peru",
    "post": "Lima, Peru"
   },
-  "18346413": {
-   "pre": "Lima, Peru",
-   "post": "Lima, Peru"
-  },
-  "18346416": {
-   "pre": "Lima, Peru",
-   "post": "Lima, Peru"
-  },
   "18346417": {
    "pre": "Lima, Peru",
    "post": "Lima, Peru"
@@ -13347,14 +12795,6 @@
    "pre": null,
    "post": "Labuan Bajo, Flores, Indonesia"
   },
-  "18371286": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18371287": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18373288": {
    "pre": "Nice, France",
    "post": "Barcelona, Spain"
@@ -13588,10 +13028,6 @@
    "post": "Glasgow, United Kingdom"
   },
   "18392706": {
-   "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
-   "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
-  },
-  "18392709": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "L'Escale Marina, Mahé, Seychelles, Seychelles"
   },
@@ -14094,10 +13530,6 @@
   "18406029": {
    "pre": "Vancouver, BC, Canada",
    "post": "Vancouver, BC, Canada"
-  },
-  "18459709": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18459710": {
    "pre": "Quito, Ecuador",
@@ -14746,14 +14178,6 @@
   "18482437": {
    "pre": "La Romana, Dominican Republic",
    "post": null
-  },
-  "18482442": {
-   "pre": "Victoria, Seychelles",
-   "post": "Victoria, Seychelles"
-  },
-  "18482443": {
-   "pre": "Victoria, Seychelles",
-   "post": "Victoria, Seychelles"
   },
   "18482460": {
    "pre": "Halifax, NS, Canada",
@@ -15467,10 +14891,6 @@
    "pre": "Lima, Peru",
    "post": "Guayaquil, Ecuador"
   },
-  "18492193": {
-   "pre": "Quito, Ecuador",
-   "post": "Guayaquil, Ecuador"
-  },
   "18492194": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
@@ -15719,10 +15139,6 @@
    "pre": "Buenos Aires, Argentina",
    "post": "Buenos Aires, Argentina"
   },
-  "18492318": {
-   "pre": "Santiago, Chile",
-   "post": "Santiago, Chile"
-  },
   "18492319": {
    "pre": "Santiago, Chile",
    "post": "Santiago, Chile"
@@ -15758,14 +15174,6 @@
   "18492329": {
    "pre": null,
    "post": "Glasgow, United Kingdom"
-  },
-  "18492331": {
-   "pre": "Seattle, WA, United States",
-   "post": "New York City, NY, United States"
-  },
-  "18492333": {
-   "pre": "New York City, NY, United States",
-   "post": "Seattle, WA, United States"
   },
   "18492334": {
    "pre": "Glasgow, United Kingdom",
@@ -16378,10 +15786,6 @@
   "18534151": {
    "pre": "Bordeaux, France",
    "post": "Honfleur, France"
-  },
-  "18534152": {
-   "pre": "Victoria, Seychelles",
-   "post": "Victoria, Seychelles"
   },
   "18534153": {
    "pre": null,
@@ -17215,10 +16619,6 @@
    "pre": "Vancouver, BC, Canada",
    "post": "Vancouver, BC, Canada"
   },
-  "18578742": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18578746": {
    "pre": null,
    "post": "Vancouver, BC, Canada"
@@ -17475,30 +16875,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
-  "18578843": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578844": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578845": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578846": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578847": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578848": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18578850": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
@@ -17551,18 +16927,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Puerto Natales, Chile"
   },
-  "18578876": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578877": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578878": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18578879": {
    "pre": "Ushuaia, Argentina",
    "post": "Puerto Natales, Chile"
@@ -17582,18 +16946,6 @@
   "18578883": {
    "pre": "Puerto Natales, Chile",
    "post": "Ushuaia, Argentina"
-  },
-  "18578884": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578885": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578886": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18578887": {
    "pre": "Quito, Ecuador",
@@ -17667,30 +17019,6 @@
    "pre": "Lima, Peru",
    "post": "Lima, Peru"
   },
-  "18578924": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578925": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578926": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578927": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578928": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578929": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18578931": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
@@ -17714,18 +17042,6 @@
   "18578954": {
    "pre": "Ushuaia, Argentina",
    "post": "Puerto Natales, Chile"
-  },
-  "18578955": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578956": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578957": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18578958": {
    "pre": "Puerto Natales, Chile",
@@ -17778,18 +17094,6 @@
   "18578973": {
    "pre": "Puerto Natales, Chile",
    "post": "Ushuaia, Argentina"
-  },
-  "18578974": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578975": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18578976": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18578977": {
    "pre": "Quito, Ecuador",
@@ -17859,26 +17163,6 @@
    "pre": "Reykjavík, Iceland",
    "post": "Reykjavík, Iceland"
   },
-  "18579017": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579019": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579020": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579021": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579022": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18579024": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
@@ -17892,26 +17176,6 @@
    "post": "Quito, Ecuador"
   },
   "18579028": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579031": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579032": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579033": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579034": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579035": {
    "pre": "Quito, Ecuador",
    "post": "Quito, Ecuador"
   },
@@ -17958,18 +17222,6 @@
   "18579050": {
    "pre": "Ushuaia, Argentina",
    "post": "Puerto Natales, Chile"
-  },
-  "18579051": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579052": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579053": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579054": {
    "pre": "Quito, Ecuador",
@@ -18091,26 +17343,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
-  "18579093": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579094": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579095": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579096": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579097": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18579109": {
    "pre": "Ushuaia, Argentina",
    "post": "Puerto Natales, Chile"
@@ -18130,38 +17362,6 @@
   "18579113": {
    "pre": "Reykjavík, Iceland",
    "post": "Reykjavík, Iceland"
-  },
-  "18579114": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579115": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579116": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579117": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579118": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579119": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579120": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579121": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579122": {
    "pre": "Reykjavík, Iceland",
@@ -18186,22 +17386,6 @@
   "18579130": {
    "pre": "Portland, OR, United States",
    "post": "Portland, OR, United States"
-  },
-  "18579131": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579132": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579133": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579134": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579135": {
    "pre": "Quito, Ecuador",
@@ -18267,45 +17451,9 @@
    "pre": "Santiago, Chile",
    "post": "Buenos Aires, Argentina"
   },
-  "18579152": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579153": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579154": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579155": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579156": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18579166": {
    "pre": "Vancouver, BC, Canada",
    "post": null
-  },
-  "18579167": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579168": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579169": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579170": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579171": {
    "pre": "Quito, Ecuador",
@@ -18375,22 +17523,6 @@
    "pre": "Vancouver, BC, Canada",
    "post": null
   },
-  "18579204": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579205": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579206": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579207": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18579208": {
    "pre": "Vancouver, BC, Canada",
    "post": null
@@ -18434,98 +17566,6 @@
   "18579221": {
    "pre": "Vancouver, BC, Canada",
    "post": "Vancouver, BC, Canada"
-  },
-  "18579223": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579224": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579225": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579226": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579227": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579228": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579229": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579230": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579232": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579233": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579234": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579235": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579236": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579237": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579238": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579239": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579241": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579242": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579243": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579244": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579246": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579247": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579248": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579249": {
    "pre": "Reykjavík, Iceland",
@@ -18571,22 +17611,6 @@
    "pre": "Vancouver, BC, Canada",
    "post": null
   },
-  "18579274": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579275": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579276": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579277": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18579278": {
    "pre": "Vancouver, BC, Canada",
    "post": null
@@ -18594,30 +17618,6 @@
   "18579283": {
    "pre": null,
    "post": "Vancouver, BC, Canada"
-  },
-  "18579284": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579285": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579286": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579287": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579288": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18579289": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18579290": {
    "pre": null,
@@ -19903,10 +18903,6 @@
    "pre": "Oslo, Norway",
    "post": "Oslo, Norway"
   },
-  "18612448": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18612449": {
    "pre": "Quito, Ecuador",
    "post": "Lima, Peru"
@@ -20172,6 +19168,10 @@
    "post": "Guayaquil, Ecuador"
   },
   "18620307": {
+   "pre": "Quito, Ecuador",
+   "post": "Guayaquil, Ecuador"
+  },
+  "18620308": {
    "pre": "Quito, Ecuador",
    "post": "Guayaquil, Ecuador"
   },
@@ -20731,6 +19731,10 @@
    "pre": "Oslo, Norway",
    "post": "Oslo, Norway"
   },
+  "18633919": {
+   "pre": "Oslo, Norway",
+   "post": "Oslo, Norway"
+  },
   "18633920": {
    "pre": "Lima, Peru",
    "post": "Guayaquil, Ecuador"
@@ -20963,117 +19967,13 @@
    "pre": null,
    "post": "San José del Cabo, Mexico"
   },
-  "18636738": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636739": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636740": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636741": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636743": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636744": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636745": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636746": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636747": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636749": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636750": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636751": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636752": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636753": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636755": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636756": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636757": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636758": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636759": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636761": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636762": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636763": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636764": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636765": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18636766": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "18636767": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18636768": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
-  },
-  "18636769": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18636770": {
    "pre": "Quito, Ecuador",
@@ -21147,121 +20047,9 @@
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
   },
-  "18636876": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
   "18636877": {
    "pre": "San Jose, Costa Rica",
    "post": "Panama City, Panama"
-  },
-  "18636878": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636879": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636880": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636881": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636882": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636883": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636884": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636885": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636886": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636887": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636888": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636889": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636890": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636891": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636892": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636893": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636894": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636895": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636896": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636897": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636898": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636899": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636900": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636901": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636902": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636903": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
-  },
-  "18636904": {
-   "pre": "Quito, Ecuador",
-   "post": "Quito, Ecuador"
   },
   "18636905": {
    "pre": "Quito, Ecuador",
@@ -22843,10 +21631,6 @@
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
   },
-  "18667031": {
-   "pre": "Buenos Aires, Argentina",
-   "post": "Buenos Aires, Argentina"
-  },
   "18667032": {
    "pre": "Ushuaia, Argentina",
    "post": "Ushuaia, Argentina"
@@ -23750,6 +22534,58 @@
   "18756349": {
    "pre": "L'Escale Marina, Mahé, Seychelles, Seychelles",
    "post": "Zanzibar City, Tanzania"
+  },
+  "18757350": {
+   "pre": "Papeete, French Polynesia",
+   "post": "Manila, Philippines"
+  },
+  "18757351": {
+   "pre": "Valletta, Malta",
+   "post": "Valletta, Malta"
+  },
+  "18757352": {
+   "pre": "Valletta, Malta",
+   "post": "Valletta, Malta"
+  },
+  "18757353": {
+   "pre": "Piraeus, Greece",
+   "post": null
+  },
+  "18757354": {
+   "pre": "Valletta, Malta",
+   "post": "Livorno, Italy"
+  },
+  "18757355": {
+   "pre": "Venice, Italy",
+   "post": "Dubrovnik, Croatia"
+  },
+  "18757356": {
+   "pre": null,
+   "post": "Lisbon, Portugal"
+  },
+  "18757357": {
+   "pre": "Venice, Italy",
+   "post": "Piraeus, Greece"
+  },
+  "18757358": {
+   "pre": null,
+   "post": "Valletta, Malta"
+  },
+  "18757359": {
+   "pre": "Valletta, Malta",
+   "post": "Nice, France"
+  },
+  "18757360": {
+   "pre": "Nice, France",
+   "post": "Valletta, Malta"
+  },
+  "18757361": {
+   "pre": "Venice, Italy",
+   "post": "Valletta, Malta"
+  },
+  "18757362": {
+   "pre": "Civitavecchia, Italy",
+   "post": null
   }
  }
 }
