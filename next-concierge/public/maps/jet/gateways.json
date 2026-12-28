@@ -5,8 +5,8 @@
   "atlas": "jet",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 131,
-  "journeysWithStays": 128,
+  "journeysTotal": 130,
+  "journeysWithStays": 127,
   "journeysWithHouse": 22,
   "gateways": 94,
   "hotels": 314,
@@ -2060,7 +2060,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01866": {
    "n": "Sunset Tower Hotel",
@@ -2187,7 +2187,7 @@
     -80.1234
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/3886_2_4.webp",
-   "rooms": 98,
+   "rooms": 99,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -3200,7 +3200,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_01883": {
    "n": "Taj Campton Place",
@@ -5101,25 +5101,6 @@
    ],
    "promo": 1
   },
-  "h_02085": {
-   "n": "The Oberoi Zahra, Luxury Nile Cruise",
-   "house": "The Oberoi Group",
-   "aff": null,
-   "city": "Luxor",
-   "country": "Egypt",
-   "ll": [
-    25.719,
-    32.6278
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/1174687_2_0.webp",
-   "rooms": 28,
-   "perks": [
-    "Daily breakfast",
-    "Spa treatment",
-    "Early check-in"
-   ],
-   "promo": 0
-  },
   "h_02192": {
    "n": "The Ritz-Carlton, New Orleans",
    "house": "Luxury Group at Marriott International",
@@ -5212,6 +5193,25 @@
     "Daily breakfast",
     "$100 credit",
     "Room upgrade"
+   ],
+   "promo": 0
+  },
+  "h_02085": {
+   "n": "The Oberoi Zahra, Luxury Nile Cruise",
+   "house": "The Oberoi Group",
+   "aff": null,
+   "city": "Luxor",
+   "country": "Egypt",
+   "ll": [
+    25.719,
+    32.6278
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/1174687_2_0.webp",
+   "rooms": 28,
+   "perks": [
+    "Daily breakfast",
+    "Spa treatment",
+    "Early check-in"
    ],
    "promo": 0
   },
@@ -7858,19 +7858,6 @@
     ]
    ]
   },
-  "Luxor": {
-   "n": "Luxor",
-   "ll": [
-    25.6833,
-    32.7
-   ],
-   "h": [
-    [
-     "h_02085",
-     8.3
-    ]
-   ]
-  },
   "New Orleans": {
    "n": "New Orleans",
    "ll": [
@@ -7897,6 +7884,19 @@
     [
      "h_00662",
      1.3
+    ]
+   ]
+  },
+  "Luxor": {
+   "n": "Luxor",
+   "ll": [
+    25.6833,
+    32.7
+   ],
+   "h": [
+    [
+     "h_02085",
+     8.3
     ]
    ]
   },
@@ -8375,10 +8375,6 @@
   "18136508": {
    "pre": "Barcelona",
    "post": "Madrid"
-  },
-  "18136557": {
-   "pre": "Miami",
-   "post": "Luxor"
   },
   "18140926": {
    "pre": "Tokyo",

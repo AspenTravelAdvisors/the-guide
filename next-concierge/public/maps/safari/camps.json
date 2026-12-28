@@ -5,8 +5,8 @@
   "radiusKm": 25,
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
-  "journeysWithCamps": 240,
-  "journeysTotal": 483,
+  "journeysWithCamps": 241,
+  "journeysTotal": 485,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -1537,6 +1537,20 @@
     "km": 9.4
    }
   ],
+  "18092022": [
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 4,
+    "km": 18.1
+   },
+   {
+    "id": "h_00537",
+    "stop": "Ngorongoro",
+    "day": 10,
+    "km": 19.6
+   }
+  ],
   "18100045": [
    {
     "id": "h_00327",
@@ -2461,14 +2475,6 @@
     "stop": "Okavango Delta",
     "day": 1,
     "km": 19.9
-   }
-  ],
-  "18572614": [
-   {
-    "id": "h_01207",
-    "stop": "Masai Mara National Reserve",
-    "day": 6,
-    "km": 18.1
    }
   ],
   "18572850": [
@@ -3967,6 +3973,14 @@
     "stop": "Okavango Delta",
     "day": 6,
     "km": 19.9
+   }
+  ],
+  "18757776": [
+   {
+    "id": "h_01207",
+    "stop": "Masai Mara National Reserve",
+    "day": 6,
+    "km": 18.1
    }
   ]
  }

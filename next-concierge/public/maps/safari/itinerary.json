@@ -4835,6 +4835,40 @@
     ]
    }
   ],
+  "18092022": [
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   },
+   {
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.4999,
+     35.1527
+    ]
+   },
+   {
+    "n": "Serengeti",
+    "r": "EASTAFRICA",
+    "ll": [
+     -2.3308,
+     34.8333
+    ]
+   },
+   {
+    "n": "Ngorongoro",
+    "r": "EASTAFRICA",
+    "ll": [
+     -3.15,
+     35.475
+    ]
+   }
+  ],
   "18099832": [
    {
     "n": "Bangkok Noi",
@@ -5300,32 +5334,6 @@
     "ll": [
      -1.4999,
      35.1527
-    ]
-   }
-  ],
-  "18230954": [
-   {
-    "n": "Antananarivo",
-    "r": "INDIANOCEAN",
-    "ll": [
-     -18.9167,
-     47.5167
-    ]
-   },
-   {
-    "n": "Morondava",
-    "r": "INDIANOCEAN",
-    "ll": [
-     -20.2847,
-     44.3176
-    ]
-   },
-   {
-    "n": "Isalo National Park",
-    "r": "INDIANOCEAN",
-    "ll": [
-     -22.575,
-     45.325
     ]
    }
   ],
@@ -7562,6 +7570,64 @@
     "ll": [
      -26.1986,
      28.0429
+    ]
+   }
+  ],
+  "18361158": [
+   {
+    "n": "Cairo",
+    "r": null,
+    "ll": [
+     30.0444,
+     31.2357
+    ]
+   },
+   {
+    "n": "Luxor",
+    "r": null,
+    "ll": [
+     25.6833,
+     32.7
+    ]
+   },
+   {
+    "n": "Valley of the Kings",
+    "r": null,
+    "ll": [
+     25.75,
+     32.6
+    ]
+   },
+   {
+    "n": "Edfu",
+    "r": null,
+    "ll": [
+     24.9724,
+     32.8742
+    ]
+   },
+   {
+    "n": "Aswan",
+    "r": null,
+    "ll": [
+     24.0875,
+     32.8989
+    ]
+   },
+   {
+    "n": "Abu Simbel",
+    "r": null,
+    "ll": [
+     22.3667,
+     31.6167
+    ]
+   },
+   {
+    "n": "Cairo",
+    "r": null,
+    "ll": [
+     30.0444,
+     31.2357
     ]
    }
   ],
@@ -10889,40 +10955,6 @@
     ]
    }
   ],
-  "18572614": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Laikipia Plateau",
-    "r": null,
-    "ll": [
-     36.75,
-     0.4167
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Diani Beach",
-    "r": "EASTAFRICA",
-    "ll": [
-     -4.2971,
-     39.5808
-    ]
-   }
-  ],
   "18572850": [
    {
     "n": "Cape Town",
@@ -12372,42 +12404,6 @@
     "ll": [
      -6.1667,
      39.1833
-    ]
-   }
-  ],
-  "18587680": [
-   {
-    "n": "Entebbe",
-    "r": "GREATAPES",
-    "ll": [
-     0.0644,
-     32.4469
-    ]
-   },
-   {
-    "n": "Murchison Falls",
-    "r": "GREATAPES",
-    "ll": [
-     2.2765,
-     31.6891
-    ]
-   }
-  ],
-  "18587681": [
-   {
-    "n": "Entebbe",
-    "r": "GREATAPES",
-    "ll": [
-     0.0644,
-     32.4469
-    ]
-   },
-   {
-    "n": "Queen Elizabeth National Park",
-    "r": "GREATAPES",
-    "ll": [
-     -0.2,
-     30
     ]
    }
   ],
@@ -17988,6 +17984,102 @@
      22.75
     ]
    }
+  ],
+  "18757776": [
+   {
+    "n": "Nairobi",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.2833,
+     36.8167
+    ]
+   },
+   {
+    "n": "Laikipia Plateau",
+    "r": null,
+    "ll": [
+     36.75,
+     0.4167
+    ]
+   },
+   {
+    "n": "Masai Mara National Reserve",
+    "r": "EASTAFRICA",
+    "ll": [
+     -1.4999,
+     35.1527
+    ]
+   },
+   {
+    "n": "Diani Beach",
+    "r": "EASTAFRICA",
+    "ll": [
+     -4.2971,
+     39.5808
+    ]
+   }
+  ],
+  "18758404": [
+   {
+    "n": "Entebbe",
+    "r": "GREATAPES",
+    "ll": [
+     0.0644,
+     32.4469
+    ]
+   },
+   {
+    "n": "Murchison Falls",
+    "r": "GREATAPES",
+    "ll": [
+     2.2765,
+     31.6891
+    ]
+   }
+  ],
+  "18758405": [
+   {
+    "n": "Entebbe",
+    "r": "GREATAPES",
+    "ll": [
+     0.0644,
+     32.4469
+    ]
+   },
+   {
+    "n": "Queen Elizabeth National Park",
+    "r": "GREATAPES",
+    "ll": [
+     -0.2,
+     30
+    ]
+   }
+  ],
+  "18758696": [
+   {
+    "n": "Antananarivo",
+    "r": "INDIANOCEAN",
+    "ll": [
+     -18.9167,
+     47.5167
+    ]
+   },
+   {
+    "n": "Morondava",
+    "r": "INDIANOCEAN",
+    "ll": [
+     -20.2847,
+     44.3176
+    ]
+   },
+   {
+    "n": "Isalo National Park",
+    "r": "INDIANOCEAN",
+    "ll": [
+     -22.575,
+     45.325
+    ]
+   }
   ]
  },
  "TRIPS": [
@@ -23493,16 +23585,16 @@
    ],
    "promotions": [
     {
-     "name": "Milestone Celebrations Offer",
-     "endDate": "2026-12-31",
-     "exclusive": false,
-     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
-    },
-    {
      "name": "Punakha Honeymoon",
      "endDate": "2026-12-31",
      "exclusive": false,
      "description": "An idyllic and spiritually enriching honeymoon destination nestled amidst the majestic Himalaya mountains Punakha, situated in the heart of the Himalaya, invites couples to experience its secluded and picturesque valley, characterised by awe-inspiring natural beauty, captivating landscapes, and a rich cultural heritage. Immerse guests in the serenity of the Himalaya, strolling hand in hand through lush paddy fields, exploring historic monasteries together, and sharing moments of tranquility beside glistening rivers. With its unique blend of romance, adventure, and culture, Punakha promises an…"
+    },
+    {
+     "name": "Milestone Celebrations Offer",
+     "endDate": "2026-12-31",
+     "exclusive": false,
+     "description": "Celebration offers Unscripted moments, carefully planned We’ve been planning special celebrations for our guests longer that we can remember. You can be sure we’ve thought about everything – so you have the luxury of not having to think about anything. OFFER: Save when commemorating your ‘milestone’ anniversary or birthday with us Celebrate your anniversary or birthday with us and receive a 20% discount on your &Beyond accommodation when staying at any one of our lodges, camps or yacht. This offer is valid for six (6) months before or after your event date – simply provide your wedding…"
     },
     {
      "name": "Stay 3, SDF Free at Punakha",
@@ -28536,6 +28628,80 @@
     }
    ],
    "route": "18368504"
+  },
+  {
+   "id": "18361158",
+   "n": "Egypt and the Nile",
+   "b": "ak",
+   "g": [],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361158/egyptandthenile",
+   "days": 10,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
+   "from": "Cairo, Egypt",
+   "to": "Cairo, Egypt",
+   "country": "Egypt",
+   "world": false,
+   "mks": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures Now Through: 06 Jan 2028",
+   "description": "The mysteries of Egypt have captivated travellers for centuries. Now it’s your turn to explore the Land of the Pharaohs with an expert A&K Egyptologist at your side as you discover its quintessential archaeological treasures and cruise for four nights along the Nile aboard Sun Boat IV, an A&K Sanctuary.",
+   "included": [
+    "Travelling Bell Boy® Luggage Handling",
+    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
+    "Airport Meet and Greet with Private Transfers",
+    "Traveller’s Valet® Laundry Service",
+    "Internet Access",
+    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
+    "24/7 A&K On-Call Support",
+    "Internal Air Included (Economy Class, AU$1,225 value) Cairo/Luxor; Aswan/Abu Simbel/Aswan/Cairo"
+   ],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Cairo"
+    },
+    {
+     "d": 4,
+     "n": "Luxor"
+    },
+    {
+     "d": 5,
+     "n": "Valley of the Kings"
+    },
+    {
+     "d": 6,
+     "n": "Edfu"
+    },
+    {
+     "d": 7,
+     "n": "Aswan"
+    },
+    {
+     "d": 8,
+     "n": "Abu Simbel"
+    },
+    {
+     "d": 1,
+     "n": "Cairo"
+    }
+   ],
+   "route": "18361158"
   },
   {
    "id": "16164986",
@@ -33983,13 +34149,13 @@
    "route": "18535652"
   },
   {
-   "id": "18572614",
+   "id": "18757776",
    "n": "Kenya Romance - From Bush To Beach",
    "b": "africantravel",
    "g": [
     "EASTAFRICA"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18572614/kenyaromancefrombushtobeach",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18757776/kenyaromancefrombushtobeach",
    "days": 12,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_22.webp",
    "from": "Nairobi, Kenya",
@@ -33997,7 +34163,6 @@
    "country": "Kenya",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -34012,10 +34177,10 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 19 Dec 2027",
+   "win": "Valid for Departures: 05 Jan 2027 - 19 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
-    "A romantic bush-to-beach journey through Kenya, from stylish Nairobi to private Lewa Conservancy, the iconic Masai Mara, and barefoot beach bliss along the Indian Ocean coast. A blend of romance, contrast, and effortless luxury. Highlights: Explore Nairobi’s vibrant creative scene and Kenya’s warm hospitality as your journey begins in style. Discover Lewa’s protected wilderness and the legendary plains of the Masai Mara on exceptional safari experiences. Experience intimate wildlife encounters, from rhinos and big cats to unforgettable moments beneath the stars. Enjoy Diani’s powder-soft sands, with turquoise waters and barefoot luxury at the coast."
+    "A romantic bush-to-beach journey through Kenya, from stylish Nairobi to private Lewa Conservancy, the iconic Masai Mara, and barefoot beach bliss along the Indian Ocean coast. A blend of romance, contrast, and effortless luxury.For travel between September 1 and December 17, 2026, enjoy an extra safari night in Maasai Mara - complimentary. Highlights: Explore Nairobi’s vibrant creative scene and Kenya’s warm hospitality as your journey begins in style. Discover Lewa’s protected wilderness and the legendary plains of the Masai Mara on exceptional safari experiences. Experience intimate wildlife encounters, from rhinos and big cats to unforgettable moments beneath the stars. Enjoy Diani’s powder-soft sands, with turquoise waters and barefoot luxury at the coast."
    ],
    "promotions": [],
    "itin": [
@@ -34036,7 +34201,7 @@
      "n": "Diani Beach"
     }
    ],
-   "route": "18572614"
+   "route": "18757776"
   },
   {
    "id": "18591740",
@@ -38541,7 +38706,6 @@
    "country": "Egypt",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -43994,6 +44158,57 @@
    "route": "18479807"
   },
   {
+   "id": "18092022",
+   "n": "The Great Migration - An Ultimate Safari",
+   "b": "africantravel",
+   "g": [
+    "EASTAFRICA"
+   ],
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18092022/thegreatmigrationanultimatesafari",
+   "days": 11,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_17.webp",
+   "from": "Nairobi, Kenya",
+   "to": "Ngorongoro, Tanzania",
+   "country": "Kenya",
+   "world": false,
+   "mks": [
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11"
+   ],
+   "onDemand": true,
+   "win": "Valid for Departures: 09 Jan 2027 - 19 Nov 2027",
+   "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
+   "included": [],
+   "promotions": [],
+   "itin": [
+    {
+     "d": 1,
+     "n": "Nairobi"
+    },
+    {
+     "d": 4,
+     "n": "Masai Mara National Reserve"
+    },
+    {
+     "d": 7,
+     "n": "Serengeti"
+    },
+    {
+     "d": 10,
+     "n": "Ngorongoro"
+    }
+   ],
+   "route": "18092022"
+  },
+  {
    "id": "18649295",
    "n": "The Heart of Kenya & Tanzania",
    "b": "micato",
@@ -45306,13 +45521,13 @@
    "route": "18648787"
   },
   {
-   "id": "18587680",
+   "id": "18758404",
    "n": "Uganda's Nile, Falls And Primates",
    "b": "africantravel",
    "g": [
     "GREATAPES"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18587680/ugandasnilefallsandprimates",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18758404/ugandasnilefallsandprimates",
    "days": 8,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_62.webp",
    "from": "Entebbe, Uganda",
@@ -45320,7 +45535,6 @@
    "country": "Uganda",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -45335,7 +45549,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Journey through Uganda's most iconic landscapes, from the thundering waters of Murchison Falls and the wildlife-rich Nile River to the rainforests of Kibale and Bwindi. Along the way, encounter chimpanzees, mountain gorillas, and an abundance of wildlife while experiencing the remarkable diversity that has earned Uganda its reputation as the Pearl of Africa. Highlights: Explore Kibale Forest National Park, one of Africa's premier destinations for chimpanzee tracking. Discover Discover the power of Murchison Falls, where the Nile surges through a narrow gorge before plunging into the river below. Experience Uganda's remarkable wildlife on game drives and a Nile River safari, with opportunities to spot elephants, giraffes, lions, hippos, and abundant birdlife. Enjoy an unforgettable gorilla trekking adventure in Bwindi Impenetrable Forest, home to nearly half of the world's mountain gorillas."
@@ -45351,16 +45565,16 @@
      "n": "Murchison Falls"
     }
    ],
-   "route": "18587680"
+   "route": "18758404"
   },
   {
-   "id": "18587681",
+   "id": "18758405",
    "n": "Uganda's Wild Contrasts",
    "b": "africantravel",
    "g": [
     "GREATAPES"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18587681/ugandaswildcontrasts",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18758405/ugandaswildcontrasts",
    "days": 8,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_62.webp",
    "from": "Entebbe, Uganda",
@@ -45368,7 +45582,6 @@
    "country": "Uganda",
    "world": false,
    "mks": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
@@ -45383,7 +45596,7 @@
     "2027-12"
    ],
    "onDemand": true,
-   "win": "Valid for Departures Now Through: 31 Dec 2027",
+   "win": "Valid for Departures: 01 Jan 2027 - 31 Dec 2027",
    "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
    "included": [
     "Experience Uganda’s remarkable contrast of rainforest, savannah, and misty mountain forest on an adventurous safari centered on its most captivating primates. From the lush landscapes of Kibale Forest to Queen Elizabeth National Park and Bwindi Impenetrable Forest, track chimpanzees and endangered mountain gorillas, observing habituated families in their natural habitat. Highlights: Explore Queen Elizabeth National Park on game drives and a scenic Kazinga Channel cruise. Discover chimpanzees in Kibale’s rainforest, home to one of Africa’s highest concentrations of primates. Experience the thrill of encountering mountain gorillas in Bwindi on a once-in-a-lifetime guided trek. Enjoy intimate, character-rich lodges, seamless guiding, warm hospitality, and immersive nature throughout."
@@ -45399,7 +45612,7 @@
      "n": "Queen Elizabeth National Park"
     }
    ],
-   "route": "18587681"
+   "route": "18758405"
   },
   {
    "id": "18403529",
@@ -47382,13 +47595,13 @@
    "route": "18598047"
   },
   {
-   "id": "18230954",
+   "id": "18758696",
    "n": "Wild Madagascar",
    "b": "africantravel",
    "g": [
     "INDIANOCEAN"
    ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18230954/wildmadagascar",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18758696/wildmadagascar",
    "days": 7,
    "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_3.webp",
    "from": "Antananarivo, Madagascar",
@@ -47431,7 +47644,7 @@
      "n": "Isalo National Park"
     }
    ],
-   "route": "18230954"
+   "route": "18758696"
   },
   {
    "id": "18597738",
@@ -48205,8 +48418,7 @@
    "world": false,
    "mks": [
     "2027-01",
-    "2027-02",
-    "2027-03"
+    "2027-02"
    ],
    "onDemand": true,
    "win": "Valid for Departures: 03 Jan 2027 - 03 Mar 2027",

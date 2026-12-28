@@ -11,14 +11,14 @@
 // read lower by however many have passed. `npm run build:collection-counts --
 // --report` prints today's gap.
 //
-// 12,553 records across 8 collections.
+// 12,251 records across 8 collections.
 export const COLLECTION_COUNTS = {
   hotel: 2175,
   villa: 4010,
-  cruise: 4708,
-  worldcruise: 366,
-  safari: 483,
-  train: 94,
-  yacht: 586,
-  jet: 131,
+  cruise: 4409,
+  worldcruise: 367,
+  safari: 485,
+  train: 93,
+  yacht: 582,
+  jet: 130,
 } as const;
