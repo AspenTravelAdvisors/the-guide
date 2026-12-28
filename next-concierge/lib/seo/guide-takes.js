@@ -3,8 +3,10 @@
 // The notes are written by scripts/draft-guide-takes.mjs from the page's own
 // published text, fact-checked against that same text, and reviewed as a pull
 // request before they merge. This file only reads them. Keyed by page path
-// ("/hotels/<destination>/<slug>", "/journeys/<collection>/<slug>"), so a
-// listing that drops out of the feed simply loses its note with its page.
+// ("/hotels/<destination>/<slug>", "/journeys/<collection>/<slug>"). A listing
+// that is renamed or retired leaves its note on the old path until the note
+// is moved or deleted; scripts/verify-seo.mjs fails when a key no longer
+// resolves to a live page.
 //
 // Why they exist: Search Console filed ~1,750 of these pages under "Crawled –
 // currently not indexed" (November 2026). Most of their text is the supplier's

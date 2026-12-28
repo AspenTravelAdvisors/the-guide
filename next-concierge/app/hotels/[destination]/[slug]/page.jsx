@@ -34,6 +34,7 @@ import GuideTake from "@/components/GuideTake";
 import { brandPathFor } from "@/lib/seo/suppliers";
 import VisitedBadge from "@/components/VisitedBadge";
 import { hotelVisits } from "@/lib/visited";
+import { detailRobots } from "@/lib/seo/index-policy";
 
 /*
  * Static, not ISR. See "The ISR writes were paying for nothing" in STATE.md.
@@ -67,6 +68,11 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: { canonical: `${SITE_URL}${h.path}` },
+    // Un-annotated supplier pages stay live and followable, and ask not to be
+    // indexed. The self-canonical stays: noindex takes precedence, and if a
+    // page later gains a Guide's take the correct canonical is already there.
+    // Same pattern as the villa detail pages. See lib/seo/index-policy.js.
+    robots: detailRobots(h.path),
     openGraph: {
       title: h.name,
       description: (h.summary || h.description || "").slice(0, 240),

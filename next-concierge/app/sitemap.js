@@ -5,13 +5,22 @@
 // property, every itinerary, every villa, and a hub above each. Answer pages
 // carry their content's last-verified date.
 //
-// Villas are the exception, and the reason is worth stating because this file
-// once went the other way. 3,902 villa detail pages existed with 114 of them
-// listed here and nothing linking to the rest; the fix was hubs at /villas and
-// /villas/<destination>, which is what a crawler is now pointed at. The detail
-// pages under /atlas/villa are noindex, follow and are NOT listed — they are
-// one template over one feed, 3,902 times, and the hubs above them say the same
-// thing in text. Reachable, crawled, followed, deliberately not submitted.
+// What this file submits is the high-signal core: the homepage, the hubs, the
+// answer pages, the brand and operator pages, and the hotel and journey detail
+// pages that carry a "Guide's take". Un-annotated supplier detail pages are
+// noindex, follow and are NOT listed — the same rule the villa detail pages
+// already follow. A sitemap entry for a noindexed URL asks Google to index a
+// page that answers "no". Those pages stay live, linked from the hubs, and
+// available to visitors, internal search, and the AI chat.
+//
+// Villas were the first collection handled this way, and the reason is worth
+// stating because this file once went the other way. 3,902 villa detail pages
+// existed with 114 of them listed here and nothing linking to the rest; the
+// fix was hubs at /villas and /villas/<destination>, which is what a crawler
+// is now pointed at. The detail pages under /atlas/villa are noindex, follow
+// and are NOT listed — they are one template over one feed, 3,902 times, and
+// the hubs above them say the same thing in text. Reachable, crawled,
+// followed, deliberately not submitted.
 
 import { ALL_ANSWERS, SITE_URL } from "@/lib/answers";
 import { hotelSitemapEntries } from "@/lib/seo/hotels";
@@ -43,7 +52,8 @@ export default function sitemap() {
     priority: 0.9,
   }));
 
-  // Every property, itinerary and villa, plus the hubs above them.
+  // Hotel and journey hubs, plus the detail pages that carry a Guide's take.
+  // Villa hubs only — the villa detail pages are noindex.
   // lastModified is the build, which is the honest answer: these pages are
   // rendered from the feed the nightly sync committed, so they are as fresh as
   // the deploy that carried it.
