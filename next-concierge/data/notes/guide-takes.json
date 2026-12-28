@@ -47,10 +47,6 @@
     "note": "Whitewashed cubes, cobbled paths, and Delos sitting opposite. The mood is Zen, the selling points seclusion and wellness, and rooms are scattered widely so neighbours stay a rumour. Spa treatments come poolside or in a seaside cabana. Hora is a stroll away. Dinner is open-air, Greek, and staged against the sunset. For privacy, ask for the Signature Suite, set at the property's edge with its own pool and Aegean views. Booked through Aspen, daily full breakfast is included, and an upgrade on arrival may come your way, subject to availability.",
     "written": "2026-11-01"
   },
-  "/hotels/indonesia/como-uma-bali": {
-    "note": "The supplier's file is brief, almost monastic. A COMO property. In Ubud, on Bali, in Indonesia. Filed under city hotel, which is all the paperwork says about the setting, and this note won't embroider it. What you get is a name, a brand, and an address left to do the rest of the talking. The practical move: this hotel sits within the Virtuoso advisor programme, so ask your Aspen Travel Advisors contact what that listing could mean for your stay before you commit. Then let the place speak.",
-    "written": "2026-11-01"
-  },
   "/hotels/indonesia/raffles-bali-bali": {
     "note": "Tropical gardens tumble down a hillside to a secluded beach, known to guests and a few local fishermen and nobody else. Just 32 villas share the slope. A wellness butler shapes every visit. Days drift between spa, meditation terrace and the beachfront infinity pool, a Bali Sling within reach. Dinner might be in the Secret Cave. If sunsets matter, ask for a Panoramic Pool Villa. Booked through Aspen, private airport transfers are complimentary both ways, and an upgrade on arrival is possible, subject to availability.",
     "written": "2026-11-01"
@@ -175,7 +171,7 @@
     "note": "Horse and wine country, and the estate leans into both. Rolling acres, an equestrian center, country trails best seen from the saddle. Off the horse: hands-on cooking classes, a zip line, the spa, a locally sourced dinner at Harrimans. Wineries wait within an hour's drive. Ask for a Terrace King and claim a large, semi private stone terrace with seating outside. Booked through Aspen, there's a daily breakfast credit, plus an upgrade on arrival when available. And try the human/horse synergy classes. Two programs. Pick one.",
     "written": "2026-11-01"
   },
-  "/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco": {
+  "/hotels/united-states/the-huntington-hotel-san-francisco": {
     "note": "High on Nob Hill, across from Huntington Park, a grand old city hotel has woken up. Georgian bones, polished again. Textured furnishings, hand-finished touches, a residential hush that the busy city outside never quite manages. Downstairs, the reworked lobby bar draws a crowd; order the Nob Hill Old Fashioned and watch. Upstairs, ask for a corner suite, where the windows take in Grace Cathedral and the park. Book through Aspen and full breakfast comes daily, with an upgrade on arrival when one is free. Tranquil. Unfussy. Very San Francisco.",
     "written": "2026-11-01"
   },
@@ -203,7 +199,7 @@
     "note": "Aboard Aqua Blu, from Ambon to Sorong, the voyage finds its character early. The first dinner is curated by chef Benjamin Cross while Ambon's northern coast slips astern. Then the Banda Islands, reached at sunrise, kora-kora war canoes waiting at the harbor, and Fort Nassau, the Dutch fort on Banda Neira, once the most fought-over island in the world. That afternoon, snorkeling or diving. Further on, Misool Island and Mayalibit Bay. The tip: on your first morning aboard, be on deck early, before the Banda Islands appear at sunrise.",
     "written": "2026-11-01"
   },
-  "/journeys/cruise/aqua-expeditions-galapagos-west": {
+  "/journeys/cruise/aqua-expeditions-west-galapagos": {
     "note": "Aqua Mare is a superyacht with as many crew as guests, which tells you most of what you need to know about the service. This is the western route. Punta Moreno and Urvina Bay one day, Fernandina/Isabela the next, then a finish around Black Turtle Cove and North Seymour. It starts gently, with lunch outdoors at a giant tortoise reserve before you ever board. Tip: keep the waterproof welcome bag within reach. Wet landings are part of the deal, and the bag is made for exactly that.",
     "written": "2026-11-01"
   },
@@ -295,10 +291,6 @@
     "note": "A Tanzania safari over 9 days, and none of them borrowed from someone else's calendar. It runs on request, so the dates bend to you rather than the other way round. You set out from Arusha and head into Tarangire National Park, then the heart of it: Ngorongoro, followed by the Serengeti, names that do most of the talking on their own. Abercrombie & Kent runs the ground; the booking sits with Aspen. The practical move is to settle your travel window first, then have Aspen build the departure around it.",
     "written": "2026-11-01"
   },
-  "/journeys/safari/abercrombie-and-kent-coastal-landscapes-on-a-galapagos-cruise-a-private-journey": {
-    "note": "Quito first, then the islands. The route strings together Espanola, Floreana, Santa Cruz, Bartolome and South Plaza, one coastal landscape after another, all in the Galápagos of Ecuador. It is a private journey, so the travelling party is yours alone. No fixed calendar, either. The trip is arranged on request, with dates shaped to you inside the stated departure window. The practical move: settle on your preferred dates early, then have Aspen Travel Advisors build the trip around them, beginning in Quito. Islands on your schedule. Hard to argue with.",
-    "written": "2026-11-01"
-  },
   "/journeys/safari/abercrombie-and-kent-hawai-i-in-depth": {
     "note": "Hawai'i, one island at a time. Oahu opens with historic Pearl Harbor. Lanai swaps it for trails scented with pine. Then Maui: volcanic summits, and the storied Road to Hana, with Hana itself on Day 11, so keep something in reserve for it. Over 12 days the guiding is private, and any special equipment the activities need is supplied. There is no fixed calendar. The trip runs on request, so choose dates that suit you, not a timetable. A final document package lands before you leave.",
     "written": "2026-11-01"
@@ -335,24 +327,12 @@
     "note": "Snow on the peaks, light on the lakes, and the view doing most of the work. You start in Zurich, then ride the rails to St. Moritz, glamorous in the Engadin Valley. The Glacier Express carries you over mountain passes to Zermatt and the Matterhorn. Interlaken opens onto the Jungfrau Region, and Lucerne brings it to a close, with a private transfer to Zurich Airport. 11 days, no fixed calendar. Tip: since departures are built on request, choose your dates first, then pick the hotels and activities to suit.",
     "written": "2026-11-01"
   },
-  "/journeys/train/la-dolce-vita-orient-express-rome-to-sicily-via-naples": {
-    "note": "Rome at one end, Palermo at the other, and between them a train with no need to hurry. Naples arrives on the first day, and Taormina has the second all to itself. At the table, the cooking is Michelin 3-star, poured alongside Italian wines of the finest sort. The fare covers a transfer to and from the railway station, so leave the taxi rank to others and arrive unflustered. No fixed timetable here. It runs on request, and you choose the dates.",
-    "written": "2026-11-01"
-  },
-  "/journeys/train/la-dolce-vita-orient-express-taste-of-tuscan-vineyards": {
-    "note": "Rome Ostiense, morning, and the train pulls away. Lunch is the work of Heinz Beck, Michelin-starred and cooking with what the season brings. By afternoon you are in Montalcino, free to wander its streets. Ask ahead for the optional winery visit: Brunello in the glass, Tuscan food on the plate, and it only happens on request. Back aboard, dinner turns elegant, then live music, then sleep to the sway of the rails. The fare covers Italian wines at table and transfers to and from the station. Departures are arranged around you.",
-    "written": "2026-11-01"
-  },
   "/journeys/worldcruise/princess-cruises-circle-pacific-roundtrip-brisbane-95-days": {
     "note": "A full circle of the Pacific aboard Grand Princess, and it brings you home: 95 days out of Brisbane and back to Brisbane. The character is in the contrasts. Moorea and Raiatea give way to Hubbard Glacier and College Fjord, and later Hong Kong holds the ship for two days, as does Singapore. A round trip has one quiet advantage: there is only one city to fly in and out of. Use the two-day stops for the cities that deserve them, and keep the glacier days for the deck.",
     "written": "2026-11-01"
   },
   "/journeys/worldcruise/princess-cruises-world-cruise-liner-panama-canal-south-pacific-and-indian-ocean-67-days": {
     "note": "Coral Princess takes the long way from Fort Lauderdale to Cape Town: 67 days, beginning with the Panama Canal and finishing along the South African coast. In between, the Pacific does the heavy lifting, from Honolulu to Apia and Suva, before New Zealand and Australia. Auckland is the one port that holds the ship for two days, Days 35–36, so give it your most ambitious plans. The practical point: you sail from Fort Lauderdale and step off in South Africa, so book the flight home from Cape Town.",
-    "written": "2026-11-01"
-  },
-  "/journeys/worldcruise/regent-seven-seas-grand-hemispheres-journey-athens-piraeus-to-auckland-102-days": {
-    "note": "Seven Seas Explorer leaves Piraeus and ends in Auckland 102 days later, with the Suez Canal near the start and Pacific islands at the finish. The early weeks bring Aqaba, Jeddah and Dubai, twice. The closing weeks belong to the islands, and Bora Bora gets two days to itself, as do Papeete and Sydney. Save your energy for those. One more thing to plan around: you join in Greece and leave in New Zealand, so arrange flights in to Athens and home from Auckland.",
     "written": "2026-11-01"
   },
   "/journeys/worldcruise/regent-seven-seas-navigate-the-world-miami-to-rome-civitavecchia-128-days": {
@@ -371,20 +351,12 @@
     "note": "Six days, one ship, and a run of Italian names that does most of the talking. Amangati, operated by Aman at Sea, sets out from Salerno and finishes in Naples. In between, two calls give the trip its shape: Amalfi on the second day, then Capri on the third. Sorrento and Ischia follow, unhurried. The practical bit: the voyage ends in Naples rather than where it began, so plan your onward travel from there, not from Salerno.",
     "written": "2026-11-01"
   },
-  "/journeys/yacht/four-seasons-yachts-grand-atlantic-featuring-las-palmas-and-st-barts-12-days": {
-    "note": "Las Palmas to the Caribbean in 12 days, aboard Four Seasons I. An Atlantic crossing, plainly put. You leave from Las Palmas, call at Santa Cruz De La Palma, and then the route goes quiet: nothing is listed between Day 2 and Day 9. Plan for that long stretch aboard, and bring the books to match. Then the islands come in a rush, Gustavia on Saint Barthélemy the one the voyage names in its title, before it ends at St. John's, Antigua.",
-    "written": "2026-11-01"
-  },
   "/journeys/yacht/orient-express-sailing-yachts-italian-and-french-riviera-gems-portofino-and-cannes-5-days": {
     "note": "A short voyage with a change of country in the middle. The Orient Express Olympian sails from Italy into France, and the trip's character sits right there at its heart. Portofino first. Then Cannes the following day, and Italy gives way to France. It is a one-way passage: you board in Naples and step off in Marseille. So book your journey home out of Marseille, not Naples. Reach Naples before day one rather than racing to meet it.",
     "written": "2026-11-01"
   },
   "/journeys/yacht/orient-express-sailing-yachts-sketches-of-andalusia-6-days": {
     "note": "Sketches of Andalusia, drawn from the deck of the Orient Express Corinthian. The route opens in Málaga and calls at Gibraltar before it slows down. Motril is where it lingers, holding the yacht across Days 3–4, the one stretch with room to breathe. Use it. Keep one of those days loose rather than filling both, and let the pace drop. Majorca closes the voyage. Short, unhurried, and under sail, which is rather the point of a sailing yacht.",
-    "written": "2026-11-01"
-  },
-  "/journeys/yacht/orient-express-sailing-yachts-the-leeward-isles-8-days": {
-    "note": "The Leeward Isles in 8 days, under sail aboard the Orient Express Corinthian, island to island across the Caribbean. You join at Marigot on Saint Martin and leave at Bridgetown, Barbados, so book flights in to one and home from the other. Gustavia, on Saint Barthélemy, sets the tone early. Then the pause. The route stays at Falmouth, Antigua, across Days 5–6. Two days, one port. Leave them loose and let the island set the pace. Booked through Aspen Travel Advisors.",
     "written": "2026-11-01"
   },
   "/journeys/yacht/ritz-carlton-yacht-collection-athens-piraeus-to-istanbul-8-days": {

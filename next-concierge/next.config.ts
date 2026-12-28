@@ -96,6 +96,22 @@ const nextConfig: NextConfig = {
         destination: `${SITE_ORIGIN}/:path`,
         permanent: true,
       },
+      // Path redirects for two listings the nightly Virtuoso sync renamed.
+      // They sit after the host-level rules so a request to a retired domain
+      // still 308s onto this origin first, then onto the live path. Retired
+      // voyages and properties are left as 404s: a hub or a different sailing
+      // is not the page those URLs named.
+      {
+        source:
+          "/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco",
+        destination: "/hotels/united-states/the-huntington-hotel-san-francisco",
+        permanent: true,
+      },
+      {
+        source: "/journeys/cruise/aqua-expeditions-galapagos-west",
+        destination: "/journeys/cruise/aqua-expeditions-west-galapagos",
+        permanent: true,
+      },
     ];
   },
   /*

@@ -17,7 +17,9 @@
  *      A three-word capsule and a nine-sentence one both defeat it.
  *
  * It also re-derives every hotel URL, because a slug that changes is a 404 for
- * everyone who already had the link, and the sitemap now carries 2,240 of them.
+ * everyone who already had the link. The sitemap lists the hubs, the answers,
+ * the brand and operator pages, and only the hotel and journey detail pages
+ * that carry a "Guide's take".
  *
  *   node scripts/verify-seo.mjs
  *   node scripts/verify-seo.mjs --nightly   retired-itinerary links warn instead of fail
@@ -302,6 +304,7 @@ let journeyDepartures = 0;
 // Kept for the answer-link check below, which needs the real page slugs and
 // the real cruise offerings rather than a second derivation of either.
 const journeySlugs = new Map();
+const journeyOperatorCounts = new Map();
 let cruiseOfferings = [];
 const artifactByCollection = new Map();
 for (const row of journeyFacts.rows || []) {
@@ -321,13 +324,16 @@ for (const [collection, adapt] of Object.entries(JOURNEYS)) {
 
   const taken = new Set();
   journeySlugs.set(collection, taken);
+  const operatorCounts = new Map();
   for (const g of groups) {
     if (taken.has(g.slug)) {
       fail('journey-urls', `two itineraries resolve to /journeys/${collection}/${g.slug} after the id tiebreak`);
     }
     taken.add(g.slug);
     if (!g.slug) fail('journey-urls', `${collection} itinerary "${g.title}" has no usable slug`);
+    if (g.operator) operatorCounts.set(g.operator, (operatorCounts.get(g.operator) || 0) + 1);
   }
+  journeyOperatorCounts.set(collection, operatorCounts);
 
   // An itinerary page with neither a route nor a description is a page with a
   // heading and a date on it. Those are worth knowing about by count.
@@ -609,12 +615,214 @@ if (fs.existsSync(BUILT)) {
   }
 }
 
+// ── 10. Guide's take keys resolve, and the indexable set matches the sitemap ─
+/*
+ * Notes are keyed by path. A nightly rename or retirement leaves the note on
+ * the old URL, which then 404s, and the live successor ships with no note and
+ * drops out of the indexable set. The nine orphans cleaned up in December 2026
+ * sat unnoticed for that reason. Every key must name a page the feed still
+ * builds.
+ *
+ * The sitemap and the robots tags have to agree: a submitted URL that answers
+ * noindex spends crawl budget to be told no, and an indexable detail page
+ * missing from the sitemap is a page we asked Google to find and then hid.
+ * The data-level reconstruction below runs on every verify. The built sitemap
+ * and the rendered robots tags are checked when a .next build is present.
+ */
+const takes = read('data/notes/guide-takes.json');
+const liveDetailPaths = new Set([
+  ...[...seen.keys()].map((k) => `/hotels/${k}`),
+  ...[...journeySlugs.entries()].flatMap(([collection, slugs]) =>
+    [...slugs].map((slug) => `/journeys/${collection}/${slug}`),
+  ),
+]);
+const liveTakes = [];
+for (const key of Object.keys(takes)) {
+  ok();
+  const note = takes[key]?.note;
+  if (typeof note !== 'string' || !note.trim()) {
+    fail('guide-takes', `${key} has no note text`);
+  }
+  if (!/^\/(hotels|journeys)\//.test(key)) {
+    fail('guide-takes', `${key} is not a hotel or journey detail path`);
+    continue;
+  }
+  if (!liveDetailPaths.has(key)) {
+    fail('guide-takes', `${key} does not resolve to a live hotel or journey page`);
+    continue;
+  }
+  liveTakes.push(key);
+}
+
+const indexableDetails = new Set(liveTakes);
+const hotelHubs = [...new Set([...seen.keys()].map((k) => k.split('/')[0]))];
+const brandCounts = new Map();
+for (const h of hotels) {
+  if (!h.brand) continue;
+  brandCounts.set(h.brand, (brandCounts.get(h.brand) || 0) + 1);
+}
+// Same floor as MIN_BRAND_HOTELS in lib/seo/suppliers.js: one property is a
+// hotel page, not a brand page.
+const brandPaths = [...brandCounts.entries()]
+  .filter(([, n]) => n >= 2)
+  .map(([name]) => `/hotels/brands/${slugify(name)}`);
+// Operator slugs are assigned across every operator in the collection, then
+// single-itinerary pages are left out of the sitemap. Same rule as
+// lib/seo/suppliers.js, including the collision suffix.
+const operatorPaths = [];
+for (const [collection, counts] of journeyOperatorCounts) {
+  const taken = new Set();
+  for (const name of [...counts.keys()].sort((a, b) => a.localeCompare(b))) {
+    let slug = slugify(name) || 'operator';
+    if (taken.has(slug)) slug = `${slug}-${taken.size}`;
+    taken.add(slug);
+    if ((counts.get(name) || 0) >= 2) {
+      operatorPaths.push(`/journeys/${collection}/operators/${slug}`);
+    }
+  }
+}
+
+const expectedSitemapPaths = new Set([
+  '/',
+  '/answers',
+  '/browse',
+  '/hotels',
+  '/journeys',
+  '/villas',
+  '/hotels/brands',
+  ...answers.map((a) => `/answers/${a.slug}`),
+  ...hotelHubs.map((d) => `/hotels/${d}`),
+  ...Object.keys(JOURNEYS).map((c) => `/journeys/${c}`),
+  ...[...villaDestinations].map((d) => `/villas/${d}`),
+  ...brandPaths,
+  ...operatorPaths,
+  ...indexableDetails,
+]);
+const expectedSitemapCount = expectedSitemapPaths.size;
+ok();
+
+const SITE = 'https://guide.expeditionbucketlist.com';
+const configSrc = fs.readFileSync(path.join(repoRoot, 'next.config.ts'), 'utf8');
+ok();
+if (!/RETIRED_HOSTS/.test(configSrc) || !/has:\s*\[\{\s*type:\s*"host"/.test(configSrc)) {
+  fail('redirects', 'next.config.ts is missing the host-level redirects from the retired domains');
+}
+const huntingtonFrom = '/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco';
+const huntingtonTo = '/hotels/united-states/the-huntington-hotel-san-francisco';
+const aquaFrom = '/journeys/cruise/aqua-expeditions-galapagos-west';
+const aquaTo = '/journeys/cruise/aqua-expeditions-west-galapagos';
+if (!configSrc.includes(huntingtonFrom) || !configSrc.includes(huntingtonTo)) {
+  fail('redirects', 'the Huntington Hotel rename is missing a path redirect in next.config.ts');
+}
+if (!configSrc.includes(aquaFrom) || !configSrc.includes(aquaTo)) {
+  fail('redirects', 'the Aqua Expeditions Galápagos rename is missing a path redirect in next.config.ts');
+}
+const retiredHostBlock = configSrc.indexOf('RETIRED_HOSTS.map');
+const huntingtonRedirect = configSrc.indexOf(huntingtonFrom);
+if (retiredHostBlock >= 0 && huntingtonRedirect >= 0 && huntingtonRedirect < retiredHostBlock) {
+  fail('redirects', 'path redirects must sit after the host-level retired-domain redirects');
+}
+
+const sitemapBodyCandidates = [
+  path.join(repoRoot, '.next/server/app/sitemap.xml.body'),
+  path.join(repoRoot, '.next/server/app/sitemap.xml'),
+];
+const sitemapBodyPath = sitemapBodyCandidates.find((p) => fs.existsSync(p));
+if (sitemapBodyPath) {
+  const sitemapXml = fs.readFileSync(sitemapBodyPath, 'utf8');
+  const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const sitemapPaths = sitemapUrls.map((u) => {
+    try { return new URL(u).pathname.replace(/\/$/, '') || '/'; }
+    catch { return u; }
+  });
+  ok();
+  if (sitemapUrls.length !== expectedSitemapCount) {
+    fail(
+      'sitemap',
+      `built sitemap has ${sitemapUrls.length} URLs; the high-signal core plus ${liveTakes.length} Guide's take pages is ${expectedSitemapCount}`,
+    );
+  }
+  const sitemapPathSet = new Set(sitemapPaths);
+  for (const p of expectedSitemapPaths) {
+    if (!sitemapPathSet.has(p)) fail('sitemap', `${p} is indexable and missing from the sitemap`);
+  }
+  for (const p of sitemapPaths) {
+    if (!expectedSitemapPaths.has(p)) {
+      fail('sitemap', `${p} is submitted and is not in the high-signal indexable set`);
+    }
+    if (p.startsWith('/atlas/')) {
+      fail('sitemap', `${p} is an atlas URL and must not be submitted`);
+    }
+  }
+  for (const p of liveTakes) {
+    if (!sitemapPathSet.has(p)) fail('sitemap', `indexable detail ${p} is missing from the sitemap`);
+  }
+
+  const htmlFor = (pathname) => {
+    const rel = pathname === '/' ? 'index' : pathname.replace(/^\//, '');
+    const candidates = [
+      path.join(BUILT, `${rel}.html`),
+      path.join(BUILT, rel, 'index.html'),
+      path.join(BUILT, `${rel}.rsc`),
+    ];
+    return candidates.find((f) => fs.existsSync(f)) || null;
+  };
+  const robotsOf = (html) => {
+    const m = html.match(/<meta[^>]+name=["']robots["'][^>]*>/i);
+    return m ? m[0] : '';
+  };
+  for (const p of sitemapPaths) {
+    ok();
+    const file = htmlFor(p);
+    if (!file) {
+      fail('sitemap', `${p} is in the sitemap and has no built HTML page`);
+      continue;
+    }
+    const html = fs.readFileSync(file, 'utf8');
+    if (/noindex/i.test(robotsOf(html))) {
+      fail('sitemap', `${p} is in the sitemap and answers noindex`);
+    }
+  }
+  const sampleNoindex = [...liveDetailPaths].filter((p) => !indexableDetails.has(p)).slice(0, 8);
+  for (const p of sampleNoindex) {
+    ok();
+    const file = htmlFor(p);
+    if (!file) {
+      fail('index-policy', `${p} is a live detail page with no built HTML`);
+      continue;
+    }
+    const html = fs.readFileSync(file, 'utf8');
+    const robots = robotsOf(html);
+    if (!/noindex/i.test(robots) || !/follow/i.test(robots)) {
+      fail('index-policy', `${p} has no Guide's take and must be noindex, follow`);
+    }
+    if (!html.includes(`rel="canonical"`) || !html.includes(`${SITE}${p}`)) {
+      fail('index-policy', `${p} lost its self-canonical`);
+    }
+  }
+  for (const p of liveTakes.slice(0, 8)) {
+    ok();
+    const file = htmlFor(p);
+    if (!file) {
+      fail('index-policy', `${p} has a Guide's take and no built HTML`);
+      continue;
+    }
+    const html = fs.readFileSync(file, 'utf8');
+    if (/noindex/i.test(robotsOf(html))) {
+      fail('index-policy', `${p} has a Guide's take and must stay indexable`);
+    }
+  }
+} else {
+  console.log('  (no .next build present — skipping the sitemap and robots scan)');
+}
+
 // ── report ──────────────────────────────────────────────────────────────────
 const nf = new Intl.NumberFormat('en-US');
 console.log(
   `verify:seo — ${answers.length} answers, ${nf.format(hotels.length)} hotel URLs, ` +
   `${nf.format(journeyPages)} journey pages from ${nf.format(journeyDepartures)} departures, ` +
   `${nf.format(villaRows.length)} villas in ${villaDestinations.size} destinations, ` +
+  `${liveTakes.length} live Guide's take pages, sitemap target ${expectedSitemapCount}, ` +
   `${Object.keys(collections).length} collections, ${checks} checks run`,
 );
 if (notes.length) {

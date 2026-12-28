@@ -20,6 +20,7 @@ import { isNotAPlace } from "@/lib/atlas/country-overrides.js";
 import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { travelerOffers } from "@/lib/virtuoso/traveler-offers.mjs";
+import { isIndexableDetail } from "@/lib/seo/index-policy";
 
 // The same overlays the API and the map apply, through the same function, for
 // the same reason: a property's programme and its country are each decided in
@@ -130,18 +131,21 @@ export function getDestination(destination) {
  * attract. See "The ISR writes were paying for nothing" in STATE.md.
  *
  * Built here with `dynamicParams = false` on the page, a property is a static
- * asset on the CDN. It also closes a gap: the set of pages that exist is now
- * derived from `allHotels()`, the same call `hotelSitemapEntries()` makes, so
- * the sitemap cannot advertise a URL the build did not produce.
+ * asset on the CDN. Every property still gets a page. The sitemap lists only
+ * the ones `isIndexableDetail()` admits, so a submitted URL is always a page
+ * the build produced, and a noindexed page is never submitted.
  */
 export function hotelDetailParams() {
   return allHotels().map((h) => ({ destination: h.destination, slug: h.slug }));
 }
 
 /**
- * The whole hotel tree for the sitemap — the root hub, every country, every
- * property. It owns the root deliberately: when app/sitemap.js also listed the
- * hubs, /villas and /journeys each shipped twice in one file.
+ * The hotel tree for the sitemap — the root hub, every country, and only the
+ * property pages that carry a Guide's take. Un-annotated pages are noindex,
+ * follow and stay reachable from the hubs; listing them would ask Google to
+ * index a page that answers "no". It owns the root deliberately: when
+ * app/sitemap.js also listed the hubs, /villas and /journeys each shipped
+ * twice in one file.
  */
 export function hotelSitemapEntries() {
   return [
@@ -150,7 +154,9 @@ export function hotelSitemapEntries() {
       url: `${SITE_URL}/hotels/${d.destination}`,
       priority: 0.6,
     })),
-    ...allHotels().map((h) => ({ url: `${SITE_URL}${h.path}`, priority: 0.5 })),
+    ...allHotels()
+      .filter((h) => isIndexableDetail(h.path))
+      .map((h) => ({ url: `${SITE_URL}${h.path}`, priority: 0.5 })),
   ];
 }
 

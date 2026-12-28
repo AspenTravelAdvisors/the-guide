@@ -35,6 +35,7 @@ import { SITE_OG_IMAGE } from "@/lib/seo/site";
 import SiteFooter from "@/components/SiteFooter";
 import GuideTake from "@/components/GuideTake";
 import { operatorPathFor } from "@/lib/seo/suppliers";
+import { detailRobots } from "@/lib/seo/index-policy";
 
 /*
  * Static, not ISR. See "The ISR writes were paying for nothing" in STATE.md.
@@ -69,6 +70,11 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: { canonical: `${SITE_URL}${j.path}` },
+    // Un-annotated supplier pages stay live and followable, and ask not to be
+    // indexed. A ship- or cruise-line "Been here" badge is not a page-level
+    // note. The self-canonical stays, matching the villa detail pages.
+    // See lib/seo/index-policy.js.
+    robots: detailRobots(j.path),
     openGraph: {
       title: j.title,
       description: (j.description || "").slice(0, 240),

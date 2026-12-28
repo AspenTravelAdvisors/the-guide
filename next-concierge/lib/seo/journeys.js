@@ -34,6 +34,7 @@ import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { isTravelerOffer, travelerOfferText } from "@/lib/virtuoso/traveler-offers.mjs";
 import { groupItineraries } from "@/lib/seo/journey-key.mjs";
+import { isIndexableDetail } from "@/lib/seo/index-policy";
 
 import { adaptCruise } from "@/lib/atlas/adapters/cruise";
 import { adaptWorldCruise } from "@/lib/atlas/adapters/worldcruise";
@@ -318,8 +319,8 @@ export function journeyCollections() {
  * meant to do: 3,662 sailings collapse to 902 pages, so the tree is small
  * enough to build whole, and a page rendered from a committed feed cannot say
  * anything different on the hundredth request than it did on the first. Same
- * argument as `hotelDetailParams`, and the same source as
- * `journeySitemapEntries()` so the two cannot disagree.
+ * argument as `hotelDetailParams`. Every itinerary still gets a page; the
+ * sitemap lists only the ones `isIndexableDetail()` admits.
  */
 export function journeyDetailParams() {
   return JOURNEY_COLLECTIONS.flatMap((type) =>
@@ -335,7 +336,9 @@ export function journeySitemapEntries() {
       priority: 0.7,
     })),
     ...JOURNEY_COLLECTIONS.flatMap((type) =>
-      journeysIn(type).map((j) => ({ url: `${SITE_URL}${j.path}`, priority: 0.5 })),
+      journeysIn(type)
+        .filter((j) => isIndexableDetail(j.path))
+        .map((j) => ({ url: `${SITE_URL}${j.path}`, priority: 0.5 })),
     ),
   ];
 }
