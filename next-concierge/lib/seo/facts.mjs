@@ -259,6 +259,30 @@ export function makeFacts(hotels, collections = {}, journeys = [], villas = [], 
   const journeyRows = Array.isArray(journeys) ? journeys : [];
   const villaRows = Array.isArray(villas) ? villas : [];
 
+  /*
+   * Which itinerary pages exist tonight.
+   *
+   * Copy links to single itineraries — "{{page:/journeys/train/…|Andean
+   * Explorer}}" — and the feed retires them on its own schedule: a seasonal
+   * departure expires, an operator renames a voyage, a record drops out for a
+   * night and comes back. The page goes with it (dynamicParams is false), so a
+   * link written in good faith becomes a 404 the morning the feed changes.
+   *
+   * `livePath` answers with the path when the page is built and null when it is
+   * not, and the renderers use it to leave the words standing without the link.
+   * verify:seo still names every such link, so the copy gets fixed; this only
+   * decides what a traveller meets in the meantime. Paths that are not single
+   * itinerary pages pass straight through, and so does everything when no
+   * journey rows were supplied, rather than unlinking a whole site.
+   */
+  const JOURNEY_PAGE = /^\/journeys\/([^/?#]+)\/([^/?#]+)$/;
+  const journeyPages = new Set(journeyRows.map((j) => `${j.c}/${j.s}`));
+  function livePath(href) {
+    const m = JOURNEY_PAGE.exec(String(href ?? ""));
+    if (!m || !journeyPages.size || m[2] === "operators") return href;
+    return journeyPages.has(`${m[1]}/${m[2]}`) ? href : null;
+  }
+
   function select(spec, { limit = 0, sort = "name" } = {}) {
     const match = parseSpec(spec);
     const out = rows.filter(match);
@@ -382,7 +406,7 @@ export function makeFacts(hotels, collections = {}, journeys = [], villas = [], 
       if (kind === "hotel" || kind === "page" || kind === "villa") {
         const t = parseLinkToken(kind, arg);
         const href =
-          kind === "page" ? t.path : kind === "villa" ? villaHref(villaNamed(t)) : hotelNamed(t).path || null;
+          kind === "page" ? livePath(t.path) : kind === "villa" ? villaHref(villaNamed(t)) : hotelNamed(t).path || null;
         return linked && href ? linkMark(href, t.label) : t.label;
       }
       if (kind === "hotels") return nf.format(count(arg));
@@ -419,7 +443,7 @@ export function makeFacts(hotels, collections = {}, journeys = [], villas = [], 
   }
 
   return {
-    count, select, resolve, resolveDeep, hotelNamed, villaNamed,
+    count, select, resolve, resolveDeep, hotelNamed, villaNamed, livePath,
     countJourneys, countDepartures, selectJourneys, countVillas, villaFrom,
     total: rows.length,
     totalJourneys: journeyRows.length,

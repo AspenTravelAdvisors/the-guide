@@ -23,7 +23,7 @@ import {
   breadcrumbJsonLd,
   evidenceJsonLd,
 } from "@/lib/seo/answer-schema";
-import { answerBody, answerEvidence, resolvedAnswer } from "@/lib/seo/answer-facts";
+import { answerBody, answerEvidence, facts, resolvedAnswer } from "@/lib/seo/answer-facts";
 import { jsonLd } from "@/lib/seo/json-ld";
 import { SITE_OG_IMAGE } from "@/lib/seo/site";
 import SiteFooter from "@/components/SiteFooter";
@@ -237,7 +237,9 @@ export default async function AnswerPage({ params }) {
       <aside className="answers-related">
         <h2>Go deeper</h2>
         <ul>
-          {a.related.map((r, i) => (
+          {/* A retired itinerary drops out of the list rather than 404ing;
+              see livePath in lib/seo/facts.mjs. */}
+          {a.related.filter((r) => facts.livePath(r.href)).map((r, i) => (
             <li key={i}>
               <Link href={r.href}>{r.label}</Link>
             </li>

@@ -194,9 +194,32 @@ jobs:
       # against the new data and refuses a run that would publish an empty
       # claim. It belongs here rather than only in `npm run verify`, because
       # this is the only path that changes the data with nobody watching.
+      #
+      # With one exception, which --nightly grants: copy that links to a single
+      # itinerary the feed has just retired. A seasonal Andean Explorer
+      # departure expiring on 25 Dec blocked every feed's refresh for days, and
+      # that is the feed moving under the copy, not the copy lying. The site
+      # already shows those links as plain words, so here they become a warning
+      # with the list in the run summary, and the data is committed. CI on the
+      # next pull request still fails them, so the copy gets fixed.
       - name: Verify the answer copy still says something true
         working-directory: next-concierge
-        run: npm run verify:seo
+        run: |
+          # The default shell here is `bash -e` without pipefail, and tee would
+          # otherwise turn a real failure into a pass.
+          set -o pipefail
+          npm run -s verify:seo -- --nightly | tee seo.log
+          if grep -q '^  ! ' seo.log; then
+            echo "::warning title=Answer copy links to a retired itinerary::verify:seo found links to itinerary pages the feed no longer builds. See this run's summary, then repoint them in data/answers."
+            {
+              echo "### Answer links to retired itineraries"
+              echo
+              echo '```'
+              grep '^  ! ' seo.log
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          rm -f seo.log
 
       # A stop the audit thinks is in the wrong place — the feed geocoding
       # "La Palma" to a village near Cartagena instead of the Canary island, a

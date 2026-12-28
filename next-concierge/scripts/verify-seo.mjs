@@ -20,6 +20,16 @@
  * everyone who already had the link, and the sitemap now carries 2,240 of them.
  *
  *   node scripts/verify-seo.mjs
+ *   node scripts/verify-seo.mjs --nightly   retired-itinerary links warn instead of fail
+ *
+ * --nightly is for the unattended sync, and relaxes exactly one finding: a link
+ * to a single itinerary page the feed no longer builds. Those are the feed
+ * moving under the copy (a seasonal departure expiring, a voyage renamed), not a
+ * mistake in it, and the site already renders them as plain words (livePath in
+ * lib/seo/facts.mjs). Failing on them threw away every other feed's refresh
+ * until someone edited the copy, on about half the nights of December 2026.
+ * Without the flag, as in `npm run verify` and pull-request CI, they still fail,
+ * so the next change to the repository has to fix them.
  */
 
 import fs from 'node:fs';
@@ -39,6 +49,12 @@ const failures = [];
 const fail = (what, detail) => failures.push(`${what}: ${detail}`);
 const notes = [];
 const note = (what, detail) => notes.push(`${what}: ${detail}`);
+const NIGHTLY = process.argv.includes('--nightly');
+const warnings = [];
+const RETIRED_ITINERARY = 'an itinerary page the feed does not build';
+/** A broken link, or under --nightly one the feed retired, which only warns. */
+const linkProblem = (what, detail, why) =>
+  (NIGHTLY && why === RETIRED_ITINERARY ? warnings : failures).push(`${what}: ${detail}`);
 let checks = 0;
 const ok = () => { checks += 1; };
 
@@ -436,7 +452,7 @@ function relatedLinkProblem(href) {
     return answerSlugs.has(m[1]) ? null : 'an answer that does not exist';
   }
   if ((m = /^\/journeys\/([^/]+)\/([^/]+)$/.exec(pathname))) {
-    return journeySlugs.get(m[1])?.has(m[2]) ? null : 'an itinerary page the feed does not build';
+    return journeySlugs.get(m[1])?.has(m[2]) ? null : RETIRED_ITINERARY;
   }
   if ((m = /^\/hotels\/([^/]+)\/([^/]+)$/.exec(pathname))) {
     return seen.has(`${m[1]}/${m[2]}`) ? null : 'a hotel page that does not exist';
@@ -466,7 +482,7 @@ for (const a of answers) {
   for (const r of a.related || []) {
     ok();
     const why = relatedLinkProblem(r.href || '');
-    if (why) fail(a.slug, `related link ${r.href} points at ${why}`);
+    if (why) linkProblem(a.slug, `related link ${r.href} points at ${why}`, why);
   }
 }
 
@@ -488,7 +504,7 @@ for (const a of answers) {
       return m && !known.has(m[1]);
     });
     const why = hub ? hub[2] : relatedLinkProblem(t.path);
-    if (why) fail(a.slug, `{{page:${arg}}} points at ${why}`);
+    if (why) linkProblem(a.slug, `{{page:${arg}}} points at ${why}`, why);
   }
 }
 
@@ -604,6 +620,11 @@ console.log(
 if (notes.length) {
   console.log(`\n${notes.length} note${notes.length === 1 ? '' : 's'}:`);
   for (const n of notes) console.log(`  · ${n}`);
+}
+if (warnings.length) {
+  // The "  ! " prefix is what the nightly workflow looks for.
+  console.log(`\n${warnings.length} link${warnings.length === 1 ? '' : 's'} to a retired itinerary (warning only, --nightly):`);
+  for (const w of warnings) console.log(`  ! ${w}`);
 }
 if (failures.length) {
   console.error(`\n${failures.length} failure${failures.length === 1 ? '' : 's'}:`);
