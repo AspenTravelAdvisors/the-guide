@@ -4835,40 +4835,6 @@
     ]
    }
   ],
-  "18092022": [
-   {
-    "n": "Nairobi",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.2833,
-     36.8167
-    ]
-   },
-   {
-    "n": "Masai Mara National Reserve",
-    "r": "EASTAFRICA",
-    "ll": [
-     -1.4999,
-     35.1527
-    ]
-   },
-   {
-    "n": "Serengeti",
-    "r": "EASTAFRICA",
-    "ll": [
-     -2.3308,
-     34.8333
-    ]
-   },
-   {
-    "n": "Ngorongoro",
-    "r": "EASTAFRICA",
-    "ll": [
-     -3.15,
-     35.475
-    ]
-   }
-  ],
   "18099832": [
    {
     "n": "Bangkok Noi",
@@ -7570,64 +7536,6 @@
     "ll": [
      -26.1986,
      28.0429
-    ]
-   }
-  ],
-  "18361158": [
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
-    ]
-   },
-   {
-    "n": "Luxor",
-    "r": null,
-    "ll": [
-     25.6833,
-     32.7
-    ]
-   },
-   {
-    "n": "Valley of the Kings",
-    "r": null,
-    "ll": [
-     25.75,
-     32.6
-    ]
-   },
-   {
-    "n": "Edfu",
-    "r": null,
-    "ll": [
-     24.9724,
-     32.8742
-    ]
-   },
-   {
-    "n": "Aswan",
-    "r": null,
-    "ll": [
-     24.0875,
-     32.8989
-    ]
-   },
-   {
-    "n": "Abu Simbel",
-    "r": null,
-    "ll": [
-     22.3667,
-     31.6167
-    ]
-   },
-   {
-    "n": "Cairo",
-    "r": null,
-    "ll": [
-     30.0444,
-     31.2357
     ]
    }
   ],
@@ -27272,7 +27180,19 @@
     "2027-09",
     "2027-10",
     "2027-11",
-    "2027-12"
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12"
    ],
    "onDemand": true,
    "win": "Valid for Departures Now Through: 31 Dec 2027",
@@ -28630,16 +28550,16 @@
    "route": "18368504"
   },
   {
-   "id": "18361158",
-   "n": "Egypt and the Nile",
+   "id": "16164986",
+   "n": "Elephant Healthcare, Private Luang Prabang Experience, Laos",
    "b": "ak",
    "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18361158/egyptandthenile",
-   "days": 10,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/15690947_2_0.webp",
-   "from": "Cairo, Egypt",
-   "to": "Cairo, Egypt",
-   "country": "Egypt",
+   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16164986/elephanthealthcareprivateluangprabangexperiencelaos",
+   "days": 4,
+   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/3014_2_0.webp",
+   "from": "Luang Prabang, Laos",
+   "to": "Luang Prabang, Laos",
+   "country": "Laos",
    "world": false,
    "mks": [
     "2026-12",
@@ -28655,68 +28575,18 @@
     "2027-10",
     "2027-11",
     "2027-12",
-    "2028-01"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures Now Through: 06 Jan 2028",
-   "description": "The mysteries of Egypt have captivated travellers for centuries. Now it’s your turn to explore the Land of the Pharaohs with an expert A&K Egyptologist at your side as you discover its quintessential archaeological treasures and cruise for four nights along the Nile aboard Sun Boat IV, an A&K Sanctuary.",
-   "included": [
-    "Travelling Bell Boy® Luggage Handling",
-    "English-Speaking Resident Tour Director and Local Guides (noted departures feature Spanish-Speaking guides)",
-    "Airport Meet and Greet with Private Transfers",
-    "Traveller’s Valet® Laundry Service",
-    "Internet Access",
-    "Entrance Fees, Taxes and All Gratuities Except Resident Tour Director",
-    "24/7 A&K On-Call Support",
-    "Internal Air Included (Economy Class, AU$1,225 value) Cairo/Luxor; Aswan/Abu Simbel/Aswan/Cairo"
-   ],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Cairo"
-    },
-    {
-     "d": 4,
-     "n": "Luxor"
-    },
-    {
-     "d": 5,
-     "n": "Valley of the Kings"
-    },
-    {
-     "d": 6,
-     "n": "Edfu"
-    },
-    {
-     "d": 7,
-     "n": "Aswan"
-    },
-    {
-     "d": 8,
-     "n": "Abu Simbel"
-    },
-    {
-     "d": 1,
-     "n": "Cairo"
-    }
-   ],
-   "route": "18361158"
-  },
-  {
-   "id": "16164986",
-   "n": "Elephant Healthcare, Private Luang Prabang Experience, Laos",
-   "b": "ak",
-   "g": [],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/16164986/elephanthealthcareprivateluangprabangexperiencelaos",
-   "days": 4,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/3014_2_0.webp",
-   "from": "Luang Prabang, Laos",
-   "to": "Luang Prabang, Laos",
-   "country": "Laos",
-   "world": false,
-   "mks": [
-    "2026-12"
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12"
    ],
    "onDemand": true,
    "win": "Valid for Travel Now Through: 31 Dec 2026",
@@ -30051,7 +29921,31 @@
    "country": "Laos",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12"
    ],
    "onDemand": true,
    "win": "Valid for Travel Now Through: 31 Dec 2026",
@@ -30083,7 +29977,31 @@
    "country": "Thailand",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12"
    ],
    "onDemand": true,
    "win": "Valid for Travel Now Through: 31 Dec 2026",
@@ -38022,7 +37940,31 @@
    "country": "Thailand",
    "world": false,
    "mks": [
-    "2026-12"
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-05",
+    "2028-06",
+    "2028-07",
+    "2028-08",
+    "2028-09",
+    "2028-10",
+    "2028-11",
+    "2028-12"
    ],
    "onDemand": true,
    "win": "Valid for Travel Now Through: 31 Dec 2026",
@@ -44156,57 +44098,6 @@
     }
    ],
    "route": "18479807"
-  },
-  {
-   "id": "18092022",
-   "n": "The Great Migration - An Ultimate Safari",
-   "b": "africantravel",
-   "g": [
-    "EASTAFRICA"
-   ],
-   "u": "https://www.virtuoso.com/advisor/brianharris/tours/18092022/thegreatmigrationanultimatesafari",
-   "days": 11,
-   "img": "https://media.virtuoso.com/m/Images/Brochures/h400/2631_2_17.webp",
-   "from": "Nairobi, Kenya",
-   "to": "Ngorongoro, Tanzania",
-   "country": "Kenya",
-   "world": false,
-   "mks": [
-    "2027-02",
-    "2027-03",
-    "2027-04",
-    "2027-05",
-    "2027-06",
-    "2027-07",
-    "2027-08",
-    "2027-09",
-    "2027-10",
-    "2027-11"
-   ],
-   "onDemand": true,
-   "win": "Valid for Departures: 09 Jan 2027 - 19 Nov 2027",
-   "description": "African Travel, Inc. is proud to be a preferred partner of Virtuoso. For 50 years, we have been creating extraordinary, handcrafted luxury safari experiences, ensuring immersive and authentic wildlife and cultural encounters across the continent. Our specialty is crafting tailor-made safaris, complemented by exclusive small-group journeys. Whether you prefer a personalized journey or the camaraderie of a small group, African Travel brings the magic of Africa to life in a way that’s uniquely yours. Access Advisor Resources: https://linktr.ee/africantravelvirtuoso",
-   "included": [],
-   "promotions": [],
-   "itin": [
-    {
-     "d": 1,
-     "n": "Nairobi"
-    },
-    {
-     "d": 4,
-     "n": "Masai Mara National Reserve"
-    },
-    {
-     "d": 7,
-     "n": "Serengeti"
-    },
-    {
-     "d": 10,
-     "n": "Ngorongoro"
-    }
-   ],
-   "route": "18092022"
   },
   {
    "id": "18649295",
