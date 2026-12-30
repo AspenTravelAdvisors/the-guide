@@ -15,3 +15,26 @@ Treat this as a point to remember, not a line to repeat:
 - **Claim only what's real:** vetted inventory, Virtuoso amenities, "Been here" visits, a human who books. Don't claim live pricing or availability unless the feature exists.
 - **The quiet contrast is with general chatbots.** They don't know the amenities, haven't been there, and can't book with perks. Imply that; don't name or knock them in traveler-facing copy.
 - **Tagline seeds** (rotate, use sparingly, never stack): "The AI luxury advisors use. Now it's yours." · "Ask what the insiders ask. Book with the people who've been there." · "Advisor-grade intelligence, open to every traveler."
+
+## Editorial philosophy: luxury beyond the lens
+
+The greatest luxury is not being seen somewhere extraordinary. It is experiencing somewhere extraordinary. This decides *what* we write about; the positioning above decides the posture we write it from.
+
+- **Champion** discovery, authenticity, exceptional hospitality, expert knowledge, meaningful access and appreciation of nature and culture. **Rather than** trending destinations, manufactured exclusivity, recognizable labels, popularity rankings and social validation.
+- **Voice:** Peterman's curiosity, Forbes Five-Star polish, an explorer's eye, an experienced advisor's honest judgment. A well-traveled friend who knows something you have yet to discover. Never elitist, never preachy, never impressed by price alone. We are not anti-luxury, anti-celebrity or anti-Instagram.
+- **Lead with** a fascinating fact, story or experience. Say why a place is remarkable, not who visits it. Put overlooked places beside the established favorites. VIP benefits are a practical advantage, not a symbol of status.
+- **Social:** show the destination more than the traveler.
+
+| Collection | Not | Instead |
+|---|---|---|
+| Hotels | Stay where the celebrities stay. | Stay somewhere that makes you forget what time it is. |
+| Expedition cruises | The most exclusive cruise money can buy. | Wake up somewhere few people will ever see. |
+| Safari | The world's most luxurious safari lodge. | Spend a morning watching a herd of elephants decide where your day will take you. |
+| Rail | The ultimate Instagram-worthy train journey. | Rediscover the pleasure of taking the long way. |
+| Hotel yachts | Live like a billionaire. | Discover places that larger ships must sail past. |
+
+**Before publishing, ask:** Would this still be remarkable if nobody could post about it? Does it teach the reader something? Does it inspire real curiosity? Does it add anything the hotel's or cruise line's own advertisement doesn't? Would we recommend it to someone we care about?
+
+**Guiding principles, by brand:** The Guide: "Follow your curiosity, not the crowd." Aspen Travel Advisors: "Travel exceptionally, not conspicuously." Luxury Expedition Advisors: "Collect experiences, not evidence of experiences." Sign-off: "Travel for yourself." Use them like the tagline seeds: sparingly, never stacked. On The Guide, booking is still always with Aspen Travel Advisors.
+
+The belief is stated outright once on the site, at the foot of the homepage. Elsewhere let it choose the details, not become the copy.

@@ -8338,6 +8338,22 @@ html.flyover-on body {
   color: var(--muted);
   font-size: 13.5px;
 }
+.home-creed {
+  padding: clamp(40px, 7vw, 76px) 0;
+  text-align: center;
+}
+.home-creed h2 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 4.2vw, 40px);
+  font-weight: 600;
+  margin: 0;
+}
+.home-creed p {
+  color: var(--sub);
+  max-width: 54ch;
+  font-size: 15.5px;
+  margin: 12px auto 0;
+}
 .home-back {
   position: fixed;
   right: calc(env(safe-area-inset-right, 0px) + 16px);

@@ -179,7 +179,7 @@ export const journeyAnswers = [
       },
       {
         q: "Are the Japanese luxury trains bookable?",
-        a: "Seven Stars in Kyushu and Train Suite Shiki-shima sell by lottery/ballot months ahead with tiny capacity. They're bucket-list-lightning; we build the Japan trip around the ballot and hold superb rail-adjacent alternatives for when the ballot says no.",
+        a: "Seven Stars in Kyushu and Train Suite Shiki-shima sell by lottery/ballot months ahead with tiny capacity. A place is partly luck, so we build the Japan trip around the ballot and hold superb rail-adjacent alternatives for when the ballot says no.",
       },
       {
         q: "Train + expedition in one trip?",

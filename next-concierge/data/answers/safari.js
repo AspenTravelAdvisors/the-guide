@@ -121,7 +121,7 @@ export const safariAnswers = [
             ["You want water: mokoro, boats, flooded plains", "Botswana", "—", "The Okavango Delta is the only one of the three with water-based game viewing"],
             ["Leopard is the animal you most want to see", "South Africa (Sabi Sand)", "Botswana", "Habituated leopards and off-road tracking in the private reserves"],
             ["Best value for a luxury standard", "Kenya", "South Africa", "Comparable camps cost less than Botswana's concessions; green season cuts rates further"],
-            ["Price is no object and this is a milestone", "Botswana", "Kenya", "Low-density concessions and the most exclusive camps in Africa"],
+            ["Price is no object and this is a milestone", "Botswana", "Kenya", "Low-density concessions: small camps, few vehicles, and long stretches with nobody else in view"],
             ["Safari plus a city, wine country or a coastline", "South Africa", "Kenya with Lamu or Zanzibar", "Cape Town and the winelands are a short flight from the reserves"],
             ["A sceptical partner who needs convincing", "South Africa", "Kenya", "Easy logistics, no malaria in some reserves, and Cape Town at the end"],
           ],

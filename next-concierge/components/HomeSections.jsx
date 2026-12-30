@@ -191,6 +191,16 @@ export default async function HomeSections() {
         </p>
       </section>
 
+      {/* The one place the site says what it believes. Said once, here at the
+          end; everywhere else it shapes the writing instead (CLAUDE.md). */}
+      <section className="home-creed">
+        <h2>Travel for yourself</h2>
+        <p>
+          The finest hotels are more than beautiful rooms, and the best of a journey rarely fits in a photograph. Go
+          because there is something remarkable to discover, not because everyone is going.
+        </p>
+      </section>
+
       <SiteFooter />
       <HomeBackToGuide />
       <HomeMoreBelow />

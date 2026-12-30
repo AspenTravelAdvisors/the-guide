@@ -112,7 +112,7 @@ const COLLECTIONS = {
     noun: "voyage",
     nounPlural: "voyages",
     blurb:
-      "The hotel brands at sea — Ritz-Carlton, Four Seasons, Orient Express — itinerary by itinerary.",
+      "The hotel brands at sea — Ritz-Carlton, Four Seasons, Orient Express — small enough for harbors larger ships sail past.",
     adapt: () => adaptYacht(yachtRaw),
     extras: () => tripExtras(yachtRaw),
   },
@@ -121,7 +121,7 @@ const COLLECTIONS = {
     noun: "journey",
     nounPlural: "journeys",
     blurb:
-      "Named trains and rail-centred itineraries, with what each fare includes.",
+      "Named trains and rail-centred itineraries for anyone who would rather take the long way, with what each fare includes.",
     adapt: () => adaptTrain(trainRaw),
     extras: () => tripExtras(trainRaw),
   },

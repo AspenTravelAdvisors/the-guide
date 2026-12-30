@@ -526,7 +526,7 @@ export const expeditionAnswers = [
       {
         h2: "The North Pole, since you'll ask",
         paras: [
-          "The geographic North Pole is its own product: Le Commandant Charcot sails there from Longyearbyen in high summer — roughly two weeks, priced like a world cruise, and the only luxury-ship route to 90°N. It's a bucket-list flex more than a wildlife trip; Svalbard out-delivers it on animals at a third of the fare.",
+          "The geographic North Pole is its own product: Le Commandant Charcot sails there from Longyearbyen in high summer — roughly two weeks, priced like a world cruise, and the only luxury-ship route to 90°N. Go for the ice and the strangeness of standing there, not for the wildlife; Svalbard out-delivers it on animals at a third of the fare.",
         ],
       },
     ],

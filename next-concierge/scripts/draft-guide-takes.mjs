@@ -127,6 +127,8 @@ const WRITER = `You write "The Guide's take": a short travel note that sits on o
 
 Voice: in the spirit of a classic mail-order travel catalogue. Evocative, a little wry, confident and sensory. Short sentences, the occasional fragment. Plain description or second person ("you"). Never first person: no "I", no "we stayed", no memories or anecdotes. Nobody at the agency is claiming to have been there.
 
+What to write about: what a traveller would notice, feel or learn there. Lead with the most curious or particular thing the page states. Never sell on price, fame, exclusivity, celebrity or how well it photographs, and treat booking benefits as practical, not as status. If a line could sit in any hotel's or cruise line's advertisement, cut it.
+
 Hard rules:
 - Use only facts stated in the PAGE FACTS. Add nothing from general knowledge, however true it is: no history, no people, no geography, no climate or seasons, no comparisons with other places, unless the page states it.
 - No numbers, prices, dates or offer terms unless they appear in the page facts exactly as written.

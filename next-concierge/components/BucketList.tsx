@@ -235,7 +235,7 @@ function EmptyList() {
       <header className="bl-head">
         <h1>Your bucket list</h1>
         <p className="bl-lede">
-          Nothing kept yet. Anywhere you see <span className="bl-glyph-inline">♡</span> — on a
+          Nothing kept yet. Follow your curiosity, not the crowd. Anywhere you see <span className="bl-glyph-inline">♡</span> — on a
           card, a map pin or a property&rsquo;s file — keeps it here, across visits, until you
           hand the whole list to an advisor to price.
         </p>
