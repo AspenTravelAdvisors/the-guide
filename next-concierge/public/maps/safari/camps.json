@@ -6,7 +6,7 @@
   "lodgesInCategory": 67,
   "lodgesInSafariCountries": 65,
   "journeysWithCamps": 240,
-  "journeysTotal": 483,
+  "journeysTotal": 484,
   "campsMatched": 41
  },
  "radiusKm": 25,
@@ -29,7 +29,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01181": {
    "n": "Lion Sands Game Reserve",
@@ -265,7 +265,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00971": {
    "n": "Inkaterra Machu Picchu Pueblo Hotel",

@@ -5,9 +5,9 @@
   "atlas": "yacht",
   "radiusKm": 40,
   "clusterKm": 15,
-  "journeysTotal": 582,
-  "journeysWithStays": 581,
-  "journeysWithHouse": 581,
+  "journeysTotal": 581,
+  "journeysWithStays": 580,
+  "journeysWithHouse": 580,
   "gateways": 56,
   "hotels": 184,
   "houses": [
@@ -20,44 +20,6 @@
  "radiusKm": 40,
  "clusterKm": 15,
  "HOTELS": {
-  "h_01912": {
-   "n": "The Brando",
-   "house": null,
-   "aff": null,
-   "city": "Arue",
-   "country": "French Polynesia",
-   "ll": [
-    -17.5332,
-    -149.512
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
-   "rooms": 36,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Early check-in"
-   ],
-   "promo": 1
-  },
-  "h_01811": {
-   "n": "Sofitel Kia Ora Moorea Beach Resort",
-   "house": "Accor",
-   "aff": null,
-   "city": "Moorea",
-   "country": "French Polynesia",
-   "ll": [
-    -17.4831,
-    -149.798
-   ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
-   "rooms": 113,
-   "perks": [
-    "Daily breakfast",
-    "$100 credit",
-    "Room upgrade"
-   ],
-   "promo": 1
-  },
   "h_00024": {
    "n": "Acqualina Resort & Residences on the Beach",
    "house": null,
@@ -661,6 +623,44 @@
     "Room upgrade"
    ],
    "promo": 0
+  },
+  "h_01912": {
+   "n": "The Brando",
+   "house": null,
+   "aff": null,
+   "city": "Arue",
+   "country": "French Polynesia",
+   "ll": [
+    -17.5332,
+    -149.512
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/14408912_2_43.webp",
+   "rooms": 36,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Early check-in"
+   ],
+   "promo": 1
+  },
+  "h_01811": {
+   "n": "Sofitel Kia Ora Moorea Beach Resort",
+   "house": "Accor",
+   "aff": null,
+   "city": "Moorea",
+   "country": "French Polynesia",
+   "ll": [
+    -17.4831,
+    -149.798
+   ],
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/16395455_2_7.webp",
+   "rooms": 113,
+   "perks": [
+    "Daily breakfast",
+    "$100 credit",
+    "Room upgrade"
+   ],
+   "promo": 1
   },
   "h_00311": {
    "n": "Cap Maison Resort & Spa",
@@ -2570,7 +2570,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01012": {
    "n": "Italian Style Villas",
@@ -3134,7 +3134,7 @@
     19.9243
    ],
    "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15774447_2_0.webp",
-   "rooms": 113,
+   "rooms": 182,
    "perks": [
     "Daily breakfast",
     "$100 credit",
@@ -3505,23 +3505,6 @@
   }
  },
  "GATES": {
-  "Papeete, French Polynesia": {
-   "n": "Papeete, French Polynesia",
-   "ll": [
-    -17.5333,
-    -149.567
-   ],
-   "h": [
-    [
-     "h_01912",
-     5.8
-    ],
-    [
-     "h_01811",
-     25.1
-    ]
-   ]
-  },
   "Miami, FL, United States": {
    "n": "Miami, FL, United States",
    "ll": [
@@ -3701,6 +3684,23 @@
     [
      "h_00695",
      28
+    ]
+   ]
+  },
+  "Papeete, French Polynesia": {
+   "n": "Papeete, French Polynesia",
+   "ll": [
+    -17.5333,
+    -149.567
+   ],
+   "h": [
+    [
+     "h_01912",
+     5.8
+    ],
+    [
+     "h_01811",
+     25.1
     ]
    ]
   },
@@ -4939,11 +4939,6 @@
    "house": "Ritz-Carlton"
   },
   "18150738": {
-   "pre": "Papeete, French Polynesia",
-   "post": "Papeete, French Polynesia",
-   "house": "Ritz-Carlton"
-  },
-  "18150943": {
    "pre": "Papeete, French Polynesia",
    "post": "Papeete, French Polynesia",
    "house": "Ritz-Carlton"

@@ -825,7 +825,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 1
+   "promo": 0
   },
   "h_v18385734": {
    "n": "Mandarin Oriental, Vienna",
@@ -2307,7 +2307,7 @@
     "$100 credit",
     "Room upgrade"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_01012": {
    "n": "Italian Style Villas",
@@ -4605,7 +4605,7 @@
     "Daily breakfast",
     "Early check-in"
    ],
-   "promo": 0
+   "promo": 1
   },
   "h_00537": {
    "n": "Elewana the Manor at Ngorongoro",
@@ -4978,7 +4978,7 @@
     22.8987,
     -109.87
    ],
-   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15236349_2_0.webp",
+   "thumb": "https://media.virtuoso.com/m/Images/Brochures/h400/15236349_2_5.webp",
    "rooms": 157,
    "perks": [
     "Daily breakfast",
