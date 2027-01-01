@@ -11,6 +11,7 @@ import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { jsonLd } from "@/lib/seo/json-ld";
 import SiteFooter from "@/components/SiteFooter";
+import GuideTake from "@/components/GuideTake";
 import VisitedBadge from "@/components/VisitedBadge";
 import { hotelVisits } from "@/lib/visited";
 
@@ -116,6 +117,8 @@ export default async function DestinationPage({ params }) {
           {withOffers > 0 ? `, and ${withOffers} have a current supplier offer` : ""}.
         </p>
       </header>
+
+      <GuideTake path={`/hotels/${d.destination}`} />
 
       {cities.map(([city, list]) => (
         <section key={city} className="answers-group">

@@ -1,4 +1,5 @@
-// The Guide's take — rendered on hotel and journey pages when a note exists.
+// The Guide's take — rendered on a hotel, journey, answer or hub page when a
+// note exists.
 // See lib/seo/guide-takes.js for where the notes come from and why.
 //
 // `data-guide-take` marks the block so scripts/draft-guide-takes.mjs can leave

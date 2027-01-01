@@ -1,9 +1,11 @@
-// "The Guide's take" — a short travel note per hotel and journey page.
+// "The Guide's take" — a short travel note on a hotel, journey, answer or hub
+// page.
 //
-// The notes are written by scripts/draft-guide-takes.mjs from the page's own
-// published text, fact-checked against that same text, and reviewed as a pull
-// request before they merge. This file only reads them. Keyed by page path
-// ("/hotels/<destination>/<slug>", "/journeys/<collection>/<slug>"). A listing
+// The notes are written from the page's own facts, by hand or by
+// scripts/draft-guide-takes.mjs (hotel and journey pages), and reviewed as a
+// pull request before they merge. This file only reads them. Keyed by page path
+// ("/hotels/<destination>/<slug>", "/journeys/<collection>/<slug>",
+// "/answers/<slug>", or a hub such as "/villas" or "/hotels/italy"). A listing
 // that is renamed or retired leaves its note on the old path until the note
 // is moved or deleted; scripts/verify-seo.mjs fails when a key no longer
 // resolves to a live page.
@@ -19,4 +21,9 @@ import takes from "@/data/notes/guide-takes.json";
 export function guideTake(path) {
   const entry = takes[path];
   return entry && typeof entry.note === "string" && entry.note.trim() ? entry.note.trim() : null;
+}
+
+/** The day the note was written (YYYY-MM-DD), or null when there isn't one. */
+export function guideTakeWritten(path) {
+  return guideTake(path) ? takes[path].written || null : null;
 }

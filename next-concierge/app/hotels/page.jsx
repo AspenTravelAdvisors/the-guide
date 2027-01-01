@@ -11,6 +11,7 @@ import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { jsonLd } from "@/lib/seo/json-ld";
 import SiteFooter from "@/components/SiteFooter";
+import GuideTake from "@/components/GuideTake";
 import FindByName from "@/components/FindByName";
 
 export const metadata = {
@@ -62,6 +63,8 @@ export default function HotelsIndex() {
           ask about it, <Link href="/answers">the answers</Link>.
         </p>
       </header>
+
+      <GuideTake path="/hotels" />
 
       <FindByName
         kinds={["h"]}

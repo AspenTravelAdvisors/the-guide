@@ -11,6 +11,8 @@ import AtlasWorldCruise from "@/components/AtlasWorldCruise";
 import AtlasCruise from "@/components/AtlasCruise";
 import AtlasHotel from "@/components/AtlasHotel";
 import AtlasSafari from "@/components/AtlasSafari";
+import AtlasIntro from "@/components/AtlasIntro";
+import { atlasHubMetadata } from "@/lib/seo/atlas-hubs";
 
 /**
  * Collections migrated off their standalone iframe onto the shared browse
@@ -47,32 +49,21 @@ export function generateStaticParams() {
 }
 
 /*
- * The atlas shells are noindex, follow.
+ * The atlas hubs are indexable.
  *
- * Every one of them is a full-bleed map: a client component or an iframe whose
- * entire content arrives after JS runs. What a crawler is served is a title, a
- * header and an empty stage — a thin page, eight times over, sitting on top of
- * the hub tree at /hotels, /villas and /journeys that says the same things in
- * text a crawler can read. Indexing them competes with those hubs using the
- * weakest version of the same content.
- *
- * `follow` is the half that matters and is easy to get wrong: these pages are
- * still crawled and their links still carry, so nothing below them is orphaned
- * by this. And it is `robots` metadata rather than a robots.txt Disallow for
- * the same reason — a URL blocked from crawling can still be indexed from
- * inbound links, because the crawler never reads the noindex telling it not to.
+ * They were noindex, follow while each was a map and nothing else: a title, a
+ * header and an empty stage until the JavaScript ran. <AtlasIntro> is what
+ * changed that. The words, title, description and canonical for every
+ * collection live in lib/seo/atlas-hubs.js; a new collection needs an entry
+ * there before it belongs in the index.
  */
-const ATLAS_ROBOTS = { index: false, follow: true } as const;
-
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ type: string }>;
 }): Promise<Metadata> {
   const { type } = await params;
-  return isOfferingType(type)
-    ? { title: ATLASES[type].label, robots: ATLAS_ROBOTS }
-    : { robots: ATLAS_ROBOTS };
+  return atlasHubMetadata(type);
 }
 
 export default async function AtlasPage({
@@ -138,11 +129,18 @@ export default async function AtlasPage({
   if (hero) return <AtlasView label={ATLASES[type].label} src={src} hero />;
 
   if (native) {
-    return <AtlasFrame type={type}>{native()}</AtlasFrame>;
+    return (
+      <AtlasFrame type={type}>
+        {native()}
+        <AtlasIntro type={type} />
+      </AtlasFrame>
+    );
   }
 
   return (
     <AtlasFrame type={type}>
+      {/* No introduction here: this view is the ?legacy=1 fallback, where the
+          iframe fills the window and anything under it would squeeze the map. */}
       <AtlasView label={ATLASES[type].label} src={src} />
     </AtlasFrame>
   );

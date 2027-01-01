@@ -3946,6 +3946,29 @@ button.card-book {
   opacity: 0.45;
   cursor: default;
 }
+/* The written introduction under each collection's map (components/AtlasIntro). */
+.atlas-intro {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 96px;
+  color: var(--sub);
+  line-height: 1.65;
+}
+.atlas-intro h2 {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text);
+}
+.atlas-intro ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
 /* .afw-advisor removed with the duplicate "Talk to an advisor" button —
    the header CTA (.nav-cta) is the single route to a human. */
 @media (max-width: 720px) {
@@ -7581,7 +7604,9 @@ html.flyover-on body {
 /* The Guide's take — our travel note on a hotel or journey page, set apart
    from the supplier copy above it. See components/GuideTake. */
 .guide-take {
-  margin: 22px 0;
+  /* Block margins only: the page column centres its children with auto side
+     margins, and a shorthand here pulled the box out of line with the text. */
+  margin-block: 22px;
   padding: 16px 18px;
   border-left: 3px solid var(--gold);
   background: rgba(var(--gold-rgb), 0.07);

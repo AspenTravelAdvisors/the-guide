@@ -53,6 +53,13 @@ jobs:
         working-directory: next-concierge
         run: npm run build:collection-counts
 
+      # The villa hubs' sitemap dates and the redirects from retired villas both
+      # follow this feed. Without this, a villa that leaves the catalogue while
+      # a redirect still points at it fails verify:seo below.
+      - name: Rebuild the redirects and page dates
+        working-directory: next-concierge
+        run: npm run build:redirects && npm run build:page-dates
+
       - name: Verify the villa cards still say what the feed says
         working-directory: next-concierge
         run: npm run verify:villas
@@ -65,7 +72,7 @@ jobs:
 
       - name: Commit the refreshed data
         run: |
-          DATA="next-concierge/data/villas-of-distinction.json next-concierge/lib/atlas-counts.ts"
+          DATA="next-concierge/data/villas-of-distinction.json next-concierge/lib/atlas-counts.ts next-concierge/data/atlas/shared/redirects.json next-concierge/data/atlas/shared/page-dates.json"
 
           git config user.name  "villa-sync[bot]"
           git config user.email "villa-sync@users.noreply.github.com"
@@ -84,7 +91,9 @@ jobs:
           git commit -m "Refresh Villas of Distinction data" -m "Automated monthly sync from the VillaInfo search API." -m "$SUMMARY"
 
           # The nightly Virtuoso job also pushes to main; take its commit first if
-          # it landed while this one ran. The two touch different files.
+          # it landed while this one ran. Both can write redirects.json and
+          # page-dates.json. If they collide the rebase stops and this run fails;
+          # re-running it from the Actions tab settles it.
           for i in 1 2 3; do
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
             sleep $((i * 10))
