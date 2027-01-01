@@ -4185,5 +4185,2267 @@ export const generatedAnswers = [
         "label": "Wild Horse Nine filming locations"
       }
     ]
+  },
+  {
+    "slug": "aspen-private-home-or-hotel-ski-week",
+    "category": "Villas",
+    "question": "Private home or hotel for a ski week in Aspen?",
+    "title": "Aspen Ski Week: Private Home or Hotel? A Local's Guide by Neighborhood and Group",
+    "description": "Where Aspen's rental homes are, how each neighborhood gets you to the four mountains, what a hotel gives you that a house cannot, and how holiday-week minimums work. Written from Aspen, with a note on Vail, Beaver Creek and Telluride.",
+    "capsule": "Take a hotel for a couple, a first visit or a short stay: you get ski valet, a concierge and a walk to the gondola. Take a private home for a group of six or more, or a week or longer, where bedrooms, a kitchen and a living room matter more than service. In Aspen the neighborhood decides how easy the skiing is, more than the house does.",
+    "answer": [
+      "We live here, so this is the conversation we have most often in November. Aspen is four separate mountains: Aspen Mountain rises straight out of town, Aspen Highlands and Buttermilk are a short ride down the valley, and Snowmass, the largest, is about twenty minutes away with its own village. A free shuttle links all four. Hotels cluster at the foot of Aspen Mountain and at the base of Snowmass, so a hotel guest is rarely more than a short walk from a lift. {{hotel:The Little Nell}} sits at the gondola and is the only ski-in/ski-out hotel in Aspen itself; {{hotel:Hotel Jerome, Auberge Collection|Hotel Jerome}}, {{hotel:The St. Regis Aspen Resort|The St. Regis}}, {{hotel:W Aspen & The Sky Residences at W Aspen}} and {{hotel:MOLLIE Aspen|MOLLIE}} are within walking distace, and {{hotel:Viceroy Snowmass}} is on the slopes at Snowmass.",
+      "Homes are spread wider, and that is the trade. A house gives a group its own bedrooms, a kitchen for breakfast before ski school, a hot tub and a living room where three generations can be together without booking a table. What it takes away is the hotel around you: nobody carries your skis, dinner needs a reservation and a ride, and on a snowy morning the distance to the lift is your problem. For two to four people on a four-night trip a hotel is nearly always the better answer. For eight people over a week, a well-placed home usually is, and it is often the better value per bedroom as well. Our atlas lists {{hotels:region=Colorado&experience=Ski}} Colorado ski hotels; Aspen homes are not in the villa feed and are arranged directly."
+    ],
+    "sections": [
+      {
+        "h2": "Where the homes are, and what each means for skiing",
+        "table": {
+          "caption": "Aspen and Snowmass neighborhoods for a rental home, from a ski-week point of view.",
+          "columns": [
+            "Neighborhood",
+            "What it is",
+            "Getting to the lifts",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Aspen core",
+              "Condominiums, townhomes and a few houses within blocks of the gondola and the restaurants",
+              "Walk to Aspen Mountain; shuttle to the other three",
+              "Small groups who want town on foot and no car"
+            ],
+            [
+              "West End",
+              "Quiet, flat streets of Victorians and newer houses west of the core",
+              "A 10 to 20 minute walk or a short shuttle to the gondola",
+              "Families who want a real house and still want to walk to dinner"
+            ],
+            [
+              "Red Mountain",
+              "Large homes on the sunny hillside across the river, looking back at Aspen Mountain",
+              "Five to ten minutes by car; no walking to town",
+              "Groups who want the view, space and privacy, with a driver or a rental car"
+            ],
+            [
+              "Starwood and McLain Flats",
+              "Gated estates on acreage above the valley",
+              "About fifteen minutes by car to town or to Buttermilk",
+              "Privacy first; skiing is a drive every day"
+            ],
+            [
+              "Snowmass",
+              "The valley's real ski-in/ski-out homes and condominiums, on the mountain itself",
+              "Ski from the door on many properties",
+              "Families with children in ski school, and anyone who wants to ski more than dine out"
+            ]
+          ]
+        },
+        "paras": [
+          "The mistake we see most is choosing the house first and the location second. A beautiful home on Red Mountain is the right call for a group that wants long evenings in and has a car service on call. It is the wrong call for a family with small children who need to be at ski school by nine. That family belongs at Snowmass, where most of the beginner and intermediate terrain is and where a ski-in/ski-out home is a real thing and not a figure of speech.",
+          "Aspen Mountain has no beginner runs at all, which surprises first-time visitors who booked next to the gondola. Beginners ski Buttermilk or Snowmass, and strong skiers who want steeps head to Highlands. Where you stay should follow who is in the group and where they will actually ski."
+        ]
+      },
+      {
+        "h2": "Home vs. hotel by group and trip",
+        "table": {
+          "columns": [
+            "Your trip",
+            "Better choice",
+            "Why"
+          ],
+          "rows": [
+            [
+              "A couple, three or four nights",
+              "Hotel",
+              "Short stays rarely clear a home's minimum, and service matters more than space"
+            ],
+            [
+              "First visit to Aspen",
+              "Hotel in the core",
+              "You learn the town on foot and the concierge handles lessons, rentals and tables"
+            ],
+            [
+              "Family of four or five with young children",
+              "Snowmass hotel or slopeside condominium",
+              "Ski school, gentle terrain and the door-to-lift distance decide the week"
+            ],
+            [
+              "Two families or three generations, a week",
+              "Private home",
+              "Bedrooms, a kitchen and shared living space; often better value per bedroom than several suites"
+            ],
+            [
+              "A milestone birthday or a group of friends",
+              "Private home with a chef and driver arranged",
+              "The house is the venue; add the services a hotel would have supplied"
+            ],
+            [
+              "Christmas, New Year or Presidents week",
+              "Whichever you can still get",
+              "Both sell out early and both set minimum stays; see below"
+            ]
+          ]
+        },
+        "paras": [
+          "A home can be staffed to close most of the gap. A private chef for some evenings, a driver, daily housekeeping, grocery stocking before arrival and ski rental delivered and fitted in the living room are all normal requests here. Budget for them when you compare the house with hotel rooms, because the rental rate alone leaves them out."
+        ]
+      },
+      {
+        "h2": "Holiday weeks, altitude and getting here",
+        "paras": [
+          "Christmas and New Year are the hardest weeks of the year. Homes commonly ask for a minimum of seven to fourteen nights across the two holidays, hotels set their own minimums, and the best of both are held by returning guests. Presidents week in February and the main March school breaks come next, usually with minimums of five to seven nights. January after the first week, and early April, give you the same houses with far more flexibility.",
+          "Aspen sits at about 7,900 feet and Snowmass Village a little higher. Most people feel it on the first day: drink water, go easy on alcohol the first evening and do not plan your hardest ski day first. Aspen's airport, ASE, is ten minutes from town, which is a luxury few ski towns have, but it closes to weather more often than a large airport does. Build in a backup: Eagle is about ninety minutes away by road and Denver about four hours in good conditions.",
+          "The same logic travels. In Vail and Beaver Creek, hotels and homes in the villages are walkable to lifts, while gated enclaves such as Bachelor Gulch offer ski-in/ski-out houses with a resort's services nearby. In Telluride the choice is between the old town and Mountain Village, linked by a free gondola. The villa atlas holds {{villas:destination=Colorado}} {{page:/atlas/villa|Colorado homes}}, in Steamboat Springs, Breckenridge, Beaver Creek, Telluride and Vail."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Colorado ski hotels in the atlas",
+      "note": "Colorado properties the feed files under skiing, those with the most advisor benefits first. The list covers Aspen and Snowmass, Vail, Beaver Creek and Telluride together, and it is hotels only: private homes are not part of this table. Each links to the property's own page.",
+      "query": "region=Colorado&experience=Ski",
+      "sort": "perks",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Do I need a car in Aspen?",
+        "a": "Not if you stay in the core, the West End or at Snowmass Village. The town is walkable, the four-mountain shuttle is free and hotels run their own cars. On Red Mountain, in Starwood or anywhere up a hill, you need a rental with winter tires or a driver."
+      },
+      {
+        "q": "Is a private home cheaper than a hotel in Aspen?",
+        "a": "Per bedroom, often yes for groups of six or more over a week. In total, not always, once you add a chef, a driver, housekeeping and the cleaning fee and taxes. Compare the full cost of the week, not the nightly rate."
+      },
+      {
+        "q": "Can a home in Aspen be ski-in/ski-out?",
+        "a": "Very few are on Aspen Mountain itself. If skiing from the door matters, look at Snowmass, where many homes and condominiums sit on the runs, or at a slopeside hotel such as The Little Nell in Aspen."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/aspen-vs-vail-vs-telluride-luxury-ski-trip",
+        "label": "Aspen, Vail or Telluride for a luxury ski trip"
+      },
+      {
+        "href": "/answers/best-ski-in-ski-out-luxury-hotels",
+        "label": "The best ski-in/ski-out luxury hotels"
+      },
+      {
+        "href": "/answers/villa-vs-resort-for-a-family-of-10",
+        "label": "Villa or resort for a family of ten"
+      },
+      {
+        "href": "/atlas/villa",
+        "label": "Private homes and villas in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "st-barts-villa-or-hotel",
+    "category": "Villas",
+    "question": "St. Barts: villa or hotel?",
+    "title": "St. Barts: Villa or Hotel? How the Island Works, Area by Area",
+    "description": "St. Barts is a villa island first, with a handful of small hotels on its best beaches. Which areas suit which stay, why you need a car, what villas include, and how festive-season minimums work, across the {{villas:destination=St. Barthélemy}} St. Barts villas in our atlas.",
+    "capsule": "St. Barts is a villa island. There are no large resorts, the hotels are small and mostly sit on a few beaches, and most of the island's best views belong to hillside homes. Choose a hotel for a short stay, a first visit or if you want the beach at your door. Choose a villa for a week, a group, or privacy, and rent a car either way.",
+    "answer": [
+      "The island is small, steep and almost entirely residential, and that shapes everything. St. Barts never built big resorts. Its hotels are small, most with a few dozen rooms, and they occupy a handful of beaches: {{hotel:Eden Rock - St Barths, Oetker Hotels|Eden Rock}} on St. Jean, {{hotel:Cheval Blanc St-Barth}} on Flamands, {{hotel:Le Sereno}} and {{hotel:Le Barthelemy Hotel & Spa|Le Barthélemy}} on the lagoon at Grand Cul de Sac. The rest of the island's accommodation is private villas on the hillsides, which is why the villa side of our atlas is so much deeper here: {{villas:destination=St. Barthélemy}} {{page:/atlas/villa|St. Barts villas}} against {{hotels:country=Saint Barthélemy}} {{page:/hotels/saint-barthelemy|hotels}}.",
+      "The honest difference is beach against view. A hotel puts you on the sand with a restaurant, a bar and people to look after you. A villa usually puts you up a hill with a pool, a terrace and a view over the water, and a ten-minute drive to whichever beach you feel like that day. Neither is the lesser choice. St. Barts is an island where you go out, to a different beach in the morning and a different restaurant at night, and a villa suits that rhythm well. For a stay of three or four nights, or a first visit when you do not yet know the island, a hotel is simpler."
+    ],
+    "sections": [
+      {
+        "h2": "Villa vs. hotel on St. Barts",
+        "table": {
+          "columns": [
+            "",
+            "Villa",
+            "Hotel"
+          ],
+          "rows": [
+            [
+              "Space",
+              "Whole house, private pool, several bedrooms; good for families and groups",
+              "A room or suite; a few hotels have villas of their own"
+            ],
+            [
+              "Service",
+              "Daily housekeeping is standard; a concierge arranges chefs, provisioning and bookings",
+              "Full hotel service on site, from breakfast to beach attendants"
+            ],
+            [
+              "Beach",
+              "Usually a drive away; a small number of villas sit directly on the sand",
+              "On the beach, with loungers and service"
+            ],
+            [
+              "Dining",
+              "Out most nights, or a private chef at home",
+              "At least one restaurant on site, often among the island's best"
+            ],
+            [
+              "Views and privacy",
+              "The strongest argument for a villa",
+              "Sociable; you see and are seen"
+            ],
+            [
+              "Length of stay",
+              "A week is the natural unit; longer minimums over the holidays",
+              "Any length outside the festive period"
+            ],
+            [
+              "Suits",
+              "Families, groups of friends, repeat visitors, anyone who wants privacy",
+              "Couples, first visits, short stays, travelers who want everything handled"
+            ]
+          ]
+        },
+        "paras": [
+          "Villas on St. Barts are closer to a serviced stay than a rental house elsewhere. Housekeeping normally comes daily except Sundays and holidays, someone meets you at the airport and leads you to the house, and a local concierge can stock the kitchen and book restaurants before you land. What a villa does not have is a front desk at midnight or a beach attendant, and that is the real gap to weigh."
+        ]
+      },
+      {
+        "h2": "Which part of the island",
+        "paras": [
+          "You need a car almost wherever you stay. The roads are narrow, steep and short, nothing is more than twenty minutes away, and taxis are few. Small cars and open-top runabouts are the island norm, and your villa manager or hotel will have one waiting at the airport."
+        ],
+        "list": [
+          "Gustavia: the harbor town, with the shops and many of the restaurants. Villas here and on the hill above trade a beach for walking to dinner. Shell Beach is on foot.",
+          "St. Jean: the most convenient base. A long swimming beach, beach clubs, shops and the airport all close together. Busy by island standards.",
+          "Flamands: the widest beach on the island and a quiet residential feel, at the far western end of the road.",
+          "Lorient: a local, low-key village with a good family beach and a surf break. Central for driving anywhere.",
+          "Pointe Milou: a rocky point of cliffside villas facing the sunset. No beach of its own, but the views are the reason people return to the same house.",
+          "Gouverneur and Lurin: hillside estates above one of the island's most beautiful undeveloped beaches. Private and quiet, with a steep road.",
+          "Grand Cul de Sac: a shallow, calm lagoon suited to children, paddleboards and kites, with several of the hotels.",
+          "Toiny and Grand Fond: the wild, windward coast. Dramatic and peaceful, but the sea here is not for casual swimming."
+        ]
+      },
+      {
+        "h2": "Seasons, festive weeks and getting there",
+        "paras": [
+          "The season runs from mid-December to April. Christmas and New Year are in a category of their own: villas commonly ask for minimum stays of ten to fourteen nights, hotels set their own minimums, and the best houses are taken by the same families year after year. If you want those weeks, start a year ahead. January after the first week, March and April are easier, and May through July is quieter and warmer with the island still open. Many hotels and restaurants close from late August into October, the peak of hurricane season.",
+          "There are no long-haul flights. The runway is short, so most travelers fly to St. Maarten and connect by a small plane, a flight of about fifteen minutes with a famous approach over the hill, or by a ferry that takes under an hour. There are also small-plane services from San Juan. Allow for the connection when you choose flights, and avoid a tight same-day link on the way home."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "St. Barts hotels in the atlas",
+      "note": "Every St. Barts property in the hotel feed. A few entries are villa collections managed by a hotel or agency, not hotels in the usual sense. Private villas are listed separately in the villa atlas.",
+      "query": "country=Saint Barthélemy",
+      "sort": "name",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Are there villas on the beach in St. Barts?",
+        "a": "A few, mainly on Flamands, Lorient, St. Jean and the lagoon at Grand Cul de Sac, and they book early. Most villas are on the hillsides, a short drive from the sand. If walking onto a beach matters more than a view, a beachfront hotel is the surer choice."
+      },
+      {
+        "q": "Is St. Barts good for families with children?",
+        "a": "Yes, particularly in a villa. A private pool, separate bedrooms and a kitchen make the days easy, and Grand Cul de Sac, Lorient and St. Jean have calm water. Check pool fencing and stairs with small children, as many villas are built into slopes."
+      },
+      {
+        "q": "How many nights do you need in St. Barts?",
+        "a": "Five to seven nights suits most visitors. The connection through St. Maarten or San Juan takes part of a day each way, and the pleasure of the island is trying a different beach and restaurant each day."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/villa-vs-resort-for-a-family-of-10",
+        "label": "Villa or resort for a family of ten"
+      },
+      {
+        "href": "/answers/best-caribbean-villas-for-12-guests",
+        "label": "The best Caribbean villas for twelve guests"
+      },
+      {
+        "href": "/answers/caribbean-hurricane-season-travel-by-month-and-island",
+        "label": "Caribbean hurricane season by month and island"
+      },
+      {
+        "href": "/hotels/saint-barthelemy",
+        "label": "St. Barts hotels in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "caribbean-by-luxury-yacht-which-islands-when",
+    "category": "Yachts",
+    "question": "Caribbean by luxury yacht: which islands, and when?",
+    "title": "The Caribbean by Luxury Yacht: Which Islands, Which Route and When to Go",
+    "description": "What a yacht-sized ship reaches in the Caribbean that a large ship does not, northern against southern routes, where you board, and the December to April season, across the {{journeys:collection=yacht&region=CARIB}} Caribbean yacht itineraries in our atlas.",
+    "capsule": "A yacht-sized ship reaches the small Caribbean: Gustavia in St. Barts, Jost Van Dyke and Virgin Gorda, Bequia and the Grenadines, English Harbour in Antigua. Choose a northern route for St. Barts and the Virgin Islands, a southern one for the Grenadines and St. Lucia. Sail between mid-December and April, when the weather is dry and the yachts are here.",
+    "answer": [
+      "Large cruise ships in the Caribbean go where there are piers long enough to take them: St. Thomas, Philipsburg, Bridgetown, Nassau. The islands most people picture when they think of the Caribbean are somewhere else, in bays with a few dozen boats at anchor and a beach bar on the sand. Yacht-style ships are built for those places. They anchor off Gustavia, Jost Van Dyke or Bequia, put guests ashore by tender in a few minutes, and often stay into the evening when the day visitors have gone. On a calm day they open a marina at the waterline, and you swim from the ship.",
+      "Our atlas holds {{journeys:collection=yacht&region=CARIB}} {{page:/journeys/yacht|Caribbean yacht itineraries}}: {{journeys:operator=Four Seasons Yachts&region=CARIB}} from {{op:yacht/Four Seasons Yachts|Four Seasons}}, {{journeys:operator=Orient Express Sailing Yachts&region=CARIB}} from {{op:yacht/Orient Express Sailing Yachts|Orient Express}}, {{journeys:operator=Ritz-Carlton Yacht Collection&region=CARIB}} from {{op:yacht/Ritz-Carlton Yacht Collection|Ritz-Carlton}} and {{journeys:operator=Aman at Sea&region=CARIB}} from {{op:yacht/Aman at Sea|Aman at Sea}}, whose first ship does not enter service until 2027. Most are seven to ten nights. The choice that matters more than the brand is the route, because the northern and southern Caribbean are quite different trips."
+    ],
+    "sections": [
+      {
+        "h2": "Northern or southern: the two Caribbean routes",
+        "table": {
+          "caption": "Typical route areas. Individual itineraries mix and match, and ports change with the weather.",
+          "columns": [
+            "Route area",
+            "Islands and anchorages",
+            "Character",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Northern Leewards",
+              "St. Barts (Gustavia), Anguilla, St. Maarten, Nevis, Antigua (English Harbour and Falmouth)",
+              "Short hops, good restaurants and shopping ashore, polished beach clubs",
+              "First Caribbean yacht trip; travelers who like a lively evening ashore"
+            ],
+            [
+              "Virgin Islands",
+              "Jost Van Dyke, Virgin Gorda and North Sound, Norman Island, St. John",
+              "Sheltered water, beach bars, snorkeling, very little formality",
+              "Swimmers and families; anyone who wants days in the water"
+            ],
+            [
+              "Windwards and Grenadines",
+              "St. Lucia (the Pitons), Bequia, Mustique, Mayreau, the Tobago Cays, Grenada",
+              "Greener, quieter and less developed; longer passages between islands",
+              "Repeat visitors; travelers who want scenery and quiet over shopping"
+            ],
+            [
+              "French islands",
+              "Guadeloupe's Iles des Saintes, Martinique, with Dominica between them",
+              "Village harbors, French cooking, rainforest hikes",
+              "Travelers who have done the classic stops"
+            ]
+          ]
+        },
+        "paras": [
+          "A week cannot do both ends well. The distance from the Virgin Islands to the Grenadines is several hundred miles, so itineraries that try to cover it spend more time under way and less at anchor. Pick the end that fits, and save the other for another winter.",
+          "The yacht's size shows most at the smallest stops. Gustavia's harbor is full of private yachts and has no pier for ships, so every ship anchors outside; a small one has its guests ashore in minutes and can stay late. Jost Van Dyke, Bequia and the Tobago Cays work the same way. At English Harbour in Antigua, the Georgian dockyard was built for sailing ships and still feels that scale."
+        ]
+      },
+      {
+        "h2": "When to go, and where you board",
+        "table": {
+          "columns": [
+            "Period",
+            "What to expect"
+          ],
+          "rows": [
+            [
+              "Mid-December to early January",
+              "Festive sailings: the highest fares of the year, booked far ahead, with stronger trade winds that can make passages lively"
+            ],
+            [
+              "Mid-January to March",
+              "The heart of the season: dry, warm and settled. The best balance of weather and choice"
+            ],
+            [
+              "April",
+              "Still dry, quieter, and often better value as the season winds down"
+            ],
+            [
+              "May to November",
+              "The yachts have crossed to the Mediterranean. Hurricane season runs from June through November"
+            ]
+          ]
+        },
+        "paras": [
+          "The yacht lines follow the sun. They spend the winter here and cross the Atlantic in spring for the Mediterranean summer, then return in late autumn. That makes the Caribbean season short and fixed, and the festive weeks in particular sell early.",
+          "Most itineraries begin or end in San Juan, St. Maarten, Bridgetown in Barbados, or Fort Lauderdale and Miami, with some using Antigua or St. Lucia. San Juan and the Florida ports are the easiest to reach from the United States. Barbados is the natural gateway for the Grenadines. Whichever it is, arrive the day before: ships sail on time, and winter weather at home delays flights more often than anything in the Caribbean does."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Puerto Rico hotels, for the night before a San Juan embarkation",
+      "note": "Puerto Rico properties with advisor benefits on file, the most benefits first. San Juan is one of several embarkation ports, so check where your itinerary starts; this table shows Puerto Rico only, and some of these resorts are an hour or more from the cruise pier.",
+      "query": "country=Puerto Rico&perks=true",
+      "sort": "name",
+      "limit": 8
+    },
+    "faqs": [
+      {
+        "q": "Is the Caribbean rough on a small ship?",
+        "a": "Mostly not. Passages between neighboring islands are short and often overnight. The open channels between islands can be lively when the trade winds are strong, most often in December and January, and the southern route has longer passages than the northern one."
+      },
+      {
+        "q": "Can you swim from the ship?",
+        "a": "On the yacht-style ships, usually yes, when the ship is at anchor and the sea is calm. A platform or marina opens at the waterline with paddleboards and kayaks. It depends on conditions and local rules, so treat it as likely but not promised at any given stop."
+      },
+      {
+        "q": "Is a yacht cruise better than a villa or resort in the Caribbean?",
+        "a": "It is a different trip. A yacht shows you five or six islands with no packing and no flights between them. A villa or resort gives you one island properly. Many travelers combine them, with a few nights ashore before or after the sailing."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/ritz-carlton-vs-four-seasons-vs-orient-express-vs-aman-yachts",
+        "label": "Ritz-Carlton, Four Seasons, Orient Express or Aman: the hotel-brand yachts compared"
+      },
+      {
+        "href": "/answers/caribbean-hurricane-season-travel-by-month-and-island",
+        "label": "Caribbean hurricane season by month and island"
+      },
+      {
+        "href": "/answers/yacht-charter-vs-luxury-yacht-cruise",
+        "label": "Private yacht charter or a luxury yacht cruise"
+      },
+      {
+        "href": "/journeys/yacht",
+        "label": "Every yacht itinerary in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "drake-passage-sail-or-fly-antarctica",
+    "category": "Expedition",
+    "question": "The Drake Passage: should you sail it or fly over it?",
+    "title": "The Drake Passage: Sail It or Fly Over It? An Honest Comparison",
+    "description": "What two days across the Drake Passage are really like, what a fly-cruise from Punta Arenas saves and risks, and who should choose each, including the fly-one-way option, across the {{journeys:collection=cruise&region=Antarctica}} Antarctic voyages in our atlas.",
+    "capsule": "Sail the Drake Passage if you have the time and can tolerate the chance of two rough days each way: you get more ship choice, lower cost and the sense of arriving. Fly over it if you are short of time or badly prone to seasickness, accepting higher cost, fewer ships and the chance of a weather delay. Flying one way is a good compromise.",
+    "answer": [
+      "The Drake Passage is the roughly 600 miles of open ocean between the tip of South America and the Antarctic Peninsula. Ships leaving Ushuaia take about two days to cross it in each direction. Nobody can tell you in advance what you will get. Some crossings are flat calm, which crews call the Drake Lake, and some bring heavy swell for a day or more. Most are somewhere in between: a noticeable roll, a quiet dining room on the first evening, and people finding their feet by the second day. Modern expedition ships have stabilizers and captains time the crossing around the weather, which helps a great deal but does not remove the motion.",
+      "The alternative is to fly. A fly-cruise takes a charter flight of about two hours from Punta Arenas or Puerto Williams in Chile to an airstrip on King George Island in the South Shetlands, where the ship is waiting. You are in Antarctica the same day and you skip four days at sea. The cost is real, though: the fare is higher, far fewer ships offer it, and the flight needs clear weather at a gravel runway with no instrument landing, so delays of a day or more happen. Of the {{journeys:collection=cruise&region=Antarctica}} {{page:/journeys/cruise|Antarctic voyages}} in our atlas, most sail both ways."
+    ],
+    "sections": [
+      {
+        "h2": "Sail, fly, or fly one way",
+        "table": {
+          "columns": [
+            "",
+            "Sail both ways",
+            "Fly both ways",
+            "Fly one way"
+          ],
+          "rows": [
+            [
+              "Time away",
+              "About ten to twelve days for a classic Peninsula voyage",
+              "About six to eight days",
+              "In between"
+            ],
+            [
+              "Days in Antarctica",
+              "Four to six",
+              "Much the same, in a shorter trip",
+              "Much the same"
+            ],
+            [
+              "Seasickness risk",
+              "Two crossings of about two days each",
+              "None on the Drake; the Peninsula itself is sheltered",
+              "One crossing"
+            ],
+            [
+              "Cost",
+              "The reference point",
+              "Noticeably higher per day",
+              "Between the two"
+            ],
+            [
+              "Ship choice",
+              "Nearly every ship in the fleet",
+              "A small number of ships and operators",
+              "A handful of departures each season"
+            ],
+            [
+              "Main risk",
+              "A rough crossing",
+              "A weather delay to the flight, at either end",
+              "Either, once"
+            ],
+            [
+              "Suits",
+              "Travelers with time, first-timers who want the full voyage, anyone comparing many ships",
+              "The time-poor and the genuinely seasick-prone",
+              "Those who want the crossing once but not twice"
+            ]
+          ]
+        },
+        "paras": [
+          "Antarctica21 pioneered the fly-cruise, and Quark Expeditions, Aurora Expeditions, Silversea and Lindblad are among the operators that now offer flights on some departures. The ships used are often at the smaller end, which is a point in their favor once you arrive, since landings are limited to a hundred people ashore at a time.",
+          "Ask how an operator handles a delayed flight before you book. The good ones have a written contingency plan: a set window in which they will keep trying to fly, activities in Punta Arenas while you wait, and a stated refund if the flight cannot operate at all. Luggage limits on the charter aircraft are also stricter than on a ship. Leave buffer days in Chile at the end of the trip, and do not book a tight connection home."
+        ]
+      },
+      {
+        "h2": "What you gain by sailing",
+        "paras": [
+          "The crossing is part of the expedition, not dead time. Albatrosses and petrels follow the ship for hours. The expedition team uses the sea days for lectures on ice, wildlife and the history of the place, and for the briefings and boot fittings that would otherwise eat into your time on the Peninsula. Somewhere on the second day the air turns cold, the first iceberg appears, and you understand how far you have come. People who fly arrive in Antarctica rested. People who sail arrive feeling that they have earned it, and many say the return crossing, with the photographs sorted and new friends made, is one of the pleasures of the trip."
+        ],
+        "list": [
+          "Speak to your doctor before you travel about a prescription patch or tablets, and start them before the ship leaves sheltered water, not once you feel ill.",
+          "Choose a cabin low and near the middle of the ship, where motion is least. This matters more on the Drake than a balcony does.",
+          "A larger, stabilized ship rides more comfortably than a very small one, at the price of slower landings. It is a real trade-off.",
+          "Eat lightly, stay hydrated, get air on deck and look at the horizon. Most people are fine by the second day.",
+          "Longer voyages that include South Georgia and the Falklands spread the sea days out and are always sailed, never flown."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How bad is the Drake Passage, really?",
+        "a": "It varies from calm to very rough and cannot be predicted when you book. A typical crossing has a steady roll that many guests feel on the first day and adapt to by the second. Severe crossings happen but are the minority, and captains adjust speed and timing to avoid the worst weather."
+      },
+      {
+        "q": "Is flying to Antarctica safer or more reliable than sailing?",
+        "a": "Neither is unsafe. Sailing is the more reliable of the two for schedule: ships cross in almost any weather. Flights depend on visibility and wind at King George Island and are sometimes delayed by a day or more, occasionally longer."
+      },
+      {
+        "q": "Can you avoid the Drake Passage completely?",
+        "a": "Yes, by flying both ways, or by choosing a different trip such as the Ross Sea from New Zealand, which has its own long ocean passage. For the Antarctic Peninsula, the only alternative to the Drake by sea is the flight."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-antarctica-expedition-for-first-timers",
+        "label": "The best Antarctica expedition for first-timers"
+      },
+      {
+        "href": "/answers/best-month-to-visit-antarctica",
+        "label": "The best month to visit Antarctica"
+      },
+      {
+        "href": "/answers/smallest-luxury-expedition-ships",
+        "label": "The smallest luxury expedition ships"
+      },
+      {
+        "href": "/journeys/cruise",
+        "label": "Expedition and small-ship cruises in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "seabourn-vs-silversea-vs-regent-vs-crystal",
+    "category": "Voyages",
+    "question": "Seabourn, Silversea, Regent or Crystal: which ultra-luxury cruise line suits you?",
+    "title": "Seabourn vs Silversea vs Regent vs Crystal: Which Ultra-Luxury Cruise Line Suits You",
+    "description": "The four classic ultra-luxury cruise lines compared on ship size, what the fare includes, suites and butlers, dining, atmosphere and where each is strongest, with an honest note on who each does not suit.",
+    "capsule": "Choose Regent if you want nearly everything in the fare, shore excursions included. Choose Silversea for the widest choice of destinations and a butler in every suite. Choose Seabourn for a relaxed, sociable ship that feels like a private club. Choose Crystal for classic big-ship cruising with the most space, entertainment and dining variety. All four include drinks and gratuities.",
+    "answer": [
+      "These four lines sit in the same tier and compete for the same travelers, so the differences are of emphasis, not of quality. All four sail all-suite or nearly all-suite ships of a few hundred guests, include drinks and gratuities in the fare, and staff their ships at close to one crew member for every guest and a half. What separates them is how much else the fare covers, how formal the evenings are, and what kind of company you will keep. Regent is the most inclusive and the most popular with North Americans who like a full day of touring. Silversea is the most international and goes to the most places. Seabourn is the most relaxed. Crystal is the most traditional.",
+      "In our atlas, {{op:cruise/Seabourn}} has {{journeys:operator=Seabourn}} itineraries and {{op:cruise/Silversea}} {{journeys:operator=Silversea}}, many of them expedition voyages. {{op:worldcruise/Regent Seven Seas|Regent}} ({{journeys:operator=Regent Seven Seas}}) and {{op:worldcruise/Crystal}} ({{journeys:operator=Crystal}}) appear through their world cruises and the segments of them, which are a good way to try either line for three or four weeks. Fares between the four are closer than the brochures suggest once you add back what one line includes and another does not, so compare the total cost of the trip: flights, excursions, a hotel night before, and Wi-Fi."
+    ],
+    "sections": [
+      {
+        "h2": "The four lines side by side",
+        "table": {
+          "caption": "General patterns across each fleet. Inclusions vary by fare type, market and sailing, so check the specific voyage.",
+          "columns": [
+            "",
+            "Seabourn",
+            "Silversea",
+            "Regent Seven Seas",
+            "Crystal"
+          ],
+          "rows": [
+            [
+              "Ship size",
+              "About 450 to 600 guests; expedition ships about 260",
+              "From about 100 on the smallest expedition ship to about 730 on the newest",
+              "About 500 to 850",
+              "About 600 to 750, on two ships"
+            ],
+            [
+              "Always included",
+              "Drinks, gratuities, all dining",
+              "Drinks, gratuities, all dining, butler service",
+              "Drinks, gratuities, all dining, shore excursions in every port",
+              "Drinks, gratuities, Wi-Fi, specialty dining with some limits"
+            ],
+            [
+              "Shore excursions",
+              "Extra on ocean voyages; expedition landings included on expedition ships",
+              "Depends on fare type; included on expedition voyages",
+              "Included, without a limit",
+              "Extra"
+            ],
+            [
+              "Flights",
+              "Extra",
+              "Included on the door-to-door fare, not on the cruise-only fare",
+              "Included on the all-inclusive fare in many markets; a cruise-only fare is also sold",
+              "Extra"
+            ],
+            [
+              "Butler",
+              "No; suite hosts instead",
+              "Every suite",
+              "Higher suite categories",
+              "Every suite"
+            ],
+            [
+              "Atmosphere",
+              "Relaxed and sociable, like a private club",
+              "International, quiet, a little more formal",
+              "American, friendly, busy ashore",
+              "Classic and traditional, with the most entertainment"
+            ],
+            [
+              "Expedition ships",
+              "Yes, two purpose-built",
+              "Yes, the largest luxury expedition fleet",
+              "No",
+              "No"
+            ],
+            [
+              "Strongest in",
+              "Mediterranean and Northern Europe, world cruises, polar",
+              "Almost everywhere, including the Galápagos and both poles",
+              "Alaska, Mediterranean, Asia, long voyages",
+              "World cruises and long ocean voyages"
+            ]
+          ]
+        },
+        "paras": [
+          "Regent's included excursions are the largest single difference in the table. On a port-heavy itinerary they are worth a real sum, and they suit travelers who want a tour in every port. If you prefer to walk off the ship and wander, or to hire a private guide, you are paying for something you will not use, and Seabourn or Silversea's cruise-only fare may serve you better.",
+          "Silversea sells two fare types: one that bundles flights, transfers and excursions, and one that is the cruise alone. Make sure a quote you are comparing is the same kind as the others."
+        ]
+      },
+      {
+        "h2": "Who each line does not suit",
+        "list": [
+          "Seabourn: not for travelers who want a butler, a wide choice of evening shows, or excursions bundled in. The pleasure is the ship's easy social life, the open bars and the service that learns your name on the first day.",
+          "Silversea: not for those who want a lively ship. Evenings are quiet and the guests are a mix of nationalities who largely keep their own company. Its newest ships are the largest of the four lines' classic fleets, and its older ones the smallest, so the ship matters.",
+          "Regent: not for the independent traveler, since so much of the fare is touring. The ships are among the most spacious at sea, and evenings are early because days ashore are full.",
+          "Crystal: not for anyone seeking a small-ship feel or small harbors. Its two ships are larger and older in design, rebuilt with far fewer guests than they once carried. In return you get the most choice of restaurants, lectures, classes and music, which is why world cruisers are loyal to it."
+        ],
+        "paras": [
+          "A useful first question is how you spend a day in port. If the answer is a guided tour, start with Regent. If it is a long lunch you found yourself, start with Seabourn or Silversea. If the days at sea are what you are looking forward to, start with Crystal. Booking through an advisor matters here mainly because the consortium amenities on these lines, shipboard credit and hosted events, are worth having and cost nothing extra."
+        ]
+      },
+      {
+        "h2": "Suites, dining and dress",
+        "paras": [
+          "All four are suites with ocean views, and almost all have balconies. Regent's entry suites are generally the largest, and its top suites are the most extravagant at sea. Silversea's newest ships have unusually open, light public spaces and a strong regional food program. Seabourn's ships have the feel of a large private yacht, with a marina that opens at the stern on calm days. Crystal's suites were enlarged when the ships were rebuilt, by combining older cabins.",
+          "Dining is open-seating on all four, with several specialty restaurants and room service course by course. Dress is elegant casual most nights across the board. Seabourn and Silversea keep a formal-optional evening on longer voyages, Crystal holds on to the most tradition, and Regent is the least formal."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which ultra-luxury cruise line is the most all-inclusive?",
+        "a": "Regent Seven Seas. Its fare includes shore excursions in every port as well as drinks, gratuities and specialty dining, and on its all-inclusive fare, flights in many markets. Silversea comes closest on its door-to-door fare. Seabourn and Crystal include drinks, gratuities and dining but charge for excursions and flights."
+      },
+      {
+        "q": "Which line is best for a first luxury cruise?",
+        "a": "Seabourn or Regent for most people. Seabourn is the easiest to feel at home on, and Regent removes almost every decision about what to pay for. Choose Silversea first if the destination is the point, since it sails to more places than the others."
+      },
+      {
+        "q": "Do these lines suit solo travelers?",
+        "a": "Yes, better than most. Open seating, hosted tables and included drinks make it easy to meet people, especially on Seabourn and Crystal. Solo supplements vary widely by sailing, and reduced-supplement departures are worth asking about."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/world-cruises-compared",
+        "label": "World cruises compared"
+      },
+      {
+        "href": "/answers/luxury-vs-classic-expedition-cruising",
+        "label": "Luxury or classic expedition cruising"
+      },
+      {
+        "href": "/answers/ponant-vs-lindblad-vs-silversea-expeditions",
+        "label": "PONANT, Lindblad or Silversea for an expedition"
+      },
+      {
+        "href": "/journeys/worldcruise",
+        "label": "World cruises and segments in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "which-paris-palace-hotel",
+    "category": "Hotels",
+    "question": "Which Paris palace hotel should you book?",
+    "title": "Which Paris Palace Hotel Should You Book? The Official Palaces Compared by Neighborhood",
+    "description": "What the official Palace distinction means, the thirteen Paris hotels that hold it after the 2026 review, and how to choose between them by neighborhood, character, pool and who is traveling, with the {{hotels:city=Paris}} Paris hotels in our atlas.",
+    "capsule": "Palace is an official French distinction above five stars, and thirteen Paris hotels hold it. For a first visit, choose Le Meurice or the Crillon for the Tuileries and the Louvre on foot. For grand tradition and service, the George V or Le Bristol. For shopping, Plaza Athénée. For a quieter, residential stay, La Réserve or Lutetia on the Left Bank.",
+    "answer": [
+      "In France, Palace is not a marketing word. It is a distinction awarded by the state tourism agency to five-star hotels judged exceptional for their history, setting, service and character, and it is reviewed every few years. After the review announced in June 2026, thirteen hotels in Paris hold it: {{hotel:Le Bristol Paris, Oetker Hotels|Le Bristol}}, {{hotel:Four Seasons Hotel George V}}, Le Meurice, Plaza Athénée, {{hotel:Hotel de Crillon, A Rosewood Hotel|Hôtel de Crillon}}, {{hotel:Le Royal Monceau - Raffles Paris|Le Royal Monceau}}, {{hotel:Shangri-La Paris}}, {{hotel:La Reserve Paris Hotel and Spa|La Réserve}}, {{hotel:The Peninsula Paris}}, {{hotel:Mandarin Oriental Lutetia Paris|Lutetia}}, and three added in 2026, {{hotel:Bvlgari Hotel Paris}}, {{hotel:Cheval Blanc Paris}} and {{hotel:Fouquet's Paris}}.",
+      "The list is a useful shortlist, not a ranking, and it is not the whole of the top tier. The {{hotel:Ritz Paris}} on Place Vendôme does not hold the distinction and is a palace in every ordinary sense of the word. The {{hotel:Park Hyatt Paris-Vendome|Park Hyatt Paris-Vendôme}} and the {{hotel:Mandarin Oriental, Paris|Mandarin Oriental on Rue Saint-Honoré}} left the list in 2026 and remain excellent hotels. So choose by where you want to wake up and what kind of hotel you like, then check the label. Our atlas holds {{hotels:city=Paris}} {{page:/hotels/france|Paris hotels}}, and at this level the benefits an advisor adds, breakfast, a credit and an upgrade when available, are worth having on every one of them."
+    ],
+    "sections": [
+      {
+        "h2": "The Paris Palaces by neighborhood and character",
+        "table": {
+          "caption": "The thirteen official Palaces in Paris after the 2026 review, grouped by area.",
+          "columns": [
+            "Hotel",
+            "Where",
+            "Character",
+            "Pool",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Four Seasons Hotel George V",
+              "Golden Triangle, off the Champs-Élysées",
+              "Grand, floral, the most polished service in the city",
+              "Yes",
+              "A celebration; travelers who want everything flawless"
+            ],
+            [
+              "Plaza Athénée",
+              "Avenue Montaigne",
+              "Fashion's address: red awnings, couture next door",
+              "No",
+              "Shoppers; a glamorous first trip"
+            ],
+            [
+              "Bvlgari Hotel Paris",
+              "Avenue George V",
+              "Contemporary Italian, small and discreet",
+              "Yes",
+              "Design-minded travelers who dislike gilt"
+            ],
+            [
+              "Fouquet's Paris",
+              "Champs-Élysées at Avenue George V",
+              "Lively, Parisian brasserie heritage",
+              "Yes",
+              "Being in the middle of it"
+            ],
+            [
+              "Le Bristol",
+              "Rue du Faubourg Saint-Honoré",
+              "Classic and warm, with a garden and a rooftop pool",
+              "Yes",
+              "Families; lovers of old-school service"
+            ],
+            [
+              "La Réserve",
+              "Avenue Gabriel, by the Champs-Élysées gardens",
+              "A private mansion of about forty rooms",
+              "Yes",
+              "A quiet, residential stay"
+            ],
+            [
+              "Le Royal Monceau",
+              "Avenue Hoche, near the Arc de Triomphe",
+              "Playful, art-led, contemporary",
+              "Yes",
+              "Younger travelers; art and nightlife"
+            ],
+            [
+              "Hôtel de Crillon",
+              "Place de la Concorde",
+              "An eighteenth-century palace, lightly modernized",
+              "Yes",
+              "First visits; history and a central address"
+            ],
+            [
+              "Le Meurice",
+              "Rue de Rivoli, facing the Tuileries",
+              "Gilded, intimate, steps from the Louvre",
+              "No",
+              "Museum-goers; a first visit"
+            ],
+            [
+              "Cheval Blanc Paris",
+              "The Seine at the Pont Neuf",
+              "Contemporary, light, river views from nearly every room",
+              "Yes",
+              "Views; the Marais and the islands on foot"
+            ],
+            [
+              "Shangri-La Paris",
+              "Avenue d'Iéna, 16th",
+              "A former Bonaparte residence facing the Eiffel Tower",
+              "Yes",
+              "The Eiffel Tower view"
+            ],
+            [
+              "The Peninsula Paris",
+              "Avenue Kléber, 16th",
+              "Large, modern rooms behind a Haussmann facade; rooftop terrace",
+              "Yes",
+              "Families; travelers who value space and technology"
+            ],
+            [
+              "Lutetia",
+              "Saint-Germain-des-Prés",
+              "Art Deco, literary, the only Palace on the Left Bank",
+              "Yes",
+              "A quieter stay; cafés, galleries and Le Bon Marché"
+            ]
+          ]
+        },
+        "paras": [
+          "Location matters more in Paris than the differences between these hotels. The Golden Triangle, between the Champs-Élysées, Avenue Montaigne and Avenue George V, is the grandest address and the best for couture shopping, but it is not the Paris of narrow streets and neighborhood cafés. The Crillon, Le Meurice and Cheval Blanc put the Louvre, the Tuileries and the river within a short walk. The 16th is residential and calm, with the Eiffel Tower close. Only the Lutetia is on the Left Bank, which is where many repeat visitors prefer to be."
+        ]
+      },
+      {
+        "h2": "How to choose",
+        "list": [
+          "First visit: Hôtel de Crillon or Le Meurice. Both are central enough to walk to the Louvre, the Tuileries, Place Vendôme and the river.",
+          "With children: Le Bristol, for its pool, garden and long habit of welcoming families, or The Peninsula for the size of its rooms.",
+          "For food: the George V, Le Bristol and Cheval Blanc each have a restaurant with three Michelin stars.",
+          "For a view: Shangri-La for the Eiffel Tower, Cheval Blanc for the Seine.",
+          "For quiet: La Réserve, which feels like a private house, or the Lutetia.",
+          "Not on the list but in the same conversation: the Ritz Paris, for its history, its garden and its bar."
+        ],
+        "paras": [
+          "Rooms in these hotels vary more within one building than between two. Entry rooms at the older palaces can be small and face a courtyard, while the next category up may double the space or add a view. Ask what the room looks onto before you book, and book early for fashion weeks, the French Open and the weeks around Christmas."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Paris hotels with advisor benefits in the atlas",
+      "note": "Paris properties with benefits on file, the most benefits first. The table runs wider than the official Palaces and includes other five-star hotels; two Palaces, Le Meurice and Plaza Athénée, are not in the feed and so are not shown. Each links to the property's own page, where the current benefits are listed in full.",
+      "query": "city=Paris&perks=true",
+      "sort": "perks",
+      "limit": 15
+    },
+    "faqs": [
+      {
+        "q": "How many Palace hotels are there in Paris?",
+        "a": "Thirteen, following the review announced in June 2026, out of thirty-three in France. The distinction is granted by Atout France, the national tourism agency, to five-star hotels and is reviewed periodically, so the list changes."
+      },
+      {
+        "q": "Is the Ritz Paris a Palace?",
+        "a": "Not officially. The Ritz Paris does not hold the Palace distinction, although it is one of the most famous luxury hotels in the world and belongs in any comparison of the city's best. The label is a helpful guide, not the only measure."
+      },
+      {
+        "q": "Which Paris Palace is best for a honeymoon?",
+        "a": "For romance and a view, Shangri-La for the Eiffel Tower or Cheval Blanc for the Seine. For classic grandeur, the Crillon or the George V. For privacy, La Réserve. Ask for a room with a terrace or balcony, since those are limited."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/virtuoso-perks-vs-booking-direct",
+        "label": "Virtuoso benefits or booking direct"
+      },
+      {
+        "href": "/answers/ritz-carlton-vs-four-seasons-vs-rosewood",
+        "label": "Ritz-Carlton, Four Seasons or Rosewood"
+      },
+      {
+        "href": "/answers/hotel-brand-advisor-programs-compared",
+        "label": "Hotel brand advisor programs compared"
+      },
+      {
+        "href": "/hotels/france",
+        "label": "Hotels in France in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "how-far-ahead-to-book-a-villa-peak-weeks",
+    "category": "Villas",
+    "question": "How far ahead do you need to book a villa for Christmas, New Year and peak summer?",
+    "title": "How Far Ahead to Book a Villa for Christmas, New Year and Peak Summer: A Booking Calendar",
+    "description": "A booking calendar for the weeks when villas sell out: festive weeks in the Caribbean and the ski towns, February and March school breaks, and July and August in Italy, France, Greece and Spain, with minimum stays and the shoulder weeks that give the same house for less.",
+    "capsule": "For Christmas and New Year in the Caribbean or a ski town, book nine to twelve months ahead, and expect minimum stays of seven to fourteen nights. For July and August in Europe, book by the previous autumn or winter. February and March school breaks need six to nine months. Shoulder weeks can be booked a few months out and cost noticeably less.",
+    "answer": [
+      "The best villas are single objects. A hotel has two hundred rooms and can always find another one; a six-bedroom house on the beach in Turks and Caicos has exactly one Christmas week a year. That is why the peak weeks behave differently from the rest of the calendar. The largest and best-placed homes are usually offered first to the family who had them the year before, often before that family has left, and only what they release reaches the market. By the time most people start thinking about next Christmas, in late summer, the choice among large homes in St. Barts, Barbados or Aspen is already thin.",
+      "The lead time depends on three things: how fixed your dates are, how many bedrooms you need, and how particular you are about location. A couple who can travel in the second week of January has months to decide. A family of twelve that needs December 26 to January 2, on a swimming beach, needs to start nearly a year out. The villa atlas holds {{collection:villa}} {{page:/atlas/villa|homes}}, and for any of them the calendar below is the realistic guide. An advisor is most useful at the two ends: early, to get onto the list for a specific house, and late, to know which good homes have just come back after a cancellation."
+    ],
+    "sections": [
+      {
+        "h2": "The booking calendar",
+        "table": {
+          "caption": "Honest ranges for larger, well-located homes. Smaller villas and flexible dates need less time.",
+          "columns": [
+            "Period",
+            "Where it bites",
+            "Book ahead",
+            "Typical minimum stay"
+          ],
+          "rows": [
+            [
+              "Christmas and New Year",
+              "St. Barts, Turks and Caicos, Barbados, Anguilla, Mexico's Pacific coast",
+              "9 to 12 months, more for the best homes",
+              "7 to 14 nights"
+            ],
+            [
+              "Christmas and New Year",
+              "Aspen, Vail, Telluride and the Alps",
+              "9 to 12 months",
+              "7 to 14 nights"
+            ],
+            [
+              "Presidents week and March school breaks",
+              "The Caribbean, Mexico, Hawaii and the ski towns",
+              "6 to 9 months",
+              "5 to 7 nights"
+            ],
+            [
+              "Easter and spring break",
+              "Caribbean, Hawaii, Florida",
+              "5 to 8 months",
+              "5 to 7 nights"
+            ],
+            [
+              "July and August",
+              "Italy, the South of France, Greece, the Balearics",
+              "8 to 12 months; the previous autumn is ideal",
+              "7 nights, usually Saturday to Saturday"
+            ],
+            [
+              "Thanksgiving week",
+              "Caribbean, Mexico, Hawaii",
+              "4 to 6 months",
+              "4 to 5 nights"
+            ],
+            [
+              "Shoulder weeks",
+              "Everywhere",
+              "2 to 4 months",
+              "3 to 5 nights"
+            ]
+          ]
+        },
+        "paras": [
+          "Festive weeks carry their own rules as well as their own prices. Many owners sell Christmas and New Year only as one block of ten to fourteen nights. Others split it into a Christmas week and a New Year week, with New Year the more expensive of the two. Payment and cancellation terms are usually stricter than at other times of year, with a larger deposit and an earlier final payment, so read them before you commit and insure the trip.",
+          "In Europe the pressure comes from the school calendar. August is when much of the continent takes its own holiday, so Italian, French and Spanish families are competing for the same houses. High summer rentals are commonly sold Saturday to Saturday, which also fixes your flight days."
+        ]
+      },
+      {
+        "h2": "What is realistic if you are late",
+        "list": [
+          "Be flexible on dates before you are flexible on quality. Arriving on December 19 and leaving on the 27th, or starting January 2, opens homes that are closed to a December 26 arrival.",
+          "Drop a bedroom requirement if you can. Four- and five-bedroom homes are far more numerous than seven-bedroom ones, and two neighboring villas sometimes solve a large group.",
+          "Look one island over. When St. Barts is full, Anguilla and St. Martin may not be. When Barbados is full, look at Antigua or Jamaica.",
+          "Ask about cancellations. Peak weeks do come back, typically around the date final payment falls due, a few months before arrival.",
+          "Consider a resort residence or a hotel villa. They hold more inventory, and you gain the hotel's services.",
+          "Do not expect a discount. A late peak week is priced like an early one, and what remains is often what others passed over."
+        ]
+      },
+      {
+        "h2": "The shoulder weeks that give the same house for less",
+        "paras": [
+          "If your dates can move, move them. In the Caribbean, the first three weeks of December, the stretch from the second week of January to early February, and late April into May offer the same villas and the same weather at a fraction of the festive rate, with short minimum stays. In the ski towns, January after New Year week and late March are the equivalents, and January often has the best snow.",
+          "In Europe, June and September are the weeks to aim for. The sea is warm in September, the heat has eased, restaurants are open and unhurried, and a house that insists on seven nights in August may take four or five. May and October work well in Sicily, Puglia and Greece, with cooler evenings and pools that may be too cold unless heated. Late summer and autumn in the Caribbean is hurricane season, when rates are lowest and some homes close; it can be a good trip with the right insurance and the right island."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When should I book a Caribbean villa for Christmas?",
+        "a": "Between January and March of the same year for the widest choice of larger homes, and no later than early summer. The best beachfront houses are often rebooked by the same guests a year ahead, so if you have a particular villa in mind, ask to be told the moment it becomes available."
+      },
+      {
+        "q": "Why do villas have minimum stays at the holidays?",
+        "a": "Because an owner who sells four nights in the middle of the festive period cannot sell the nights either side of them. A seven- to fourteen-night minimum protects the most valuable two weeks of the year. Outside those weeks, minimums drop to three to five nights."
+      },
+      {
+        "q": "Is it cheaper to book a villa at the last minute?",
+        "a": "Sometimes in shoulder and low season, when an owner would sooner fill an empty week. Almost never in peak weeks, when demand exceeds supply and what is left late is rarely the house you wanted."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-caribbean-villas-for-12-guests",
+        "label": "The best Caribbean villas for twelve guests"
+      },
+      {
+        "href": "/answers/caribbean-hurricane-season-travel-by-month-and-island",
+        "label": "Caribbean hurricane season by month and island"
+      },
+      {
+        "href": "/answers/what-does-a-fully-staffed-luxury-villa-include",
+        "label": "What a fully staffed villa includes"
+      },
+      {
+        "href": "/atlas/villa",
+        "label": "Villas and private homes in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "where-to-rent-a-villa-in-italy",
+    "category": "Villas",
+    "question": "Where should you rent a villa in Italy: Tuscany, the Amalfi Coast, Puglia, Sicily or the lakes?",
+    "title": "Where to Rent a Villa in Italy: Tuscany, Amalfi Coast, Puglia, Sicily and the Lakes Compared",
+    "description": "Italy's five main villa regions compared: what the houses are like, whether you need a car, pool season and summer heat, and who each suits, across the {{villas:destination=Italy}} Italian villas in our atlas.",
+    "capsule": "Rent in Tuscany for a first villa trip, a big family and day trips to Florence and Siena. Choose the Amalfi Coast for couples and views, accepting stairs and crowds. Choose Puglia for space, beaches and value, Sicily for a longer season and more to explore, and the lakes for cooler weather, boats and an easy arrival through Milan.",
+    "answer": [
+      "An Italian villa holiday is really five different holidays, and the region decides which one you get. Tuscany is the countryside one: a stone farmhouse among vines and cypresses, a pool, long lunches and hill towns within an hour. The Amalfi Coast is vertical and dramatic, with terraces above the sea and a boat for the day. Puglia is flat, bright and relaxed, with whitewashed farm estates and beaches on two coasts. Sicily is the largest and most varied, part beach, part baroque towns, part volcano. The lakes are the elegant northern option, with gardens to the water and the Alps behind. The villa atlas holds {{villas:destination=Italy}} {{page:/atlas/villa|Italian homes}}, {{villas:destination=Italy&location=Tuscany}} of them in Tuscany, {{villas:destination=Italy&location=Amalfi Coast}} on the Amalfi Coast and {{villas:destination=Italy&location=Sicily}} in Sicily, with smaller lists for the lakes and Puglia.",
+      "Three practical questions narrow it quickly. Do you want to drive? Tuscany, Puglia and Sicily need a car, the Amalfi Coast is better without one, and the lakes work either way. How hot can you bear it? July and August are very hot everywhere south of Florence, which makes a pool and air conditioning matters to check, not assume. And who is coming? Large family groups do best in Tuscany and Puglia, where big houses with grounds are common. Couples and small groups get more from Amalfi and the lakes, where the setting is the point and the houses are smaller."
+    ],
+    "sections": [
+      {
+        "h2": "The five regions side by side",
+        "table": {
+          "columns": [
+            "Region",
+            "The houses",
+            "Car",
+            "Best months",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Tuscany",
+              "Restored farmhouses and estates with pools, often on wine or olive land",
+              "Essential",
+              "May, June, September, early October",
+              "First villa trip; multi-generation families; food and wine"
+            ],
+            [
+              "Amalfi Coast",
+              "Cliffside villas on terraces, many reached by steps, some with sea access",
+              "Better without; use drivers and boats",
+              "May, June, September",
+              "Couples; small groups; a celebration"
+            ],
+            [
+              "Puglia",
+              "Masserie, the fortified farm estates, and trulli, the conical stone houses",
+              "Essential",
+              "June and September",
+              "Families who want space, beaches and value"
+            ],
+            [
+              "Sicily",
+              "Country estates, baroque town palazzi and seafront villas",
+              "Essential",
+              "May, June, September, October",
+              "Repeat visitors to Italy; a longer stay with touring"
+            ],
+            [
+              "The lakes",
+              "Lakefront villas with gardens and boat moorings, chiefly on Como",
+              "Optional; ferries and boats do much of the work",
+              "May to September",
+              "Couples; garden lovers; anyone avoiding southern heat"
+            ]
+          ]
+        },
+        "paras": [
+          "Tuscany is the safest first choice because it forgives everything. The houses are large and well set up for rental, the drives are short and beautiful, and a rainy day has Florence, Siena or Lucca within reach. Its weakness is that it is inland, so there is no beach, and in August it is hot and busy.",
+          "The Amalfi Coast is the most beautiful and the least convenient. Many villas sit well above or below the road and are reached by long flights of steps, luggage is carried by porters, few houses have parking and fewer have a large pool. Go for the view from the terrace and days on the water, and take a hotel instead if anyone in the group has trouble with stairs."
+        ]
+      },
+      {
+        "h2": "Puglia, Sicily and the lakes in more detail",
+        "paras": [
+          "Puglia, the heel of the boot, has become the alternative to Tuscany for families. A masseria gives you a walled estate with a pool among olive trees, and the towns of the Itria Valley, Ostuni, Locorotondo, Alberobello, are close together. Beaches are a short drive on either the Adriatic or the Ionian side. It is more casual and generally better value than Tuscany, and the food is some of the best in the country. Fly into Bari or Brindisi.",
+          "Sicily rewards a longer stay. The southeast, around Noto, Ragusa and Modica, has the baroque towns and many of the best villas; the east has Taormina and Etna; the west has Palermo, salt flats and Greek temples. Distances are greater than they look, so choose one corner. The season is the longest in Italy, with swimming from May well into October. Fly into Catania or Palermo.",
+          "The lakes are the choice for people who do not want heat or a hire car. Como has the grand lakefront villas and the easiest access, about an hour from Milan. Days are spent on boats, in gardens and in the villages of the central lake. Villas here are fewer and command a premium, and a lake is for looking at and boating on more than for swimming."
+        ],
+        "list": [
+          "Pools: the season runs from about May to September, and many pools are unheated. Ask, if you are traveling at either end.",
+          "Air conditioning: common in newer and renovated villas, not universal in old farmhouses with thick walls. Ask, for July and August.",
+          "Changeover day: in high summer most villas rent Saturday to Saturday for a minimum of seven nights.",
+          "Staff: a cook for some evenings, daily housekeeping and a driver for winery days can be arranged almost everywhere and change the holiday.",
+          "Size of group: sleeping twelve or more in one house is easiest in Tuscany and Puglia."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which part of Italy is best for a first villa holiday?",
+        "a": "Tuscany. The villas are the most numerous and the best equipped for rental, there is something to do within an hour in every direction, and it suits groups of mixed ages. Choose the area between Florence and Siena, or the Val d'Orcia to the south, and avoid August if you can."
+      },
+      {
+        "q": "Do I need a car for an Italian villa?",
+        "a": "In Tuscany, Puglia and Sicily, yes, and for a large group two smaller cars are easier than one van on narrow roads. On the Amalfi Coast a car is a burden, so use a driver and boats. On the lakes you can manage with ferries, water taxis and the occasional driver."
+      },
+      {
+        "q": "When is the best time to rent a villa in Italy?",
+        "a": "June and September. The weather is warm enough for the pool, the heat and crowds of July and August are absent, and prices and minimum stays are lower. May and early October are lovely for touring but can be too cool for unheated pools."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/amalfi-coast-positano-vs-ravello-vs-amalfi",
+        "label": "Positano, Ravello or Amalfi: where to stay on the Amalfi Coast"
+      },
+      {
+        "href": "/answers/lake-como-vs-lake-garda-vs-lake-maggiore",
+        "label": "Lake Como, Lake Garda or Lake Maggiore"
+      },
+      {
+        "href": "/answers/quietest-luxury-resorts-italy",
+        "label": "The quietest luxury resorts in Italy"
+      },
+      {
+        "href": "/hotels/italy",
+        "label": "Hotels in Italy in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "four-seasons-yachts-explained",
+    "category": "Yachts",
+    "question": "Four Seasons Yachts: what should you know before you book?",
+    "title": "Four Seasons Yachts Explained: The Ships, the Suites, Where They Sail and How the Fare Works",
+    "description": "What to know before booking Four Seasons Yachts: the ships, the unusually large suites, the marina, where they sail by season and how the fare differs from a cruise line's, across {{journeys:operator=Four Seasons Yachts}} itineraries in our atlas.",
+    "capsule": "Four Seasons Yachts is the hotel company's move to sea: a 95-suite yacht, Four Seasons I, with a second to follow. Expect very large suites, a marina that opens onto the water and hotel-style service. It is priced like a Four Seasons resort, not an all-inclusive cruise, so dinners and drinks are extra. The product is new, with a short track record.",
+    "answer": [
+      "Four Seasons I entered service in March 2026, and it is best understood as a floating Four Seasons resort and not as a cruise ship. It carries 95 suites and no ordinary cabins, on a hull that most lines would fill with two or three times as many. Suites have floor-to-ceiling glass and terraces, many can be joined into larger residences for a family, and the largest occupy several decks. There is a long pool on the aft deck, a marina that opens on both sides at the waterline for swimming and water sports, a spa, and a range of restaurants and bars more typical of a resort than of a ship this size. A second yacht, Four Seasons II, follows.",
+      "Our atlas holds {{journeys:operator=Four Seasons Yachts}} {{op:yacht/Four Seasons Yachts|Four Seasons Yachts}} itineraries with {{departures:operator=Four Seasons Yachts}} departures: {{journeys:operator=Four Seasons Yachts&region=MED}} in the western Mediterranean, {{journeys:operator=Four Seasons Yachts&region=ADRIATIC}} in the Adriatic, {{journeys:operator=Four Seasons Yachts&region=AEGEAN}} in the Aegean and {{journeys:operator=Four Seasons Yachts&region=CARIB}} in the Caribbean. The pattern is the Mediterranean from spring to autumn and the Caribbean in winter. Voyages can usually be joined together, so a week can become two without repeating a port."
+    ],
+    "sections": [
+      {
+        "h2": "How it differs from a luxury cruise",
+        "table": {
+          "columns": [
+            "",
+            "Four Seasons Yachts",
+            "A classic luxury cruise line"
+          ],
+          "rows": [
+            [
+              "Scale",
+              "95 suites on a large hull; very few fellow guests",
+              "Several hundred guests"
+            ],
+            [
+              "Accommodation",
+              "All suites, many very large, combinable for families",
+              "Suites, mostly of a standard size"
+            ],
+            [
+              "What the fare covers",
+              "The suite, breakfast and some basics; dining, alcohol, spa and excursions largely charged as you go",
+              "Dining, drinks and gratuities, sometimes excursions and flights"
+            ],
+            [
+              "Feel on board",
+              "A resort: come and go, eat when you like, days built around the marina and the pool",
+              "A ship: a daily program, shows, hosted tables"
+            ],
+            [
+              "Itineraries",
+              "Small harbors, long days and evenings in port, coastal routes",
+              "Longer routes, more large ports, more days at sea"
+            ],
+            [
+              "Track record",
+              "New in 2026",
+              "Decades"
+            ]
+          ]
+        },
+        "paras": [
+          "The way the fare works is the thing to understand before you compare prices. Most luxury cruise lines sell an inclusive fare, and guests rarely see a bill. Four Seasons has chosen the resort model, where the rate buys the suite and the rest is ordered from a menu. For some travelers that is the appeal: you pay for the dinners and wines you choose, and nobody else's. For others it comes as a surprise on the last morning. Ask for the current list of what is included on your sailing and budget for the rest as you would at a resort.",
+          "It is also a new product. The first season has been well received, the hardware is exceptional, and the company knows service. But there are few past guests to learn from yet, itineraries are still being refined, and the second ship is not in the water. If you want a proven routine, the established yacht-style lines have years behind them. If being early appeals, this is the most ambitious new ship at sea."
+        ]
+      },
+      {
+        "h2": "Who it suits, and how to book it well",
+        "list": [
+          "Families and groups: connecting suites and multi-bedroom residences make this one of the few ships where three generations can travel as they would in a villa.",
+          "Four Seasons regulars: the service style, the beds and the breakfast are deliberately the ones you know from the hotels.",
+          "Travelers who dislike cruising: no formal nights, no fixed dining times and very little organized entertainment.",
+          "Less suited to: travelers who want an inclusive fare, a full program of lectures and shows, or long voyages with many sea days.",
+          "Choose the itinerary before the suite. Adriatic and Aegean routes are the most port-rich; the Caribbean routes favor swimming and beach days.",
+          "Book early for July, August and the festive Caribbean sailings. With so few suites, popular categories go quickly.",
+          "Add hotel nights at either end. Many voyages start or finish near a Four Seasons, and arriving a day early protects the trip from a delayed flight."
+        ],
+        "paras": [
+          "This is one of the trips where booking through an advisor changes the outcome. Suite categories are numerous and not always intuitive, the fare model needs explaining for your particular sailing, and Four Seasons' advisor program adds benefits at the hotels you pair with the voyage."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Four Seasons hotels around the Mediterranean, for nights before or after",
+      "note": "Four Seasons properties the feed files under its Mediterranean region, which runs wide enough to include Cairo and Megève. Embarkation ports change with the itinerary, so match the hotel to the city your voyage starts or ends in. Each links to the property's own page.",
+      "query": "brand=Four Seasons&region=mediterranean",
+      "sort": "name",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Is Four Seasons Yachts all-inclusive?",
+        "a": "No, not in the way most luxury cruise lines are. The fare is closer to a resort rate: it covers the suite and some basics, with most dining, alcohol, spa treatments and shore experiences charged separately. Check what is included on your specific voyage before comparing it with an inclusive cruise fare."
+      },
+      {
+        "q": "How many guests does Four Seasons I carry?",
+        "a": "The yacht has 95 suites, so only a couple of hundred guests when full, on a ship large enough to carry far more. That ratio of space to guests is the main thing you are paying for."
+      },
+      {
+        "q": "How is it different from the Ritz-Carlton yachts?",
+        "a": "Both are hotel brands at sea with a marina and yacht-style itineraries. Ritz-Carlton has three yachts, more guests on each and a more inclusive fare. Four Seasons has fewer, larger suites and a pay-as-you-go model. Ritz-Carlton has several seasons of history; Four Seasons began in 2026."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/ritz-carlton-vs-four-seasons-vs-orient-express-vs-aman-yachts",
+        "label": "Ritz-Carlton, Four Seasons, Orient Express or Aman: the hotel-brand yachts compared"
+      },
+      {
+        "href": "/answers/four-seasons-preferred-partner-benefits",
+        "label": "Four Seasons Preferred Partner benefits"
+      },
+      {
+        "href": "/answers/yacht-charter-vs-luxury-yacht-cruise",
+        "label": "Private yacht charter or a luxury yacht cruise"
+      },
+      {
+        "href": "/journeys/yacht",
+        "label": "Every yacht itinerary in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "best-time-for-safari-by-country",
+    "category": "Safari",
+    "question": "When is the best time to go on safari, country by country?",
+    "title": "The Best Time to Go on Safari, Country by Country and Month by Month",
+    "description": "A month-by-month safari calendar for Kenya, Tanzania, Botswana, South Africa, Zambia, Zimbabwe, Namibia, Rwanda and Uganda: dry season against green season, the Okavango flood, and where to go when your dates are fixed.",
+    "capsule": "For most of Africa the best safari months are the dry season, June to October, when animals gather at water and the bush is thin. East Africa has a second good window from late December to February. Botswana's Okavango is at its best from June to September, when the flood is in. The green season costs less, with fewer vehicles and more rain.",
+    "answer": [
+      "Safari timing comes down to water. In the dry season the grass dies back, the leaves fall and animals have to come to the rivers and waterholes that remain, so they are easy to find and easy to see. In the rains the bush turns green and thick, water is everywhere and the animals spread out. Southern Africa, from Botswana and Zambia down to South Africa, has one dry season, roughly May to October. East Africa, Kenya and northern Tanzania, has two: the long dry season from late June to October and a shorter one from late December to February, with the heaviest rain in April and May and lighter rain in November.",
+      "Dry is not the same as better for everyone. The green season has newborn animals, migrant birds, dramatic skies and lodges at their lowest rates of the year with few other vehicles about. Photographers and repeat visitors often prefer it. What it risks is an afternoon lost to rain, some roads and camps closed, and game that takes more finding. Our atlas holds {{journeys:collection=safari&country=Botswana}} safari itineraries in Botswana, {{journeys:collection=safari&country=Kenya}} in Kenya, {{journeys:collection=safari&country=South Africa}} in South Africa, {{journeys:collection=safari&country=Tanzania}} in Tanzania and {{journeys:collection=safari&country=Rwanda}} in Rwanda, among {{collection:safari}} {{page:/journeys/safari|in all}}."
+    ],
+    "sections": [
+      {
+        "h2": "The calendar: nine countries, twelve months",
+        "table": {
+          "caption": "Peak: the best game viewing and the highest rates. Good: reliable. Mixed: can go either way. Green: rains, low rates, lush. Wet: heavy rain, some camps closed. Hot: excellent game, punishing heat. Rains vary from year to year.",
+          "columns": [
+            "Month",
+            "Kenya",
+            "Tanzania",
+            "Botswana",
+            "South Africa",
+            "Zambia",
+            "Zimbabwe",
+            "Namibia",
+            "Rwanda",
+            "Uganda"
+          ],
+          "rows": [
+            [
+              "January",
+              "Good",
+              "Good",
+              "Green",
+              "Green",
+              "Wet",
+              "Wet",
+              "Green",
+              "Good",
+              "Good"
+            ],
+            [
+              "February",
+              "Good",
+              "Peak",
+              "Green",
+              "Green",
+              "Wet",
+              "Wet",
+              "Green",
+              "Good",
+              "Good"
+            ],
+            [
+              "March",
+              "Mixed",
+              "Mixed",
+              "Green",
+              "Green",
+              "Wet",
+              "Wet",
+              "Green",
+              "Wet",
+              "Wet"
+            ],
+            [
+              "April",
+              "Wet",
+              "Wet",
+              "Mixed",
+              "Good",
+              "Wet",
+              "Mixed",
+              "Mixed",
+              "Wet",
+              "Wet"
+            ],
+            [
+              "May",
+              "Wet",
+              "Wet",
+              "Good",
+              "Good",
+              "Mixed",
+              "Good",
+              "Good",
+              "Wet",
+              "Wet"
+            ],
+            [
+              "June",
+              "Good",
+              "Good",
+              "Peak",
+              "Peak",
+              "Good",
+              "Good",
+              "Peak",
+              "Peak",
+              "Peak"
+            ],
+            [
+              "July",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak"
+            ],
+            [
+              "August",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak"
+            ],
+            [
+              "September",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Peak",
+              "Good",
+              "Good"
+            ],
+            [
+              "October",
+              "Good",
+              "Good",
+              "Hot",
+              "Good",
+              "Hot",
+              "Hot",
+              "Good",
+              "Mixed",
+              "Mixed"
+            ],
+            [
+              "November",
+              "Mixed",
+              "Mixed",
+              "Mixed",
+              "Mixed",
+              "Mixed",
+              "Mixed",
+              "Mixed",
+              "Wet",
+              "Wet"
+            ],
+            [
+              "December",
+              "Good",
+              "Good",
+              "Green",
+              "Green",
+              "Wet",
+              "Wet",
+              "Green",
+              "Good",
+              "Good"
+            ]
+          ]
+        },
+        "paras": [
+          "A few entries need explaining. Tanzania's February peak is the calving season in the southern Serengeti, from late January to early March, when the wildebeest herds give birth on the short-grass plains and predators follow. Kenya's July to October peak is the migration in the Masai Mara. Those are covered month by month in {{page:/answers/best-time-to-see-the-great-migration-month-by-month|our migration calendar}}.",
+          "Botswana runs on a different clock from its rain. The Okavango Delta floods with water that fell months earlier in Angola, arriving around May or June, standing highest in July and August and receding by October. So the Delta is at its wettest in the middle of the dry season, which is why June to September is so sought after and so expensive. {{page:/answers/okavango-delta-water-camp-vs-land-camp|Water camps and land camps}} experience it differently.",
+          "October is the month of extremes in Botswana, Zambia and Zimbabwe: the game viewing is at its most concentrated and the heat is severe. Zambia's South Luangwa is a true seasonal park, and many of its bush camps close from about November to May."
+        ]
+      },
+      {
+        "h2": "If your dates are fixed",
+        "list": [
+          "July and August, school holidays: everything is at its best and its busiest. Book nine to twelve months ahead. Botswana and Zambia for exclusivity, Kenya or Tanzania for the migration, South Africa for younger children.",
+          "Christmas and New Year: East Africa is in its short dry season and works well. South Africa is green and warm, and pairs with Cape Town at its summer best. Avoid Zambia and much of Zimbabwe.",
+          "February: the southern Serengeti for calving, or Kenya. In Botswana and South Africa this is green season, with low rates and good birding.",
+          "Easter and April: the hardest month. South Africa is the reliable choice, as the rains end there first. East Africa is at its wettest.",
+          "June: a quietly excellent month. Dry season has begun almost everywhere, rates are often still below peak and the crowds have not arrived.",
+          "October half-term: superb game in southern Africa if you can take the heat; choose a lodge with a pool and air conditioning.",
+          "Thanksgiving week: a gamble on early rain. South Africa and Kenya are the safer picks."
+        ],
+        "paras": [
+          "South Africa is the most forgiving country in any month. Its private reserves are smaller and well supplied with water, guides find the animals whatever the season, and several areas are malaria-free: Madikwe, the Eastern Cape reserves, the Waterberg and the Kalahari. That makes them the usual recommendation for families with small children and for anyone who prefers not to take antimalarial medication, a decision to make with a travel doctor."
+        ]
+      },
+      {
+        "h2": "Gorillas, Namibia and Victoria Falls",
+        "paras": [
+          "Gorilla trekking in Rwanda and Uganda runs all year, and the gorillas do not care about the weather. You will, though: the trails are steep and muddy, so the two drier spells, June to September and December to February, are the comfortable months and the ones in which permits sell out first. Rwanda against Uganda is {{page:/answers/gorilla-trekking-rwanda-vs-uganda|a separate decision}}.",
+          "Namibia is a desert destination, so rain matters less than temperature. May to October brings cool, clear days and animals gathered at the waterholes of Etosha. Victoria Falls, shared by Zambia and Zimbabwe, peaks at a different time from the game: the falls are fullest from about March to May, after the rains, and at their lowest by October and November, when the Zambian side can be nearly dry."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the single best month for a safari?",
+        "a": "August or September across most of Africa. It is dry season everywhere from Kenya to South Africa, the Okavango flood is in, the migration is in the Mara and the gorilla trails are at their driest. It is also the most expensive time and needs booking far ahead. June is the best-value alternative."
+      },
+      {
+        "q": "Is the green season worth it?",
+        "a": "Yes, for the right traveler. Rates can be far below peak, the landscape is lush, there are young animals and excellent birds, and you may have sightings to yourself. Expect some rain, thicker bush and less predictable game, and choose a private reserve with good guides."
+      },
+      {
+        "q": "When should I avoid going on safari?",
+        "a": "April and May in Kenya, Tanzania, Rwanda and Uganda, when the long rains fall, and January to March in Zambia and Zimbabwe, when many camps are closed. Even then, parts of South Africa and Namibia remain good choices."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-time-to-see-the-great-migration-month-by-month",
+        "label": "The Great Migration month by month"
+      },
+      {
+        "href": "/answers/botswana-vs-kenya-vs-south-africa-first-safari",
+        "label": "Botswana, Kenya or South Africa for a first safari"
+      },
+      {
+        "href": "/answers/gorilla-trekking-rwanda-vs-uganda",
+        "label": "Gorilla trekking: Rwanda or Uganda"
+      },
+      {
+        "href": "/answers/okavango-delta-water-camp-vs-land-camp",
+        "label": "Okavango Delta: water camp or land camp"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "world-cruise-daily-life-who-enjoys-it",
+    "category": "Voyages",
+    "question": "What is daily life like on a world cruise, and who actually enjoys one?",
+    "title": "Daily Life on a World Cruise: An Honest Picture, and Who Actually Enjoys It",
+    "description": "What four months at sea are really like: sea days and port days, the community on board, medical care and its limits, internet, food fatigue, overland trips and coming home. Who thrives on a world cruise, and who is restless by week six.",
+    "capsule": "A world cruise is less a long holiday than a few months of living somewhere unusual. Days at sea outnumber what most people expect, and they settle into a routine of lectures, exercise, classes, meals and friends. People who enjoy routine, company and the sea thrive. Independent travelers who want long stays ashore are often restless by the sixth week.",
+    "answer": [
+      "A full world cruise lasts roughly four to six months, and on many routes close to half the days are spent at sea. That is the fact that decides whether you will like it. The port days are the reason people book: sixty or more places, from Sydney to Cape Town, without a single flight. The sea days are the reason people come back. By the third week the ship has stopped being a hotel and become a neighborhood. You have a table, a walking circuit on deck, a favorite seat in the observation lounge, a bridge partner and opinions about the lecturers. The crew know how you take your coffee. For many guests this settled, sociable rhythm is the pleasure of the thing, and the ports are punctuation.",
+      "It is also why some people should not go. Most port calls last eight to ten hours, with an overnight stay in a few major cities. You will see a great deal of the world and none of it deeply. If your idea of travel is a week in one place, a rented car and no plan, a world cruise will frustrate you. Our atlas holds {{collection:worldcruise}} {{page:/journeys/worldcruise|world cruises and segments}}, {{journeys:collection=worldcruise&daysMin=100}} of them voyages of a hundred days or more, and a segment of three or four weeks is the sensible way to find out which kind of traveler you are."
+    ],
+    "sections": [
+      {
+        "h2": "Who it suits, and who it does not",
+        "table": {
+          "columns": [
+            "Thrives",
+            "Struggles"
+          ],
+          "rows": [
+            [
+              "People who like routine and make their own structure: a class at ten, a lecture at eleven, a swim at four",
+              "People who need novelty every day and tire of the same rooms and faces"
+            ],
+            [
+              "The sociable, and solo travelers who want ready company",
+              "Those who guard their privacy and dislike small talk at dinner"
+            ],
+            [
+              "Readers, bridge players, painters, walkers, people with a project",
+              "Travelers who feel at a loose end without a full day of sightseeing"
+            ],
+            [
+              "Anyone who loves the sea itself and sleeps best with motion",
+              "The seasick-prone, on a voyage with several ocean crossings"
+            ],
+            [
+              "Travelers who want to sample many places and note where to return",
+              "Travelers who want depth: a week in Japan, not two days"
+            ],
+            [
+              "Couples who are easy in each other's company for months",
+              "Couples where one is keen and the other is being a good sport"
+            ],
+            [
+              "People in good, stable health",
+              "Anyone with a condition that may need a specialist at short notice"
+            ]
+          ]
+        },
+        "paras": [
+          "The sixth week is when it tells. The novelty has worn off, home feels far away, and there are still three months to go. Guests who have built a life on board barely notice. Guests who were waiting for the trip to entertain them start counting days. Almost every world cruiser can name someone who left the ship in Singapore or Cape Town, and most say they could have predicted it."
+        ]
+      },
+      {
+        "h2": "The practical realities",
+        "list": [
+          "The community: lines treat full-voyage guests as a group apart, with their own events ashore, gala evenings and often laundry, Wi-Fi and a shipboard credit included. Friendships form quickly and many guests rebook together.",
+          "Solo travelers: a world cruise is one of the easiest long trips to take alone. Hosted tables, classes and, on some lines, dance hosts and bridge instructors mean you are alone only when you choose to be.",
+          "Medical care: every ship has a doctor, nurses and a small medical centre. They handle everyday illness and can stabilize an emergency, but they are not a hospital. Serious problems mean leaving the ship at the next port, or an evacuation, which is very costly without insurance. Bring every prescription for the whole voyage plus spare.",
+          "Internet: satellite service is now good enough on most ships for email, banking and video calls with the family, with slow patches in remote ocean. You can stay in touch; you may not want to work a full day.",
+          "Fitness and weight: the food is constant and excellent. Guests who do well treat the gym, the deck and the stairs as part of the day from the first week.",
+          "Food fatigue: even very good menus repeat over four months. Ships counter it with guest chefs, regional menus, local produce taken on in port and several restaurants. Eating ashore whenever you can is the better cure.",
+          "Overland excursions: the big inland sights, the Taj Mahal, Angkor, Machu Picchu, a safari, are reached by leaving the ship for two to five nights and rejoining it at a later port. They are expensive and worth it, and they break the routine at the right moment.",
+          "Your suite: over four months, space, storage and a balcony matter far more than on a week's cruise. This is the trip on which to stretch for the better category."
+        ]
+      },
+      {
+        "h2": "Coming home",
+        "paras": [
+          "Nobody warns you about the return. After months in which every meal appeared, every bed was made and every day had a shape, an empty house and a full inbox are a shock. Guests commonly describe a few flat weeks, and missing people they saw daily for a third of a year. It passes, and it is a sign the voyage worked. Many have the next one booked before they disembark, which is why world cruises sell out so far ahead. Give yourself a quiet fortnight afterward, and plan something to look forward to."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do people get bored on a world cruise?",
+        "a": "Some do, usually those who expected the ship to keep them busy. Guests who bring interests of their own, or take up the classes, lectures and games on offer, rarely are. Trying a segment of three or four weeks first is the reliable way to find out before committing to four months."
+      },
+      {
+        "q": "Is a world cruise good for solo travelers?",
+        "a": "Yes. It is one of the most sociable ways to travel alone, with a stable community, hosted dining and daily activities. Single supplements are significant, though some lines offer reduced supplements or a small number of solo suites, and those sell first."
+      },
+      {
+        "q": "What happens if you get sick on a world cruise?",
+        "a": "The ship's medical centre treats everyday illness and injuries on board, at a charge. Anything serious means disembarking for hospital care at the next suitable port, or a medical evacuation. Comprehensive travel insurance with evacuation cover is not optional on a voyage of this length."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/world-cruises-compared",
+        "label": "World cruises compared"
+      },
+      {
+        "href": "/answers/world-cruise-segments-explained",
+        "label": "World cruise segments explained"
+      },
+      {
+        "href": "/answers/how-to-prepare-for-a-world-cruise",
+        "label": "How to prepare for a world cruise"
+      },
+      {
+        "href": "/answers/travel-insurance-for-expensive-trips-cfar-evacuation",
+        "label": "Travel insurance for expensive trips"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "la-dolce-vita-orient-express-vs-venice-simplon",
+    "category": "Rails",
+    "question": "La Dolce Vita Orient Express or the Venice Simplon-Orient-Express?",
+    "title": "La Dolce Vita Orient Express vs the Venice Simplon-Orient-Express: Two Trains, One Name",
+    "description": "Two different trains run by two different companies. The Venice Simplon-Orient-Express is Belmond's restored 1920s train across Europe; La Dolce Vita Orient Express is a new Italian train from Rome. Routes, cabins, bathrooms, atmosphere and who each suits.",
+    "capsule": "They are different trains from different companies. The Venice Simplon-Orient-Express, run by Belmond, is the restored 1920s train between Paris and Venice, with black tie and vintage carriages. La Dolce Vita Orient Express is a new train with 1960s Italian design, running round trips from Rome. Choose the first for history and ceremony, the second for comfort, private bathrooms and Italy.",
+    "answer": [
+      "The shared name causes real confusion, so start there. The Venice Simplon-Orient-Express belongs to {{op:train/Belmond Trains|Belmond}} and has run since the 1980s using original sleeping and dining cars from the 1920s and 1930s. La Dolce Vita Orient Express is a separate venture, launched in 2025 under the Orient Express brand that the hotel group Accor is reviving, with the Italian company Arsenale. One company does not operate the other's train, tickets are not interchangeable, and the experiences have little in common beyond a good dinner on rails.",
+      "The Belmond train is a period piece. You travel in marquetry-panelled compartments, dress for dinner and cross borders overnight, most famously between Paris and Venice. {{op:train/La Dolce Vita Orient Express|La Dolce Vita}} is a modern luxury train dressed in the style of 1960s Italy, with cabins built for comfort, and it stays within Italy on journeys of one or two nights that begin in Rome. Our atlas holds {{journeys:vessel=Venice Simplon-Orient-Express}} itineraries on the Venice Simplon-Orient-Express and {{journeys:operator=La Dolce Vita Orient Express}} on La Dolce Vita."
+    ],
+    "sections": [
+      {
+        "h2": "The two trains side by side",
+        "table": {
+          "columns": [
+            "",
+            "Venice Simplon-Orient-Express",
+            "La Dolce Vita Orient Express"
+          ],
+          "rows": [
+            [
+              "Run by",
+              "Belmond",
+              "Orient Express, Accor's brand, with Arsenale"
+            ],
+            [
+              "The train",
+              "Restored carriages from the 1920s and 1930s",
+              "A new luxury train in rebuilt Italian carriages, launched in 2025"
+            ],
+            [
+              "Style",
+              "Art Deco, marquetry, Lalique glass",
+              "1960s Italian glamour: lacquer, brass, strong color"
+            ],
+            [
+              "Routes",
+              "Paris to Venice and back; also Vienna, Prague, Budapest, Florence, the Amalfi Coast and an annual journey to Istanbul",
+              "Round trips and one-way journeys within Italy from Rome: Venice, Tuscany, Matera and seasonal routes"
+            ],
+            [
+              "Length",
+              "Usually one night; up to five on the Istanbul journey",
+              "One or two nights"
+            ],
+            [
+              "Entry cabin",
+              "Historic Cabin: bunks, a washbasin, shared toilets, no shower",
+              "Deluxe Cabin: a sofa bed and a private bathroom with shower"
+            ],
+            [
+              "Top accommodation",
+              "Grand Suites with private bathrooms",
+              "Suites, and a single La Dolce Vita Suite"
+            ],
+            [
+              "Dress",
+              "Black tie encouraged at dinner",
+              "Smart evening dress; less formal"
+            ],
+            [
+              "Atmosphere",
+              "Ceremonial and nostalgic; the bar car until late",
+              "Relaxed, stylish, more like a small hotel in motion"
+            ],
+            [
+              "Suits",
+              "A milestone; lovers of history and occasion",
+              "Travelers who want comfort first, and Italy by rail"
+            ]
+          ]
+        },
+        "paras": [
+          "The bathroom is the practical difference that decides it for many people. On the Venice Simplon-Orient-Express the original Historic Cabins have no private toilet or shower, and you pay a large premium for a Suite or Grand Suite to get one. On La Dolce Vita every cabin has its own bathroom. If the idea of a shared lavatory at the end of the corridor spoils the romance for you, that settles it, unless you book the Belmond train's suites.",
+          "The other difference is the journey itself. The Belmond train goes somewhere: you fall asleep in France and wake in the Alps, and arriving in Venice by rail is the point. La Dolce Vita mostly returns to Rome, so it is an excursion from the city, a way to see Tuscany, Venice or the south in style without packing and unpacking. Treat it as two nights of a longer Italian trip."
+        ]
+      },
+      {
+        "h2": "Which to choose",
+        "list": [
+          "For a big anniversary or a lifelong wish to ride the Orient Express: the Venice Simplon-Orient-Express. It is the one people mean, and the ritual is the pleasure.",
+          "If you sleep lightly or want a proper bathroom without paying for a suite: La Dolce Vita.",
+          "If you are already planning Italy: La Dolce Vita fits between Rome and a week elsewhere. Stay in Rome the night before, since departures are from the city.",
+          "If you want to link Paris or London with Italy: the Venice Simplon-Orient-Express, with hotel nights at each end.",
+          "For food and wine above all: both are strong. La Dolce Vita's routes lean on regional Italian cooking and vineyards; the Belmond train's dining cars are part of its legend.",
+          "For the lowest fare that still feels special: a Historic Cabin on the Belmond train's one-night routes is usually the entry point, with the trade-offs above."
+        ],
+        "paras": [
+          "Both sell their best cabins many months ahead, and both run mainly from spring to autumn, with a few winter and festive departures. Neither is a way to get from one place to another. Each is an evening, a night and a morning that you would remember, and the question is only which kind of evening you would enjoy more. The {{page:/answers/venice-simplon-orient-express-worth-it|Venice Simplon-Orient-Express answer}} goes through that train's cabins and the night on board in detail."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Rome hotels, for the night before La Dolce Vita",
+      "note": "Rome properties with advisor benefits on file, the most benefits first. La Dolce Vita's journeys begin and usually end in Rome, so a night either side is the natural pairing; for the Venice Simplon-Orient-Express, look at Paris and Venice instead. Each links to the property's own page.",
+      "query": "city=Rome&perks=true",
+      "sort": "perks",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Is La Dolce Vita Orient Express the real Orient Express?",
+        "a": "It is a new train carrying the historic Orient Express name, which now belongs to the hotel group Accor. It is not the Venice Simplon-Orient-Express, which is Belmond's train of restored original carriages. Both are legitimate; they are simply different companies, trains and routes."
+      },
+      {
+        "q": "Which train has private bathrooms?",
+        "a": "La Dolce Vita Orient Express has a private bathroom with shower in every cabin and suite. On the Venice Simplon-Orient-Express only the Suites and Grand Suites have private bathrooms; the Historic Cabins have a washbasin and shared toilets, with no shower."
+      },
+      {
+        "q": "Can you combine the two trains in one trip?",
+        "a": "Yes, with planning. Take the Venice Simplon-Orient-Express from Paris to Venice, spend some days in Venice and Florence, travel to Rome and join La Dolce Vita for a one- or two-night journey. Dates need lining up well ahead, since neither train runs daily."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/venice-simplon-orient-express-worth-it",
+        "label": "Is the Venice Simplon-Orient-Express worth it?"
+      },
+      {
+        "href": "/answers/best-luxury-train-journeys",
+        "label": "The best luxury train journeys"
+      },
+      {
+        "href": "/journeys/train",
+        "label": "Luxury train journeys in the atlas"
+      },
+      {
+        "href": "/hotels/italy",
+        "label": "Hotels in Italy in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "greek-islands-yacht-cruise-or-ferries-and-hotels",
+    "category": "Yachts",
+    "question": "Greek islands: yacht cruise, or ferries and hotels?",
+    "title": "Greek Islands: Yacht Cruise, or Ferries and Hotels? Two Ways to Do the Same Islands",
+    "description": "A small-ship cruise against island-hopping by ferry: what each gives you, the Cyclades against the Dodecanese and the Ionian, how many islands fit in a week, the meltemi and the season, across the {{journeys:collection=yacht&region=AEGEAN}} Aegean yacht itineraries in our atlas.",
+    "capsule": "Take a yacht cruise to see five or six Greek islands in a week without packing, ferries or transfers, including small islands that are awkward to reach. Take ferries and hotels to stay longer on two or three islands, with evenings ashore and your own pace. The best trip often combines them: a few hotel nights in Athens or on Santorini, then a week at sea.",
+    "answer": [
+      "Both ways work, and they produce different holidays. A yacht-style cruise is a moving hotel. You unpack once, wake at a new island most mornings, swim off the back of the ship and never look at a ferry timetable. In a week you might see Mykonos, Santorini, Paros, Patmos, Hydra and a quiet anchorage you had never heard of. What you give up is time: a day in port, sometimes an evening, then the ship moves on. Our atlas holds {{journeys:collection=yacht&region=AEGEAN}} {{page:/journeys/yacht|yacht itineraries in the Aegean}}, most of seven to ten nights.",
+      "Island-hopping by ferry is slower and deeper. Three or four nights on an island is long enough to find a beach you like, a taverna that knows you and a morning with nothing planned. The price is logistics. Every move costs most of a day once you count checking out, the port, the crossing and checking in, and in July and August the meltemi, the strong northerly wind of the Aegean summer, can delay or cancel fast ferries. The more islands you try to fit in, the more of the holiday you spend in transit. That is why the usual advice is two islands in a week, three at the very most."
+    ],
+    "sections": [
+      {
+        "h2": "Cruise against island-hopping",
+        "table": {
+          "columns": [
+            "",
+            "Yacht cruise",
+            "Ferries and hotels"
+          ],
+          "rows": [
+            [
+              "Islands in a week",
+              "Five or six, plus small anchorages",
+              "Two, perhaps three"
+            ],
+            [
+              "Time on each",
+              "A day, sometimes an evening or an overnight",
+              "Three or four nights"
+            ],
+            [
+              "Packing and transfers",
+              "Unpack once",
+              "Pack, port and check in at every move"
+            ],
+            [
+              "Evenings",
+              "Mostly on board; ashore where the ship stays late",
+              "Ashore every night, at your own table"
+            ],
+            [
+              "Small and remote islands",
+              "Easy; the ship simply anchors there",
+              "Possible, with slow or infrequent ferries"
+            ],
+            [
+              "Wind in July and August",
+              "The captain reroutes; you may feel the motion",
+              "Fast ferries can be delayed or cancelled"
+            ],
+            [
+              "Beach time",
+              "Short swims from the ship and a few hours ashore",
+              "As long as you like"
+            ],
+            [
+              "Cost",
+              "High, but most things are included",
+              "Flexible; the best hotels in high season are not cheap either"
+            ],
+            [
+              "Suits",
+              "First visits, those who want variety, travelers who dislike logistics",
+              "Repeat visitors, families with small children, anyone who wants to slow down"
+            ]
+          ]
+        },
+        "paras": [
+          "The famous islands are where a ship's limits show most. At Santorini every ship anchors in the caldera and guests go ashore by tender to the old port below Fira, then queue for the cable car on busy days, and Greece now charges cruise passengers a levy that is highest there and at Mykonos in summer. A small ship softens this, with fewer people to land and often a later stay, but if Santorini is the reason for your trip, sleep there. A hotel on the caldera rim after the day visitors leave is a different island.",
+          "The small islands are where a ship wins. Places such as Folegandros, Symi, Amorgos or Ithaca are a long way round by ferry and trivial for a yacht. A cruise is the easiest way to see the Greece that most visitors never reach."
+        ]
+      },
+      {
+        "h2": "Which islands, and when",
+        "table": {
+          "caption": "The main island groups for a first or second trip.",
+          "columns": [
+            "Group",
+            "Islands",
+            "Character",
+            "Wind and season"
+          ],
+          "rows": [
+            [
+              "Cyclades",
+              "Mykonos, Santorini, Paros, Naxos, Milos, Sifnos",
+              "The whitewashed Greece of the photographs; busiest and best connected",
+              "Most exposed to the meltemi in July and August"
+            ],
+            [
+              "Saronic",
+              "Hydra, Spetses, Aegina",
+              "Close to Athens, car-free Hydra, easy for a short stay",
+              "Sheltered; a good add-on in any month"
+            ],
+            [
+              "Dodecanese",
+              "Rhodes, Patmos, Symi, Kos",
+              "Medieval towns and a quieter pace, close to the Turkish coast",
+              "Windy in high summer, warm late into October"
+            ],
+            [
+              "Ionian",
+              "Corfu, Paxos, Kefalonia, Ithaca",
+              "Green, Venetian, calmer water, on the western side of Greece",
+              "Largely spared the meltemi; a good choice for July and August"
+            ],
+            [
+              "Crete",
+              "Chania, Elounda, the south coast",
+              "A destination in itself, with the longest season",
+              "Swimming from May into late October"
+            ]
+          ]
+        },
+        "paras": [
+          "The season runs from May to October. Late May, June and September are the months to aim for: the sea is warm from June, the wind is lighter, and the islands are lively without being overrun. July and August bring heat, crowds, peak prices and the meltemi, so if school dates fix you there, favor the Ionian islands or Crete for a land stay, and expect a cruise captain to adjust the route.",
+          "Combining the two is the answer for many people. Spend two nights in Athens, at {{hotel:Hotel Grande Bretagne, a Luxury Collection Hotel, Athens|the Grande Bretagne}} or on the coast, see the Acropolis, then sail for a week. Or finish the voyage and stay three nights on Santorini, Mykonos or Paros, where the villa atlas also holds {{villas:destination=Greece}} {{page:/atlas/villa|homes}}. You get the range of a cruise and at least one island properly."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Hotels in Greece, for the nights before or after a sailing",
+      "note": "Greek properties with advisor benefits on file, the most benefits first. The table covers the whole country, mainland and islands together, so look for Athens if you are embarking at Piraeus, or for the island where you want to stay on. Each links to the property's own page.",
+      "query": "country=Greece&perks=true",
+      "sort": "perks",
+      "limit": 15
+    },
+    "faqs": [
+      {
+        "q": "How many Greek islands can you visit in a week by ferry?",
+        "a": "Two comfortably, three if they are close together, such as Paros, Naxos and Santorini. Each move takes most of a day. Travelers who try four or five in a week by ferry spend much of the holiday in ports, which is the case for a cruise."
+      },
+      {
+        "q": "Is a Greek islands cruise rough?",
+        "a": "Usually not, but the Aegean can be lively in July and August when the meltemi blows, and small ships feel it more than large ones. June and September are calmer. If you are prone to seasickness, choose those months, a midship cabin, or an Ionian itinerary."
+      },
+      {
+        "q": "Should I fly or take the ferry between islands?",
+        "a": "Fly between Athens and the islands when time is short; flights take under an hour. Take ferries between neighboring islands, where they are quick and frequent. There are few direct flights from one island to another, so most routes go back through Athens."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-small-ship-for-mediterranean-cruise",
+        "label": "The best small ship for a Mediterranean cruise"
+      },
+      {
+        "href": "/answers/yacht-charter-vs-luxury-yacht-cruise",
+        "label": "Private yacht charter or a luxury yacht cruise"
+      },
+      {
+        "href": "/hotels/greece",
+        "label": "Hotels in Greece in the atlas"
+      },
+      {
+        "href": "/journeys/yacht",
+        "label": "Every yacht itinerary in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "croatia-adriatic-by-yacht",
+    "category": "Yachts",
+    "question": "Croatia and the Adriatic by yacht: what do you see that big ships miss?",
+    "title": "Croatia and the Adriatic by Yacht: The Ports Big Ships Miss",
+    "description": "Why the Dalmatian coast suits small ships: Hvar, Korčula, Vis, Šibenik and Rovinj against the large-ship ports of Dubrovnik and Split, with port limits, typical routes and the season, across the {{journeys:collection=yacht&region=ADRIATIC}} Adriatic yacht itineraries in our atlas.",
+    "capsule": "A yacht-sized ship on the Adriatic reaches the island towns that large ships skip: Hvar, Korčula, Vis, Šibenik and Rovinj. It also handles the big ports better, arriving at Dubrovnik and Kotor early or staying late, when the crowds have gone. Sail in late May, June or September, and add hotel nights in Dubrovnik or Venice at either end.",
+    "answer": [
+      "The Croatian coast is more than a thousand islands and a string of small stone towns built by Venice, and very little of it was made for large ships. The big vessels call at Dubrovnik, Split, Kotor in Montenegro and sometimes Zadar, because those are the ports that can take them. The places that make the coast special are in between: Hvar's harbor under its fortress, the walled peninsula of Korčula, Vis far out to sea, Šibenik at the end of a narrow channel, Rovinj on the Istrian coast. A yacht-style ship anchors off them or ties up in town, and its guests step ashore into the old town.",
+      "Size also changes the famous ports. Dubrovnik's old town is small, and when several large ships are in, the main street is shoulder to shoulder by mid-morning, which is why the city now limits how many may call at once. A small ship can time it differently: arrive for the early morning, or stay into the evening, when the walls and the limestone streets are close to empty. Our atlas holds {{journeys:collection=yacht&region=ADRIATIC}} {{page:/journeys/yacht|yacht itineraries in the Adriatic}}: {{journeys:operator=Four Seasons Yachts&region=ADRIATIC}} from {{op:yacht/Four Seasons Yachts|Four Seasons}}, {{journeys:operator=Ritz-Carlton Yacht Collection&region=ADRIATIC}} from {{op:yacht/Ritz-Carlton Yacht Collection|Ritz-Carlton}}, {{journeys:operator=Orient Express Sailing Yachts&region=ADRIATIC}} from {{op:yacht/Orient Express Sailing Yachts|Orient Express}} and {{journeys:operator=Aman at Sea&region=ADRIATIC}} from {{op:yacht/Aman at Sea|Aman at Sea}}."
+    ],
+    "sections": [
+      {
+        "h2": "The ports, and who can get in",
+        "table": {
+          "caption": "The main calls on the eastern Adriatic, north to south. Access depends on each ship's size and the day's traffic.",
+          "columns": [
+            "Port",
+            "What it is",
+            "Big ship or small"
+          ],
+          "rows": [
+            [
+              "Rovinj",
+              "A Venetian fishing town on a headland in Istria, with truffle and wine country inland",
+              "Small ships; anchor and tender"
+            ],
+            [
+              "Zadar",
+              "A Roman and Venetian town with a sea organ on the waterfront; gateway to the Kornati islands",
+              "Both; large ships use a terminal outside town"
+            ],
+            [
+              "Šibenik",
+              "A stone town reached through a narrow channel, with a cathedral on the UNESCO list and Krka's waterfalls nearby",
+              "Small ships"
+            ],
+            [
+              "Split",
+              "A living city inside the walls of Diocletian's Palace",
+              "Both; a standard large-ship call"
+            ],
+            [
+              "Hvar",
+              "The most glamorous of the islands: a harbor town, lavender hills and the Pakleni islets for swimming",
+              "Small ships; anchor and tender"
+            ],
+            [
+              "Vis",
+              "The farthest inhabited island, closed to visitors for decades as a military base, still quiet",
+              "Small ships only"
+            ],
+            [
+              "Korčula",
+              "A miniature walled town on its own peninsula, with good white wine",
+              "Small ships"
+            ],
+            [
+              "Dubrovnik",
+              "The walled city itself, the best-known sight on the coast",
+              "Both, with limits on large ships"
+            ],
+            [
+              "Kotor, Montenegro",
+              "A medieval town at the head of a deep, fjord-like bay",
+              "Both; the sail in is the highlight, and it is crowded when large ships are in"
+            ]
+          ]
+        },
+        "paras": [
+          "Venice is the other place where size now matters. Large cruise ships have been barred from the Giudecca Canal and St. Mark's Basin since 2021 and use mainland terminals or other ports altogether, with a transfer into the city. Smaller ships may still berth close to the historic center. If sailing into or out of Venice is part of the appeal, check exactly where your ship docks.",
+          "Along the Croatian coast the tender rides are short and the water is sheltered by the islands, so this is one of the calmest and easiest regions for a small ship. It is also one of the best for swimming from the marina, since the sea is clear and warm from June."
+        ]
+      },
+      {
+        "h2": "Routes, season and hotels at either end",
+        "paras": [
+          "Most yacht itineraries here are one-way or loops of seven to ten nights. The classic line runs between Venice and Dubrovnik, sometimes continuing south past Montenegro and Corfu to Athens. Others are round trips from Dubrovnik or Venice that stay within Croatia and Montenegro. One-way routes cover more ground. Round trips make flights simpler.",
+          "The season is May to October. Late May, June and September are the best of it: warm sea, long evenings, room in the harbors. July and August are hot and very busy, in Dubrovnik and Hvar above all, and that is when a small ship's ability to arrive early and leave late is worth the most. April and late October are quiet and cooler, with some island restaurants closed.",
+          "Give yourself nights ashore at each end. In Dubrovnik, {{hotel:Villa Dubrovnik}} sits on the rocks just outside the walls. On Hvar, {{hotel:Maslina Resort}} and {{hotel:Palace Elisabeth, Hvar Heritage Hotel|Palace Elisabeth}} let you see the island after the day boats leave. In Istria, {{hotel:Grand Park Hotel Rovinj}} faces the old town across the harbor. In Venice, {{hotel:Aman Venice}} and {{hotel:The Gritti Palace, a Luxury Collection Hotel, Venice|The Gritti Palace}} are on the Grand Canal. The atlas lists {{hotels:country=Croatia}} {{page:/hotels/croatia|hotels in Croatia}}."
+        ],
+        "list": [
+          "First visit: a Venice to Dubrovnik route covers Istria, the islands and both great cities.",
+          "Swimmers and families: choose an itinerary with several island anchorages, such as Hvar, Vis and Mljet, over one with a city every day.",
+          "Repeat visitors: look for Vis, Šibenik, Lastovo or the Kornati, which the classic routes skip.",
+          "History: Split, Dubrovnik and Kotor are essential, and a small ship lets you see them at the right hours."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Hotels in Croatia in the atlas",
+      "note": "Every Croatian property in the hotel feed with advisor benefits on file, the most benefits first. It covers Dubrovnik, the islands, Istria and Zagreb together; Montenegro and Venice are separate. Each links to the property's own page.",
+      "query": "country=Croatia&perks=true",
+      "sort": "perks",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Is Croatia better by yacht cruise or by land?",
+        "a": "By sea, if you want the islands. The coast road is slow and the ferries take planning, while a ship links Hvar, Korčula, Vis and Dubrovnik overnight. A land trip suits those who want several days in one place, or inland sights such as Plitvice and Istria's hill towns."
+      },
+      {
+        "q": "Do cruise ships still go to Dubrovnik and Venice?",
+        "a": "Yes, with restrictions. Dubrovnik limits how many large ships and passengers can call at once. Venice bars large ships from the historic center, so they dock on the mainland or at other ports. Small ships are less affected and often berth closer to town."
+      },
+      {
+        "q": "When is the best month for an Adriatic cruise?",
+        "a": "June or September. The sea is warm enough to swim, the days are long and the ports are far less crowded than in July and August. Late May is a good choice for sightseeing, with cooler water."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-small-ship-for-mediterranean-cruise",
+        "label": "The best small ship for a Mediterranean cruise"
+      },
+      {
+        "href": "/answers/greek-islands-yacht-cruise-or-ferries-and-hotels",
+        "label": "Greek islands: yacht cruise, or ferries and hotels"
+      },
+      {
+        "href": "/answers/ritz-carlton-vs-four-seasons-vs-orient-express-vs-aman-yachts",
+        "label": "The hotel-brand yachts compared"
+      },
+      {
+        "href": "/hotels/croatia",
+        "label": "Hotels in Croatia in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "royal-scotsman-worth-it-which-route",
+    "category": "Rails",
+    "question": "Is the Royal Scotsman worth it, and which route should you take?",
+    "title": "Is the Royal Scotsman Worth It? What the Train Is Like and Which Route to Take",
+    "description": "Belmond's Royal Scotsman explained: a small train from Edinburgh with en-suite cabins, a spa car and an open observation deck, the routes by length, what is included, and how it compares with driving the Highlands, across {{journeys:vessel=Royal Scotsman}} itineraries in our atlas.",
+    "capsule": "Yes, for travelers who want the Highlands with everything arranged and good company at dinner. The Royal Scotsman carries about forty guests from Edinburgh in en-suite cabins, stops at night so you sleep still, and includes meals, drinks and excursions. Take four nights for the best balance. It is a poor fit for anyone who wants independence or long walks.",
+    "answer": [
+      "The Royal Scotsman is a house party on rails. {{op:train/Belmond Trains|Belmond}} runs it from Edinburgh between roughly April and October, with about forty guests, a crew that outnumbers most small hotels' and a route through the parts of Scotland that are hardest to see well by yourself. The cabins are wood-panelled and compact, all with their own shower and toilet. There are two dining cars, a spa carriage, and an observation car with an open veranda at the back, where most guests end up with a whisky as the lochs go by. At night the train is stabled at a quiet station or siding, so unlike most sleeper trains you sleep without motion.",
+      "What you are paying for is the organization and the access. Days include visits to distilleries, castles and private estates, often hosted by the people who own them, with a coach waiting at the platform and nothing to arrange. Evenings are long dinners at shared or private tables, followed by music in the observation car. Our atlas holds {{journeys:vessel=Royal Scotsman}} {{page:/journeys/train|Royal Scotsman itineraries}}. Fares are very high for the nights involved, and they include nearly everything: all meals, wines and spirits, and the excursions."
+    ],
+    "sections": [
+      {
+        "h2": "The routes by length",
+        "table": {
+          "caption": "Journeys as listed in our atlas. Routes and visits change from season to season.",
+          "columns": [
+            "Journey",
+            "Nights",
+            "Where it goes",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Taste of the Highlands",
+              "2",
+              "North from Edinburgh into the Cairngorms and back",
+              "A first taste; adding the train to a longer trip"
+            ],
+            [
+              "Western Scenic Wonders",
+              "3",
+              "The West Highland line, with its lochs, moors and viaducts",
+              "Scenery above all"
+            ],
+            [
+              "Scotland's Classic Splendours, also sold as The Highlands",
+              "4",
+              "A loop through the central and northern Highlands and the west coast",
+              "Most first-time guests; the best balance"
+            ],
+            [
+              "Scotch Malt Whisky Tour",
+              "4",
+              "The classic route built around distillery visits and tastings",
+              "Whisky enthusiasts"
+            ],
+            [
+              "Heritage Homes and Gardens",
+              "4",
+              "Country houses, castles and gardens, with private visits",
+              "Garden and house lovers"
+            ],
+            [
+              "Clans, Castles and Isles",
+              "5",
+              "A longer route adding more of the west and the islands",
+              "Those who want more time without the full week"
+            ],
+            [
+              "Grand Tour of Scotland",
+              "7",
+              "The western and northern routes joined together",
+              "A complete tour; a milestone trip"
+            ]
+          ]
+        },
+        "paras": [
+          "Two nights is enough to understand the train and not quite enough to relax into it, since the first and last days are partly taken up with boarding and returning. Four nights is the length we suggest to most people. Seven is wonderful if you like the company on board, and a long time in a small cabin if you do not.",
+          "There are also short themed departures with guest chefs, and the train has a newer sister in England and Wales, the Britannic Explorer, for those who have done Scotland."
+        ]
+      },
+      {
+        "h2": "The train against a self-drive Highlands trip",
+        "table": {
+          "columns": [
+            "",
+            "Royal Scotsman",
+            "Driving, with country-house hotels"
+          ],
+          "rows": [
+            [
+              "Planning",
+              "None; everything is arranged",
+              "Routes, tables and visits to book yourself"
+            ],
+            [
+              "Pace",
+              "Set by the train; little free time",
+              "Entirely yours"
+            ],
+            [
+              "Scenery",
+              "Lines no road follows, seen from an open deck",
+              "Every glen and coast road, with stops where you like"
+            ],
+            [
+              "Rooms",
+              "Small, charming cabins with showers",
+              "Large rooms, baths, spas and grounds"
+            ],
+            [
+              "Company",
+              "Sociable; you will know everyone by the second night",
+              "Private"
+            ],
+            [
+              "Activity",
+              "Gentle: visits, tastings, short walks",
+              "Hiking, fishing, golf and shooting as you choose"
+            ],
+            [
+              "Cost",
+              "Very high per night, almost fully inclusive",
+              "Lower per night, with meals and activities added"
+            ]
+          ]
+        },
+        "paras": [
+          "The train suits people who would otherwise not see the Highlands at all, because the driving and the planning put them off, and people who enjoy good conversation with strangers. It does not suit anyone who needs space, wants a long walk every day, or finds a fixed timetable confining. For them, a week by car between hotels such as {{hotel:Gleneagles, Scotland|Gleneagles}} and {{hotel:Inverlochy Castle Hotel|Inverlochy Castle}} is the better trip.",
+          "Many guests do both: two or three nights in Edinburgh, at {{hotel:The Balmoral, a Rocco Forte hotel|The Balmoral}} beside the station, then the train, then a few days at a country house to walk and rest. The train leaves from the middle of the city, so the night before is easy."
+        ],
+        "list": [
+          "Cabins are twins, doubles and a few singles, with a small number of larger Grand Suites. All are en suite; none is large.",
+          "Dress is relaxed by day. Evenings alternate between informal and formal, when many guests wear black tie or a kilt.",
+          "Pack soft bags. Storage is limited.",
+          "Book nine to twelve months ahead for summer, earlier for a Grand Suite."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Edinburgh hotels, for the night before you board",
+      "note": "Edinburgh properties with advisor benefits on file, the most benefits first. The train departs from Edinburgh Waverley in the city center. Country-house hotels elsewhere in Scotland are not in this table; find them through the United Kingdom page.",
+      "query": "country=United Kingdom&region=Edinburgh&perks=true",
+      "sort": "perks",
+      "limit": 8
+    },
+    "faqs": [
+      {
+        "q": "How many people does the Royal Scotsman carry?",
+        "a": "About forty guests, in en-suite cabins. That small number is the character of the train: dinners feel like a private party, the staff know everyone, and excursions are never crowded."
+      },
+      {
+        "q": "Does the Royal Scotsman move at night?",
+        "a": "No. The train is stabled at a quiet station or siding each night, so you sleep without motion and wake to a still view. That is unusual among sleeper trains and a real advantage for light sleepers."
+      },
+      {
+        "q": "Which Royal Scotsman route is best for a first trip?",
+        "a": "A four-night journey, such as Scotland's Classic Splendours. It covers the Highlands and the west coast, allows time to settle in, and costs far less than the seven-night Grand Tour. Choose the two-night Taste of the Highlands only if time is short."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-luxury-train-journeys",
+        "label": "The best luxury train journeys"
+      },
+      {
+        "href": "/answers/venice-simplon-orient-express-worth-it",
+        "label": "Is the Venice Simplon-Orient-Express worth it?"
+      },
+      {
+        "href": "/hotels/united-kingdom",
+        "label": "Hotels in the United Kingdom in the atlas"
+      },
+      {
+        "href": "/journeys/train",
+        "label": "Luxury train journeys in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "machu-picchu-luxury-train-hiram-bingham-andean-explorer",
+    "category": "Rails",
+    "question": "How do you get to Machu Picchu in luxury: Hiram Bingham, Andean Explorer, or neither?",
+    "title": "Machu Picchu in Luxury: Hiram Bingham, Andean Explorer, or Neither?",
+    "description": "The two Belmond trains in Peru untangled: the Hiram Bingham day train to Machu Picchu and the Andean Explorer sleeper to Lake Titicaca and Arequipa, with the alternatives, altitude, site entry and a sensible order for a week.",
+    "capsule": "The Hiram Bingham is the luxury train to Machu Picchu: a day service with meals, a bar car and an observation deck. The Andean Explorer is a sleeper across the high plateau to Lake Titicaca and Arequipa, and does not go to Machu Picchu. Take the Hiram Bingham one way, a panoramic train the other, and start in the Sacred Valley for the altitude.",
+    "answer": [
+      "People confuse the two because both are {{op:train/Belmond Peruvian Trains|Belmond}} trains that leave from the Cusco area. They do different jobs. The Hiram Bingham is a day train between the Cusco area and Aguas Calientes, the small town below Machu Picchu, taking about three and a half hours each way along the Urubamba River. It has 1920s-style dining cars, a bar car with live music and an open observation car, and a meal is served in each direction. The Andean Explorer is a sleeper train with cabins, a spa car and a piano bar, running one- or two-night journeys from Cusco across the altiplano to Lake Titicaca and on to Arequipa. It is a trip in its own right, added before or after Machu Picchu. Our atlas holds {{journeys:operator=Belmond Peruvian Trains}} itineraries on the two.",
+      "No road reaches Machu Picchu. Everyone arrives at Aguas Calientes by train, or on foot along the Inca Trail, and then takes a bus up the switchbacks to the entrance. So the real question is which train. The Hiram Bingham is the most comfortable and by far the most expensive. The panoramic day trains run by PeruRail and Inca Rail cover the same track, through the same gorge, for a fraction of the fare. A good plan uses both: a panoramic train down from the Sacred Valley, a night near the site, and the Hiram Bingham back to Cusco, when dinner and a pisco sour are welcome."
+    ],
+    "sections": [
+      {
+        "h2": "The ways to reach Machu Picchu",
+        "table": {
+          "columns": [
+            "Way",
+            "What it is",
+            "Time",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Hiram Bingham, a Belmond train",
+              "Luxury day train with a meal, drinks, bar car and observation deck; site entry and a guide are usually part of the package",
+              "About three and a half hours each way from the Cusco area",
+              "A special occasion; the return journey after a day at the site"
+            ],
+            [
+              "Panoramic day trains",
+              "PeruRail's Vistadome and Inca Rail's upper classes, with large windows and a light meal",
+              "About an hour and a half from Ollantaytambo in the Sacred Valley",
+              "Most travelers; the practical choice"
+            ],
+            [
+              "Classic Inca Trail",
+              "A four-day guided trek arriving at the Sun Gate at dawn; permits are limited and sell out months ahead",
+              "Four days",
+              "Fit walkers who want the arrival on foot"
+            ],
+            [
+              "Short Inca Trail",
+              "A one-day walk from the railway to the Sun Gate, usually with a night in town after",
+              "One day",
+              "Walkers short of time"
+            ],
+            [
+              "Andean Explorer",
+              "A sleeper to Lake Titicaca and Arequipa. It does not go to Machu Picchu",
+              "One or two nights",
+              "Extending the trip across southern Peru"
+            ]
+          ]
+        },
+        "paras": [
+          "Entry to the site is controlled. Tickets are sold for a set time and a fixed one-way circuit, daily numbers are capped, and a licensed guide is required. The circuits differ in what they include, and the classic postcard view is on some and not others, so the choice matters. The rules have changed several times in recent years. Buy tickets well ahead, in high season months ahead, and let whoever arranges the trip match the circuit to the train.",
+          "Stay a night if you can. Day trippers arrive late in the morning with everyone else. Guests who sleep in Aguas Calientes, at {{hotel:Inkaterra Machu Picchu Pueblo Hotel}} or {{hotel:SUMAQ Machu Picchu Hotel|Sumaq}}, or at {{hotel:Sanctuary Lodge, A Belmond Hotel, Machu Picchu|Sanctuary Lodge}}, the only hotel at the entrance, can go up for the first entry of the day and again in the late afternoon, when the site is quiet."
+        ]
+      },
+      {
+        "h2": "Altitude, season and a sensible week",
+        "paras": [
+          "Altitude shapes the order of the trip. Cusco is at about 11,000 feet, and flying in from sea level and staying there is how people lose their first two days to headaches. The Sacred Valley is roughly 2,000 feet lower and Machu Picchu lower still, at about 8,000 feet. So go down first: drive from Cusco airport straight to the valley, spend two or three nights there, visit Machu Picchu, and finish in Cusco once you have adjusted.",
+          "The dry season runs from May to September, with clear days, cold nights and the most visitors in June, July and August. April, May, September and October are the best compromise. From November to March it rains, heavily from January, the Inca Trail closes each February and trains are sometimes disrupted, though the site stays open and is greener and emptier."
+        ],
+        "list": [
+          "Days 1 to 3: the Sacred Valley, at {{hotel:Rio Sagrado, A Belmond Hotel, Sacred Valley|Rio Sagrado}}, {{hotel:Explora Valle Sagrado}}, {{hotel:Sol y Luna}} or {{hotel:Tambo del Inka, a Luxury Collection Resort & Spa, Valle Sagrado|Tambo del Inka}}, which has its own station. See Pisac, Ollantaytambo, Moray and the salt pans.",
+          "Day 4: a panoramic train to Aguas Calientes and an afternoon entry to Machu Picchu. Night near the site.",
+          "Day 5: early entry on a second circuit, then the Hiram Bingham to Cusco with dinner on board.",
+          "Days 6 and 7: Cusco, at {{hotel:Palacio Nazarenas, A Belmond Hotel, Cusco|Palacio Nazarenas}} or {{hotel:Monasterio, A Belmond Hotel, Cusco|Monasterio}}. The cathedral, San Blas, Sacsayhuamán.",
+          "With three more days: the Andean Explorer from Cusco to Lake Titicaca and Arequipa, then fly to Lima."
+        ]
+      },
+      {
+        "h2": "Is the Andean Explorer worth adding?",
+        "paras": [
+          "Yes, if you have the time and have already adjusted to the altitude. It is one of the highest railways in the world, crossing a pass at around 14,000 feet, and the landscape is enormous: empty plateau, herds of alpaca, snow peaks, then the lake. Cabins have private bathrooms, there is an open observation car at the back, and the stops include Lake Titicaca's islands and, on the longer route, the country around the Colca Canyon. Do it after Cusco, never straight from the coast, because you sleep at altitude. It suits travelers who have a fortnight in Peru. With only a week, spend the time in the valley and at Machu Picchu instead."
+        ]
+      }
+    ],
+    "evidence": {
+      "h2": "Hotels in Peru in the atlas",
+      "note": "Peruvian properties with advisor benefits on file, the most benefits first. The table covers Lima, Cusco, the Sacred Valley, Machu Picchu, Lake Titicaca and the Colca Canyon together, so check each property's location against your route. Each links to the property's own page.",
+      "query": "country=Peru&perks=true",
+      "sort": "perks",
+      "limit": 12
+    },
+    "faqs": [
+      {
+        "q": "Does the Andean Explorer go to Machu Picchu?",
+        "a": "No. The Andean Explorer is a sleeper train between Cusco, Lake Titicaca and Arequipa. The Belmond train to Machu Picchu is the Hiram Bingham, a day service. They are often confused because both are Belmond trains departing from the Cusco area."
+      },
+      {
+        "q": "Is the Hiram Bingham worth the money?",
+        "a": "For a celebration, or as the journey back after a long day at the site, yes. The food, the music and the observation car turn a transfer into an evening. As transport it is poor value, since panoramic trains follow the same line for far less. Taking it one way is the sensible middle."
+      },
+      {
+        "q": "How do you avoid altitude sickness on a Machu Picchu trip?",
+        "a": "Start low and climb. Go from Cusco airport directly to the Sacred Valley, rest on the first day, drink water, avoid alcohol and heavy meals at first, and leave Cusco for the end. Ask your doctor about medication before you travel if you have had trouble at altitude before."
+      }
+    ],
+    "related": [
+      {
+        "href": "/answers/best-luxury-train-journeys",
+        "label": "The best luxury train journeys"
+      },
+      {
+        "href": "/hotels/peru",
+        "label": "Hotels in Peru in the atlas"
+      },
+      {
+        "href": "/journeys/train",
+        "label": "Luxury train journeys in the atlas"
+      }
+    ],
+    "updated": "2027-01-01"
   }
 ];
