@@ -15,6 +15,7 @@ import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { jsonLd } from "@/lib/seo/json-ld";
 import SiteFooter from "@/components/SiteFooter";
+import GuideTake from "@/components/GuideTake";
 
 export const dynamicParams = false;
 
@@ -123,6 +124,8 @@ export default async function VillaDestinationPage({ params }) {
           .
         </p>
       </header>
+
+      <GuideTake path={`/villas/${d.destinationSlug}`} />
 
       {locations.map(([location, list]) => (
         <section key={location} className="answers-group">

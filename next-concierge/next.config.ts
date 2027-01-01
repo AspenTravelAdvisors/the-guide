@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import retired from "./data/atlas/shared/redirects.json";
 
 // The Hotel Atlas iframe (public/maps/hotel/) calls a small same-origin API:
 // paged hotel summaries + per-hotel detail + the Google Maps key from
@@ -96,20 +97,25 @@ const nextConfig: NextConfig = {
         destination: `${SITE_ORIGIN}/:path`,
         permanent: true,
       },
-      // Path redirects for two listings the nightly Virtuoso sync renamed.
-      // They sit after the host-level rules so a request to a retired domain
-      // still 308s onto this origin first, then onto the live path. Retired
-      // voyages and properties are left as 404s: a hub or a different sailing
-      // is not the page those URLs named.
-      {
-        source:
-          "/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco",
-        destination: "/hotels/united-states/the-huntington-hotel-san-francisco",
+      // Pages the supplier feed renamed or retired, each sent in one hop to the
+      // closest page still live. The pairs are curated in
+      // data/seo/retired-paths.json; scripts/build-redirects.mjs checks them
+      // against the current feed on every sync and build, so a target that has
+      // since retired falls back to its operator or destination, and a page
+      // that has returned stops redirecting. They sit after the host-level
+      // rules so a request to a retired domain still 308s onto this origin
+      // first, then onto the live path.
+      ...retired.redirects.map(({ from, to }) => ({
+        source: from,
+        destination: to,
         permanent: true,
-      },
+      })),
       {
-        source: "/journeys/cruise/aqua-expeditions-galapagos-west",
-        destination: "/journeys/cruise/aqua-expeditions-west-galapagos",
+        // The villa atlas has pages for villas but none for their destinations.
+        // Trimming the last segment off a villa's address lands here, and the
+        // destination hub is the page being asked for.
+        source: `/atlas/villa/:destination(${retired.villaDestinations.join("|")})`,
+        destination: "/villas/:destination",
         permanent: true,
       },
     ];

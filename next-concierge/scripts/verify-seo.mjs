@@ -18,14 +18,14 @@
  *
  * It also re-derives every hotel URL, because a slug that changes is a 404 for
  * everyone who already had the link. The sitemap lists the hubs, the answers,
- * the brand and operator pages, and only the hotel and journey detail pages
- * that carry a "Guide's take".
+ * the atlas hubs, the brand and operator pages, and only the hotel and journey
+ * detail pages that carry a "Guide's take".
  *
  *   node scripts/verify-seo.mjs
  *   node scripts/verify-seo.mjs --nightly   retired-itinerary links warn instead of fail
  *
  * --nightly is for the unattended sync, and relaxes exactly one finding: a link
- * to a single itinerary page the feed no longer builds. Those are the feed
+ * to, or a Guide's take on, a single itinerary page the feed no longer builds. Those are the feed
  * moving under the copy (a seasonal departure expiring, a voyage renamed), not a
  * mistake in it, and the site already renders them as plain words (livePath in
  * lib/seo/facts.mjs). Failing on them threw away every other feed's refresh
@@ -636,25 +636,6 @@ const liveDetailPaths = new Set([
     [...slugs].map((slug) => `/journeys/${collection}/${slug}`),
   ),
 ]);
-const liveTakes = [];
-for (const key of Object.keys(takes)) {
-  ok();
-  const note = takes[key]?.note;
-  if (typeof note !== 'string' || !note.trim()) {
-    fail('guide-takes', `${key} has no note text`);
-  }
-  if (!/^\/(hotels|journeys)\//.test(key)) {
-    fail('guide-takes', `${key} is not a hotel or journey detail path`);
-    continue;
-  }
-  if (!liveDetailPaths.has(key)) {
-    fail('guide-takes', `${key} does not resolve to a live hotel or journey page`);
-    continue;
-  }
-  liveTakes.push(key);
-}
-
-const indexableDetails = new Set(liveTakes);
 const hotelHubs = [...new Set([...seen.keys()].map((k) => k.split('/')[0]))];
 const brandCounts = new Map();
 for (const h of hotels) {
@@ -670,32 +651,71 @@ const brandPaths = [...brandCounts.entries()]
 // single-itinerary pages are left out of the sitemap. Same rule as
 // lib/seo/suppliers.js, including the collision suffix.
 const operatorPaths = [];
+const allOperatorPaths = [];
 for (const [collection, counts] of journeyOperatorCounts) {
   const taken = new Set();
   for (const name of [...counts.keys()].sort((a, b) => a.localeCompare(b))) {
     let slug = slugify(name) || 'operator';
     if (taken.has(slug)) slug = `${slug}-${taken.size}`;
     taken.add(slug);
+    allOperatorPaths.push(`/journeys/${collection}/operators/${slug}`);
     if ((counts.get(name) || 0) >= 2) {
       operatorPaths.push(`/journeys/${collection}/operators/${slug}`);
     }
   }
 }
 
-const expectedSitemapPaths = new Set([
-  '/',
-  '/answers',
-  '/browse',
+const hubPaths = new Set([
   '/hotels',
   '/journeys',
   '/villas',
   '/hotels/brands',
-  ...answers.map((a) => `/answers/${a.slug}`),
   ...hotelHubs.map((d) => `/hotels/${d}`),
   ...Object.keys(JOURNEYS).map((c) => `/journeys/${c}`),
   ...[...villaDestinations].map((d) => `/villas/${d}`),
   ...brandPaths,
   ...operatorPaths,
+]);
+
+// No em dashes, no "bucket list", no "once in a lifetime", nothing that implies
+// a discount (lib/guide-prompt.js).
+const HOUSE_STYLE = /\u2014|bucket.list|once.in.a.lifetime|discount/i;
+const liveTakes = [];
+const otherTakes = [];
+for (const key of Object.keys(takes)) {
+  ok();
+  const note = takes[key]?.note;
+  if (typeof note !== 'string' || !note.trim()) {
+    fail('guide-takes', `${key} has no note text`);
+  }
+  const banned = typeof note === 'string' && note.match(HOUSE_STYLE);
+  if (banned) fail('guide-takes', `${key} uses "${banned[0]}", which the house voice does not`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(takes[key]?.written || '')) {
+    fail('guide-takes', `${key} has no "written" date; the sitemap dates the page by it`);
+  }
+  if (liveDetailPaths.has(key)) {
+    liveTakes.push(key);
+  } else if (hubPaths.has(key) || answerSlugs.has(key.replace(/^\/answers\//, ''))) {
+    // Indexable whether or not it has a note, so it is already in the set below.
+    otherTakes.push(key);
+  } else {
+    linkProblem(
+      'guide-takes',
+      `${key} does not resolve to a live page`,
+      /^\/journeys\/[^/]+\/[^/]+$/.test(key) ? RETIRED_ITINERARY : undefined,
+    );
+  }
+}
+
+const indexableDetails = new Set(liveTakes);
+const ATLAS_PATHS = Object.keys(COLLECTION_SOURCES).map((t) => `/atlas/${t}`);
+const expectedSitemapPaths = new Set([
+  '/',
+  '/answers',
+  '/browse',
+  ...answers.map((a) => `/answers/${a.slug}`),
+  ...ATLAS_PATHS,
+  ...hubPaths,
   ...indexableDetails,
 ]);
 const expectedSitemapCount = expectedSitemapPaths.size;
@@ -707,20 +727,99 @@ ok();
 if (!/RETIRED_HOSTS/.test(configSrc) || !/has:\s*\[\{\s*type:\s*"host"/.test(configSrc)) {
   fail('redirects', 'next.config.ts is missing the host-level redirects from the retired domains');
 }
-const huntingtonFrom = '/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco';
-const huntingtonTo = '/hotels/united-states/the-huntington-hotel-san-francisco';
-const aquaFrom = '/journeys/cruise/aqua-expeditions-galapagos-west';
-const aquaTo = '/journeys/cruise/aqua-expeditions-west-galapagos';
-if (!configSrc.includes(huntingtonFrom) || !configSrc.includes(huntingtonTo)) {
-  fail('redirects', 'the Huntington Hotel rename is missing a path redirect in next.config.ts');
-}
-if (!configSrc.includes(aquaFrom) || !configSrc.includes(aquaTo)) {
-  fail('redirects', 'the Aqua Expeditions Galápagos rename is missing a path redirect in next.config.ts');
-}
 const retiredHostBlock = configSrc.indexOf('RETIRED_HOSTS.map');
-const huntingtonRedirect = configSrc.indexOf(huntingtonFrom);
-if (retiredHostBlock >= 0 && huntingtonRedirect >= 0 && huntingtonRedirect < retiredHostBlock) {
+const pathRedirects = configSrc.indexOf('retired.redirects.map');
+if (pathRedirects < 0) {
+  fail('redirects', 'next.config.ts does not serve data/atlas/shared/redirects.json');
+} else if (pathRedirects < retiredHostBlock) {
   fail('redirects', 'path redirects must sit after the host-level retired-domain redirects');
+}
+
+/*
+ * The retired-page redirects, held to the four ways a redirect goes wrong: it
+ * hides a live page, lands on a dead one, hops twice, or gives up and sends
+ * everyone to the homepage. Sources are compared without case because that is
+ * how Next matches them.
+ */
+const { redirects: retiredRedirects, villaDestinations: redirectedVillaHubs } = read('data/atlas/shared/redirects.json');
+const livePages = new Set([
+  ...hubPaths,
+  ...liveDetailPaths,
+  // Single-itinerary operator pages are live but noindex, so hubPaths omits them.
+  ...allOperatorPaths,
+]);
+const liveVillaPages = new Set(
+  loadVillas().villas.map((v) => `/atlas/villa/${v.destinationSlug}/${v.slug}`.toLowerCase()),
+);
+const livePagesFolded = new Set([...livePages].map((p) => p.toLowerCase()));
+const sources = new Set();
+for (const { from, to } of retiredRedirects) {
+  ok();
+  const key = from.toLowerCase();
+  if (sources.has(key)) fail('redirects', `${from} is redirected twice`);
+  sources.add(key);
+  if (livePagesFolded.has(key) || liveVillaPages.has(key)) fail('redirects', `${from} is a live page hidden by its redirect — run npm run build:redirects`);
+  if (to === '/') fail('redirects', `${from} redirects to the homepage`);
+  else if (!livePages.has(to) && !liveVillaPages.has(to)) fail('redirects', `${from} redirects to ${to}, which is not a live page — run npm run build:redirects`);
+}
+for (const { from, to } of retiredRedirects) {
+  if (sources.has(to.toLowerCase())) fail('redirects', `${from} redirects to ${to}, which redirects again`);
+}
+ok();
+if ([...villaDestinations].sort().join() !== [...redirectedVillaHubs].sort().join()) {
+  fail('redirects', 'the villa destinations in redirects.json are out of date — run npm run build:redirects');
+}
+for (const [from, to] of [
+  ['/hotels/united-states/the-huntington-hotel-a-virtuoso-preview-property-san-francisco', '/hotels/united-states/the-huntington-hotel-san-francisco'],
+  ['/journeys/cruise/aqua-expeditions-galapagos-west', '/journeys/cruise/aqua-expeditions-west-galapagos'],
+  ['/hotels/qatar/harmony-hotel-waldorf-astoria-doha-west-bay-doha', '/hotels/qatar/waldorf-astoria-doha-west-bay-doha'],
+]) {
+  ok();
+  // Only while the new address exists: the fallback takes over after that.
+  if (livePages.has(to) && !retiredRedirects.some((r) => r.from === from && r.to === to)) {
+    fail('redirects', `${from} no longer redirects to ${to}`);
+  }
+}
+
+// ── 11. every sitemap date is the day the page changed ──────────────────────
+/*
+ * ~380 of 443 URLs used to carry the build time. Each feed-driven page now
+ * needs a real date in page-dates.json; the built sitemap is checked below for
+ * build stamps creeping back.
+ */
+const pageDates = read('data/atlas/shared/page-dates.json').pages;
+for (const p of [...hubPaths, ...indexableDetails]) {
+  ok();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(pageDates[p]?.modified || '')) {
+    fail('lastmod', `${p} has no date in page-dates.json — run npm run build:page-dates`);
+  }
+}
+
+// ── 12. the atlas hubs introduce themselves ─────────────────────────────────
+const atlasHubSrc = fs.readFileSync(path.join(repoRoot, 'lib/seo/atlas-hubs.js'), 'utf8')
+  // The one "@/" import in a file that is otherwise plain data.
+  .replace(/^import .*$/m, `const SITE_URL = ${JSON.stringify(SITE)};`);
+const { ATLAS_HUBS } = await import(`data:text/javascript,${encodeURIComponent(atlasHubSrc)}`);
+for (const field of ['title', 'description', 'heading']) {
+  const values = Object.values(ATLAS_HUBS).map((h) => h[field]);
+  ok();
+  if (new Set(values).size !== values.length) fail('atlas-hubs', `two atlas hubs share a ${field}`);
+}
+for (const p of ATLAS_PATHS) {
+  ok();
+  const hub = ATLAS_HUBS[p.slice('/atlas/'.length)];
+  if (!hub) { fail('atlas-hubs', `${p} has no introduction in lib/seo/atlas-hubs.js`); continue; }
+  if (hub.title.length > 65) fail('atlas-hubs', `${p} has a ${hub.title.length}-character title; keep it to 65`);
+  if (hub.description.length < 70 || hub.description.length > 165) {
+    fail('atlas-hubs', `${p} has a ${hub.description.length}-character description; the band is 70-165`);
+  }
+  if (hub.paragraphs.join(' ').split(/\s+/).length < 80) fail('atlas-hubs', `${p} has an introduction too thin to index`);
+  const banned = [hub.title, hub.description, hub.heading, ...hub.paragraphs].join(' ').match(HOUSE_STYLE);
+  if (banned) fail('atlas-hubs', `${p} uses "${banned[0]}", which the house voice does not`);
+  for (const [href] of hub.links) {
+    const why = hubPaths.has(href) ? null : relatedLinkProblem(href);
+    if (why) linkProblem('atlas-hubs', `${p} links to ${href}, ${why}`, why);
+  }
 }
 
 const sitemapBodyCandidates = [
@@ -750,8 +849,16 @@ if (sitemapBodyPath) {
     if (!expectedSitemapPaths.has(p)) {
       fail('sitemap', `${p} is submitted and is not in the high-signal indexable set`);
     }
-    if (p.startsWith('/atlas/')) {
-      fail('sitemap', `${p} is an atlas URL and must not be submitted`);
+    if (p.startsWith('/atlas/villa/')) {
+      fail('sitemap', `${p} is a villa detail page and must not be submitted`);
+    }
+  }
+  // A time of day in a lastmod means a build stamp got back in.
+  const tomorrow = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
+  for (const [, entry] of sitemapXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+    const lastmod = /<lastmod>([^<]+)</.exec(entry)?.[1];
+    if (lastmod && (!/^\d{4}-\d{2}-\d{2}$/.test(lastmod) || lastmod > tomorrow)) {
+      fail('lastmod', `${/<loc>([^<]+)</.exec(entry)?.[1]} claims "${lastmod}", which is not the day a page changed`);
     }
   }
   for (const p of liveTakes) {
@@ -781,6 +888,22 @@ if (sitemapBodyPath) {
     const html = fs.readFileSync(file, 'utf8');
     if (/noindex/i.test(robotsOf(html))) {
       fail('sitemap', `${p} is in the sitemap and answers noindex`);
+    }
+  }
+  for (const p of ATLAS_PATHS) {
+    ok();
+    const file = htmlFor(p);
+    if (!file) continue; // reported above
+    const html = fs.readFileSync(file, 'utf8');
+    const hub = ATLAS_HUBS[p.slice('/atlas/'.length)];
+    if (!html.includes(`<link rel="canonical" href="${SITE}${p}"`)) fail('atlas-hubs', `${p} lost its self-canonical`);
+    if (hub && !html.includes(hub.heading)) fail('atlas-hubs', `${p} does not render its introduction`);
+  }
+  for (const p of otherTakes) {
+    ok();
+    const file = htmlFor(p);
+    if (file && !fs.readFileSync(file, 'utf8').includes('data-guide-take')) {
+      fail('guide-takes', `${p} has a note its page does not render`);
     }
   }
   const sampleNoindex = [...liveDetailPaths].filter((p) => !indexableDetails.has(p)).slice(0, 8);
@@ -822,7 +945,7 @@ console.log(
   `verify:seo — ${answers.length} answers, ${nf.format(hotels.length)} hotel URLs, ` +
   `${nf.format(journeyPages)} journey pages from ${nf.format(journeyDepartures)} departures, ` +
   `${nf.format(villaRows.length)} villas in ${villaDestinations.size} destinations, ` +
-  `${liveTakes.length} live Guide's take pages, sitemap target ${expectedSitemapCount}, ` +
+  `${liveTakes.length + otherTakes.length} live Guide's take pages (${liveTakes.length} of them details), sitemap target ${expectedSitemapCount}, ` +
   `${Object.keys(collections).length} collections, ${checks} checks run`,
 );
 if (notes.length) {
@@ -831,7 +954,7 @@ if (notes.length) {
 }
 if (warnings.length) {
   // The "  ! " prefix is what the nightly workflow looks for.
-  console.log(`\n${warnings.length} link${warnings.length === 1 ? '' : 's'} to a retired itinerary (warning only, --nightly):`);
+  console.log(`\n${warnings.length} reference${warnings.length === 1 ? '' : 's'} to a retired itinerary (warning only, --nightly):`);
   for (const w of warnings) console.log(`  ! ${w}`);
 }
 if (failures.length) {

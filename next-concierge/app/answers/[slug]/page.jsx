@@ -29,6 +29,7 @@ import { SITE_OG_IMAGE } from "@/lib/seo/site";
 import SiteFooter from "@/components/SiteFooter";
 import AnswerAdvisorCta from "@/components/AnswerAdvisorCta";
 import AnswerProse from "@/components/AnswerProse";
+import GuideTake from "@/components/GuideTake";
 
 export const dynamicParams = false;
 
@@ -198,6 +199,8 @@ export default async function AnswerPage({ params }) {
           </p>
         ))}
       </div>
+
+      <GuideTake path={`/answers/${slug}`} />
 
       {body.sections.map((s, i) => (
         <section key={i}>

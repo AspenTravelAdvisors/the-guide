@@ -11,6 +11,7 @@ import { ALL_ANSWERS, SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { jsonLd } from "@/lib/seo/json-ld";
 import SiteFooter from "@/components/SiteFooter";
+import GuideTake from "@/components/GuideTake";
 import SupplierMap from "@/components/SupplierMap";
 import AnswerAdvisorCta from "@/components/AnswerAdvisorCta";
 
@@ -149,6 +150,8 @@ export default async function BrandPage({ params }) {
           {program ? ` · ${program}` : ""}
         </p>
       </header>
+
+      <GuideTake path={b.path} />
 
       <div className="answers-lead">
         <p>

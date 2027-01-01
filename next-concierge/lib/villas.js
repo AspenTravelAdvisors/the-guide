@@ -30,6 +30,15 @@ function nameKey(raw) {
 }
 const slugify = (s) => fold(s).replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
+/**
+ * The URL segment for a villa. The supplier's slugs are already URL-safe except
+ * for a handful typed with capitals or a space ("Banyan-house", "at- the
+ * village"). getVillaBySlug lower-cases what it is asked for, so those pages
+ * were built, linked, and answered 404. Lower-casing and closing the spaces
+ * fixes them and leaves every other villa's address exactly as it was.
+ */
+const urlSlug = (raw) => ci(raw).replace(/\s+/g, "-").replace(/-{2,}/g, "-");
+
 // Traveler shorthand -> the region/destination names the dataset actually uses.
 const REGION_ALIASES = {
   "usa": "united states", "us": "united states", "u s": "united states",
@@ -128,7 +137,7 @@ function normalizeVilla(v) {
     offeringType: "villa",
     id: v.id,
     name: v.name,
-    slug: v.slug,
+    slug: urlSlug(v.slug),
     region: v.region && v.region.name,
     regionSlug: slugify(v.region && v.region.name),
     destination: v.destination && v.destination.name,

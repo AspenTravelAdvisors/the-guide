@@ -14,18 +14,12 @@ import {
 } from "@/lib/villas.js";
 import VillaAtlas from "@/components/VillaAtlas";
 import AtlasFrame from "@/components/AtlasFrame";
+import AtlasIntro from "@/components/AtlasIntro";
+import { atlasHubMetadata } from "@/lib/seo/atlas-hubs";
 
-export const metadata = {
-  title: "Villa Atlas",
-  description:
-    "3,900+ private villas and vacation homes worldwide, arranged by your Aspen Travel Advisor. VIP travel benefits, zero membership fees.",
-  // Noindex, follow — the same call as the other seven atlas shells, for the
-  // same reason: this is a browse surface whose results are paginated client
-  // side, and /villas is the crawlable version of it. See the note in
-  // app/atlas/[type]/page.tsx. Following still matters here: the links out of
-  // this page are how the detail pages are reached.
-  robots: { index: false, follow: true },
-};
+// Title, description, canonical and the introduction below the list all come
+// from lib/seo/atlas-hubs.js, as they do for the other seven atlases.
+export const metadata = atlasHubMetadata("villa");
 
 // Read only the params the villa search understands; everything else is noise.
 const PARAM_KEYS = [
@@ -88,6 +82,7 @@ export default async function VillaAtlasPage({ searchParams }) {
           being asked to send back to the top. */}
       <div className={`villa-atlas ${mono.variable}`} data-atlas-scroll>
         <VillaAtlas initial={initial} initialParams={params} taxonomy={taxonomy} />
+        <AtlasIntro type="villa" />
       </div>
     </AtlasFrame>
   );

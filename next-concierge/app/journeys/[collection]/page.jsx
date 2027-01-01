@@ -15,6 +15,7 @@ import { SITE_URL } from "@/lib/answers";
 import { orgRef } from "@/lib/seo/site";
 import { jsonLd } from "@/lib/seo/json-ld";
 import SiteFooter from "@/components/SiteFooter";
+import GuideTake from "@/components/GuideTake";
 import { operatorPathFor } from "@/lib/seo/suppliers";
 
 export const dynamicParams = false;
@@ -123,6 +124,8 @@ export default async function CollectionPage({ params }) {
           <Link href={`/atlas/${collection}`}>{meta.label.toLowerCase()} atlas</Link>.
         </p>
       </header>
+
+      <GuideTake path={`/journeys/${collection}`} />
 
       {operators.map(([operator, list]) => (
         <section key={operator} className="answers-group">

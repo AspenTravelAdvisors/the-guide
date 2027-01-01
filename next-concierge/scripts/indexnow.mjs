@@ -14,12 +14,11 @@
 //
 //   - a URL that is new, or that has disappeared (IndexNow takes removals too;
 //     the engine re-fetches it, gets the 404, and drops it);
-//   - a URL whose <lastmod> moved, but only where <lastmod> means something.
-//     Answer pages carry the date their claims were last verified. The ~4,600
-//     entity pages carry the build time (see app/sitemap.js), which moves on
-//     every deploy whether the page changed or not. That build time is the
-//     value most URLs share, so it is detected as the most common <lastmod>
-//     and ignored: comparing it would resubmit the whole site nightly.
+//   - a URL whose <lastmod> moved. Every date in the sitemap is the day that
+//     page's own content changed (see app/sitemap.js), so a moved date is a
+//     changed page. Copies saved before December 2026 stamped most URLs with
+//     the build time instead; those carry a time of day, a real date does not,
+//     and they are ignored so the switch does not resubmit the whole site.
 //
 // With no saved copy (the first run, or the cache expired) every URL is sent
 // once. That is IndexNow's own advice for a site's first submission.
@@ -69,27 +68,21 @@ function parseSitemap(xml) {
   return urls;
 }
 
-/** The <lastmod> most URLs share: the build time, which says nothing per page. */
-function buildStamp(urls) {
-  const tally = new Map();
-  for (const m of urls.values()) tally.set(m, (tally.get(m) || 0) + 1);
-  let best = '';
-  let n = 0;
-  for (const [m, c] of tally) if (c > n) [best, n] = [m, c];
-  return n > 1 ? best : null;
+/** The day a <lastmod> names, or null for a build time or no date at all. */
+function changeDay(lastmod) {
+  const m = /^(\d{4}-\d{2}-\d{2})(?:T00:00:00(?:\.0+)?Z)?$/.exec(lastmod);
+  return m ? m[1] : null;
 }
 
 function changedUrls(now, before) {
   if (!before) return [...now.keys()];
-  const nowStamp = buildStamp(now);
-  const beforeStamp = buildStamp(before);
-  const meaningful = (m, stamp) => m && m !== stamp;
   const out = [];
   for (const [url, mod] of now) {
     if (!before.has(url)) out.push(url);
     else {
-      const was = before.get(url);
-      if (meaningful(mod, nowStamp) && meaningful(was, beforeStamp) && mod !== was) out.push(url);
+      const is = changeDay(mod);
+      const was = changeDay(before.get(url));
+      if (is && was && is !== was) out.push(url);
     }
   }
   for (const url of before.keys()) if (!now.has(url)) out.push(url);
